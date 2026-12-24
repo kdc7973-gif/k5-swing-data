@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T12:56:56+09:00",
+  "updated_at": "2026-12-24T20:25:25+09:00",
   "kst_date": "2026-12-24",
-  "kst_time": "12:56",
+  "kst_time": "20:25",
   "indicators": {
     "sp500": {
       "key": "sp500",
@@ -68,10 +68,10 @@
       "key": "usdkrw",
       "label": "원/달러",
       "group": "환율",
-      "value": 1335.7,
-      "chg_pct": -0.21,
+      "value": 1334.9,
+      "chg_pct": -0.27,
       "unit": "KRW",
-      "as_of": "2026-12-24T12:54:13+09:00",
+      "as_of": "2026-12-24T20:21:33+09:00",
       "market_status": "OPEN",
       "name": "미국 USD",
       "prev_close": null,
@@ -84,10 +84,10 @@
       "key": "wti",
       "label": "WTI 유가",
       "group": "원자재",
-      "value": 81.02,
-      "chg_pct": -3.94,
+      "value": 81.08,
+      "chg_pct": -3.87,
       "unit": "USD/BBL",
-      "as_of": "2026-12-23T21:05:00-06:00",
+      "as_of": "2026-12-24T05:05:00-06:00",
       "market_status": "OPEN",
       "name": "WTI",
       "prev_close": 84.34,
@@ -100,10 +100,10 @@
       "key": "gold",
       "label": "금",
       "group": "원자재",
-      "value": 3647.5,
-      "chg_pct": 1.11,
+      "value": 3664.7,
+      "chg_pct": 1.59,
       "unit": "USD/OZS",
-      "as_of": "2026-12-23T21:05:00-06:00",
+      "as_of": "2026-12-24T05:05:00-06:00",
       "market_status": "OPEN",
       "name": "국제 금",
       "prev_close": 3607.3,
@@ -116,11 +116,11 @@
       "key": "vix",
       "label": "VIX 공포지수",
       "group": "위험",
-      "value": 15.68,
-      "chg_pct": -9.63,
+      "value": 15.58,
+      "chg_pct": -0.64,
       "unit": "pt",
-      "as_of": "2026-12-23T16:15:01-05:00",
-      "market_status": "CLOSE",
+      "as_of": "2026-12-24T06:10:50-05:00",
+      "market_status": "OPEN",
       "name": "VIX",
       "status": "ok",
       "reason": null,
@@ -131,11 +131,11 @@
       "key": "nikkei",
       "label": "니케이 225",
       "group": "아시아",
-      "value": 60607.42,
-      "chg_pct": 0.68,
+      "value": 60615.39,
+      "chg_pct": 0.7,
       "unit": "pt",
-      "as_of": "2026-12-24T12:41:57+09:00",
-      "market_status": "OPEN",
+      "as_of": "2026-12-24T15:45:03+09:00",
+      "market_status": "CLOSE",
       "name": "니케이 225",
       "status": "ok",
       "reason": null,
@@ -146,11 +146,11 @@
       "key": "hsi",
       "label": "항셍",
       "group": "아시아",
-      "value": 22620.82,
-      "chg_pct": 0.12,
+      "value": 22697.41,
+      "chg_pct": 0.46,
       "unit": "pt",
-      "as_of": "2026-12-24T11:41:57+08:00",
-      "market_status": "OPEN",
+      "as_of": "2026-12-24T12:09:14+08:00",
+      "market_status": "CLOSE",
       "name": "항셍",
       "status": "ok",
       "reason": null,
@@ -161,11 +161,11 @@
       "key": "ssec",
       "label": "상해종합",
       "group": "아시아",
-      "value": 3574.93,
-      "chg_pct": -0.1,
+      "value": 3583.72,
+      "chg_pct": 0.14,
       "unit": "pt",
-      "as_of": "2026-12-24T11:41:57+08:00",
-      "market_status": "OPEN",
+      "as_of": "2026-12-24T15:00:06+08:00",
+      "market_status": "CLOSE",
       "name": "상해종합",
       "status": "ok",
       "reason": null,
@@ -173,11 +173,55 @@
       "chg_source": "api"
     }
   },
-  "breadth": null,
-  "leading_sectors": [],
+  "breadth": {
+    "date": "2026-12-24",
+    "total": 300,
+    "up": 91,
+    "down": 202,
+    "flat": 7,
+    "up_ratio_pct": 30.3,
+    "down_ratio_pct": 67.3,
+    "leading_sectors": [
+      {
+        "sector": "반도체·IT",
+        "avg_chg_pct": 1.96,
+        "count": 17
+      },
+      {
+        "sector": "자동차",
+        "avg_chg_pct": 1.22,
+        "count": 7
+      },
+      {
+        "sector": "금융",
+        "avg_chg_pct": 0.5,
+        "count": 19
+      }
+    ],
+    "sector_count": 11
+  },
+  "leading_sectors": [
+    {
+      "sector": "반도체·IT",
+      "avg_chg_pct": 1.96,
+      "count": 17
+    },
+    {
+      "sector": "자동차",
+      "avg_chg_pct": 1.22,
+      "count": 7
+    },
+    {
+      "sector": "금융",
+      "avg_chg_pct": 0.5,
+      "count": 19
+    }
+  ],
   "missing": [],
-  "weather": "순풍",
-  "weather_score": 2,
-  "weather_tags": [],
-  "weather_reason": "미국 4지수 평균 +1.09% · VIX -9.63% 안정"
+  "weather": "보통",
+  "weather_score": 0,
+  "weather_tags": [
+    "시장폭약함"
+  ],
+  "weather_reason": "미국 4지수 평균 +1.09% · 국내 상승 비율 30.3%"
 }

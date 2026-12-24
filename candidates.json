@@ -1,21 +1,39 @@
 {
-  "updated_at": null,
-  "scan_date": null,
-  "target_date": null,
-  "market": null,
-  "market_weather": null,
-  "weather_score": null,
-  "weather_tags": [],
-  "weather_reason": null,
+  "updated_at": "2026-12-24T20:25:25+09:00",
+  "scan_date": "2026-12-24",
+  "target_date": "2026-12-28",
+  "market": {
+    "date": "2026-12-24",
+    "kospi_close": 5246.43,
+    "kospi_chg_pct": 0.44,
+    "kosdaq_close": 737.23,
+    "kosdaq_chg_pct": -0.45,
+    "score": 6.0,
+    "total": 10.0,
+    "flags": {
+      "kospi_above_ma20": true,
+      "kospi_above_ma60": false,
+      "kosdaq_above_ma20": true,
+      "kosdaq_above_ma60": false
+    },
+    "crash_block": false,
+    "summary": "코스피 5,246.43(+0.44%), 코스닥 737.23(-0.45%) · 시장 점수 6/10 (코스피 20일선 위, 코스닥 20일선 위)"
+  },
+  "market_weather": "보통",
+  "weather_score": 0,
+  "weather_tags": [
+    "시장폭약함"
+  ],
+  "weather_reason": "미국 4지수 평균 +1.09% · 국내 상승 비율 30.3%",
   "universe_count": 300,
-  "analyzed_count": 0,
-  "pool_count": 0,
-  "flow_ready_count": 0,
-  "candidate_count": 0,
+  "analyzed_count": 300,
+  "pool_count": 18,
+  "flow_ready_count": 18,
+  "candidate_count": 14,
   "grade_counts": {
-    "강함": 0,
-    "도전": 0,
-    "관찰": 0
+    "강함": 1,
+    "도전": 6,
+    "관찰": 7
   },
   "weights_used": {
     "volume": 20,
@@ -25,9 +43,4034 @@
     "risk": 15
   },
   "active_exit_policy": "기본",
-  "momentum_note": null,
-  "candidates": [],
-  "control_count": 0,
-  "control_note": "상위 후보와 같은 호가 체결·대응 규칙으로 채점하는 탈락 종목 대조군(날짜 시드 결정론적 랜덤 최대 5종목)",
-  "controls": []
+  "momentum_note": "마감 스캔에는 호가가 없어 ④ 장중 힘을 일봉 대용 점수로 계산했습니다(momentum_is_proxy=true). 장중 스냅샷부터는 5단계 호가 비율로 다시 채점합니다.",
+  "candidates": [
+    {
+      "rank": 1,
+      "code": "006120",
+      "name": "SK디스커버리",
+      "grade": "강함",
+      "score": 74.3,
+      "scores": {
+        "volume": 28.1,
+        "chart": 85.9,
+        "flow": 100.0,
+        "momentum": 71.0,
+        "risk": 77.0
+      },
+      "contrib": {
+        "volume": 5.6,
+        "chart": 21.5,
+        "flow": 25.0,
+        "momentum": 10.7,
+        "risk": 11.6
+      },
+      "raw": {
+        "volume": {
+          "amount": 7869982200,
+          "adv20": 5668004305,
+          "vol_ratio": 1.39,
+          "close_pos": 0.844,
+          "vol_quality": 1.17,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 66565.0,
+          "ma60": 65068.33,
+          "dist_ma20": 18.08,
+          "dist_ma60": 20.8,
+          "breakout_20": true,
+          "high_20": 78500,
+          "close_pos": 0.844,
+          "upper_wick_ratio": 0.156,
+          "body_ratio": 0.489,
+          "higher_lows_5d": true,
+          "ret_5d": 11.33,
+          "ret_20d": 22.43,
+          "up_days_10d": 8,
+          "from_high_pct": -0.88
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": 36.9,
+          "foreign_5d_eok": 61.4,
+          "organ_3d_eok": 22.9,
+          "organ_5d_eok": 29.9,
+          "combined_3d_eok": 59.7,
+          "combined_5d_eok": 91.3,
+          "today_foreign_eok": 24.4,
+          "today_organ_eok": 4.4,
+          "flow_adv_ratio": 1.054,
+          "foreign_3d_ratio": 0.65,
+          "organ_3d_ratio": 0.403,
+          "combined_5d_ratio": 1.611,
+          "dual_buy": true,
+          "consec_foreign": 10,
+          "consec_inst": 6,
+          "consec_dual": 6,
+          "flow_amount_krw": 5972754000,
+          "flow_amount_eok": 59.7,
+          "flow_tier": "50억+"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 84.4,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 1.87,
+          "first_30m_hold": null,
+          "strength_proxy": 99.6
+        },
+        "risk": {
+          "atr_pct": 6.12,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 4.36,
+          "chg_pct": 4.8,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 78600,
+      "open": 76400.0,
+      "high": 79300.0,
+      "low": 74800.0,
+      "prev_close": 75000.0,
+      "chg_pct": 4.8,
+      "atr_pct": 6.12,
+      "ma20": 66565,
+      "ma60": 65068,
+      "adv20": 5668004305,
+      "vol_ratio": 1.39,
+      "close_pos": 0.844,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 5972754000,
+      "flow_amount_eok": 59.7,
+      "flow_tier": "50억+",
+      "reason": "양봉 +4.8% · 거래대금 1.4배 · 외인 +37억·기관 +23억 · 60일선 +20.8% · 5일 +11.3% · 20일 고점 돌파",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "에너지·화학",
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "계약",
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "계약",
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "에스케이디스커버리(주) (정정)타법인주식및출자증권취득결정",
+            "url": null,
+            "source": "KOSCOM",
+            "datetime": "2026-12-24T17:11:08+09:00",
+            "kind": "공시"
+          },
+          {
+            "title": "에스케이디스커버리(주) (정정)타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+            "url": null,
+            "source": "KOSCOM",
+            "datetime": "2026-12-24T15:54:55+09:00",
+            "kind": "공시"
+          },
+          {
+            "title": "주가보다 더 큰 상속세…저PBR 지주사 '주주환원' 압박 커진다",
+            "url": "https://n.news.naver.com/mnews/article/123/0002396784",
+            "source": "조세일보",
+            "datetime": "2026-12-23T10:31:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 14,
+        "recent_title_count": 23,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 2,
+      "code": "086280",
+      "name": "현대글로비스",
+      "grade": "도전",
+      "score": 70.9,
+      "scores": {
+        "volume": 44.0,
+        "chart": 80.6,
+        "flow": 81.5,
+        "momentum": 55.1,
+        "risk": 89.0
+      },
+      "contrib": {
+        "volume": 8.8,
+        "chart": 20.1,
+        "flow": 20.4,
+        "momentum": 8.3,
+        "risk": 13.3
+      },
+      "raw": {
+        "volume": {
+          "amount": 64109955000,
+          "adv20": 31356762340,
+          "vol_ratio": 2.04,
+          "close_pos": 0.583,
+          "vol_quality": 1.19,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 215450.0,
+          "ma60": 200061.67,
+          "dist_ma20": 8.84,
+          "dist_ma60": 17.21,
+          "breakout_20": true,
+          "high_20": 232000,
+          "close_pos": 0.583,
+          "upper_wick_ratio": 0.417,
+          "body_ratio": 0.5,
+          "higher_lows_5d": true,
+          "ret_5d": 8.06,
+          "ret_20d": 18.79,
+          "up_days_10d": 7,
+          "from_high_pct": -1.05
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": 26.4,
+          "foreign_5d_eok": -125.4,
+          "organ_3d_eok": 152.2,
+          "organ_5d_eok": 415.9,
+          "combined_3d_eok": 178.6,
+          "combined_5d_eok": 290.5,
+          "today_foreign_eok": 55.3,
+          "today_organ_eok": 44.6,
+          "flow_adv_ratio": 0.57,
+          "foreign_3d_ratio": 0.084,
+          "organ_3d_ratio": 0.485,
+          "combined_5d_ratio": 0.926,
+          "dual_buy": true,
+          "consec_foreign": 2,
+          "consec_inst": 5,
+          "consec_dual": 2,
+          "flow_amount_krw": 17863240000,
+          "flow_amount_eok": 178.6,
+          "flow_tier": "50억+"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 58.3,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 0.65,
+          "first_30m_hold": null,
+          "strength_proxy": 86.7
+        },
+        "risk": {
+          "atr_pct": 3.49,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 1.52,
+          "chg_pct": 1.96,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 234500,
+      "open": 231500.0,
+      "high": 237000.0,
+      "low": 231000.0,
+      "prev_close": 230000.0,
+      "chg_pct": 1.96,
+      "atr_pct": 3.49,
+      "ma20": 215450,
+      "ma60": 200062,
+      "adv20": 31356762340,
+      "vol_ratio": 2.04,
+      "close_pos": 0.583,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 17863240000,
+      "flow_amount_eok": 178.6,
+      "flow_tier": "50억+",
+      "reason": "양봉 +2.0% · 거래대금 2.0배 · 외인 +26억·기관 +152억 · 60일선 +17.2% · 5일 +8.1% · 20일 고점 돌파",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "산업재",
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "흑자",
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "흑자",
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "크리스마스 이브 코스피, 미·중 무역 휴전 연장에 소폭 상승",
+            "url": "https://n.news.naver.com/mnews/article/648/0000053785",
+            "source": "비즈워치",
+            "datetime": "2026-12-24T16:42:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "‘아틀라스·로보택시’ 영상 공개에…현대차 5%·현대오토에버 10%↑...",
+            "url": "https://n.news.naver.com/mnews/article/011/0004696273",
+            "source": "서울경제",
+            "datetime": "2026-12-24T10:50:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "현대차, CES 기대감 4%대 강세…그룹주 동반 상승[핫종목]",
+            "url": "https://n.news.naver.com/mnews/article/421/0009363241",
+            "source": "뉴스1",
+            "datetime": "2026-12-24T09:52:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 8,
+        "recent_title_count": 14,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 3,
+      "code": "294870",
+      "name": "IPARK현대산업개발",
+      "grade": "도전",
+      "score": 70.9,
+      "scores": {
+        "volume": 21.4,
+        "chart": 92.5,
+        "flow": 75.0,
+        "momentum": 72.8,
+        "risk": 92.0
+      },
+      "contrib": {
+        "volume": 4.3,
+        "chart": 23.1,
+        "flow": 18.8,
+        "momentum": 10.9,
+        "risk": 13.8
+      },
+      "raw": {
+        "volume": {
+          "amount": 3887487600,
+          "adv20": 3185086430,
+          "vol_ratio": 1.22,
+          "close_pos": 0.826,
+          "vol_quality": 1.01,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 25192.5,
+          "ma60": 23822.5,
+          "dist_ma20": 9.56,
+          "dist_ma60": 15.86,
+          "breakout_20": true,
+          "high_20": 27000,
+          "close_pos": 0.826,
+          "upper_wick_ratio": 0.174,
+          "body_ratio": 0.609,
+          "higher_lows_5d": true,
+          "ret_5d": 6.36,
+          "ret_20d": 17.2,
+          "up_days_10d": 7,
+          "from_high_pct": -0.72
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -8.6,
+          "foreign_5d_eok": -17.7,
+          "organ_3d_eok": 35.7,
+          "organ_5d_eok": 64.9,
+          "combined_3d_eok": 27.1,
+          "combined_5d_eok": 47.2,
+          "today_foreign_eok": 3.1,
+          "today_organ_eok": 5.1,
+          "flow_adv_ratio": 0.851,
+          "foreign_3d_ratio": -0.269,
+          "organ_3d_ratio": 1.12,
+          "combined_5d_ratio": 1.482,
+          "dual_buy": false,
+          "consec_foreign": 1,
+          "consec_inst": 13,
+          "consec_dual": 1,
+          "flow_amount_krw": 2710526350,
+          "flow_amount_eok": 27.1,
+          "flow_tier": "20~50억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 82.6,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 0.19,
+          "first_30m_hold": null,
+          "strength_proxy": 100.4
+        },
+        "risk": {
+          "atr_pct": 3.91,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 2.35,
+          "chg_pct": 2.79,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 27600,
+      "open": 26900.0,
+      "high": 27800.0,
+      "low": 26650.0,
+      "prev_close": 26850.0,
+      "chg_pct": 2.79,
+      "atr_pct": 3.91,
+      "ma20": 25192,
+      "ma60": 23822,
+      "adv20": 3185086430,
+      "vol_ratio": 1.22,
+      "close_pos": 0.826,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 2710526350,
+      "flow_amount_eok": 27.1,
+      "flow_tier": "20~50억",
+      "reason": "양봉 +2.8% · 거래대금 1.2배 · 외인 -9억·기관 +36억 · 60일선 +15.9% · 5일 +6.4% · 20일 고점 돌파",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "산업재",
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "계약",
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "계약",
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "아이파크현대산업개발(주) 단일판매ㆍ공급계약체결",
+            "url": null,
+            "source": "KOSCOM",
+            "datetime": "2026-12-24T18:11:56+09:00",
+            "kind": "공시"
+          },
+          {
+            "title": "아이파크현대산업개발(주) (정정)단일판매ㆍ공급계약체결",
+            "url": null,
+            "source": "KOSCOM",
+            "datetime": "2026-12-24T17:58:19+09:00",
+            "kind": "공시"
+          },
+          {
+            "title": "백명식 금성피엠 회장, 한경협 최고경영자과정 총동문회장 추대",
+            "url": "https://n.news.naver.com/mnews/article/025/0003575083",
+            "source": "중앙일보",
+            "datetime": "2026-12-24T17:56:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 9,
+        "recent_title_count": 21,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 4,
+      "code": "064400",
+      "name": "LG씨엔에스",
+      "grade": "도전",
+      "score": 63.5,
+      "scores": {
+        "volume": 29.4,
+        "chart": 83.4,
+        "flow": 53.0,
+        "momentum": 80.0,
+        "risk": 77.0
+      },
+      "contrib": {
+        "volume": 5.9,
+        "chart": 20.9,
+        "flow": 13.2,
+        "momentum": 12.0,
+        "risk": 11.6
+      },
+      "raw": {
+        "volume": {
+          "amount": 284260500000,
+          "adv20": 203799267315,
+          "vol_ratio": 1.39,
+          "close_pos": 0.896,
+          "vol_quality": 1.25,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 90175.0,
+          "ma60": 77998.33,
+          "dist_ma20": 16.11,
+          "dist_ma60": 34.23,
+          "breakout_20": true,
+          "high_20": 103000,
+          "close_pos": 0.896,
+          "upper_wick_ratio": 0.104,
+          "body_ratio": 0.875,
+          "higher_lows_5d": true,
+          "ret_5d": 5.86,
+          "ret_20d": 59.12,
+          "up_days_10d": 8,
+          "from_high_pct": -0.95
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": 502.1,
+          "foreign_5d_eok": 632.0,
+          "organ_3d_eok": 51.0,
+          "organ_5d_eok": 362.3,
+          "combined_3d_eok": 553.1,
+          "combined_5d_eok": 994.3,
+          "today_foreign_eok": 147.3,
+          "today_organ_eok": -31.6,
+          "flow_adv_ratio": 0.271,
+          "foreign_3d_ratio": 0.246,
+          "organ_3d_ratio": 0.025,
+          "combined_5d_ratio": 0.488,
+          "dual_buy": true,
+          "consec_foreign": 3,
+          "consec_inst": 0,
+          "consec_dual": 0,
+          "flow_amount_krw": 55307713400,
+          "flow_amount_eok": 553.1,
+          "flow_tier": "50억+"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 89.6,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": -1.23,
+          "first_30m_hold": null,
+          "strength_proxy": 107.9
+        },
+        "risk": {
+          "atr_pct": 5.94,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 6.94,
+          "chg_pct": 7.38,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 104700,
+      "open": 96300.0,
+      "high": 105700.0,
+      "low": 96100.0,
+      "prev_close": 97500.0,
+      "chg_pct": 7.38,
+      "atr_pct": 5.94,
+      "ma20": 90175,
+      "ma60": 77998,
+      "adv20": 203799267315,
+      "vol_ratio": 1.39,
+      "close_pos": 0.896,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 55307713400,
+      "flow_amount_eok": 553.1,
+      "flow_tier": "50억+",
+      "reason": "양봉 +7.4% · 거래대금 1.4배 · 외인 +502억·기관 +51억 · 60일선 +34.2% · 5일 +5.9% · 20일 고점 돌파",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "반도체·IT",
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "계약",
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "계약",
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "넥스트레이드, 다음달 거래종목 630개로 확대…카카오 등 신규 편입",
+            "url": "https://n.news.naver.com/mnews/article/374/0000551320",
+            "source": "SBS Biz",
+            "datetime": "2026-12-24T18:00:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "외국인·개미 4조 던질 때 기관은 3.8조 담았다",
+            "url": "https://n.news.naver.com/mnews/article/037/0000039391",
+            "source": "주간동아",
+            "datetime": "2026-12-24T17:41:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "잇단 해킹에 뜨는 보안주…SI 기업까지 수혜 확산",
+            "url": "https://n.news.naver.com/mnews/article/018/0006430761",
+            "source": "이데일리",
+            "datetime": "2026-12-24T17:25:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 10,
+        "recent_title_count": 18,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 5,
+      "code": "005380",
+      "name": "현대차",
+      "grade": "도전",
+      "score": 61.2,
+      "scores": {
+        "volume": 45.3,
+        "chart": 54.5,
+        "flow": 82.1,
+        "momentum": 43.0,
+        "risk": 77.0
+      },
+      "contrib": {
+        "volume": 9.1,
+        "chart": 13.6,
+        "flow": 20.5,
+        "momentum": 6.5,
+        "risk": 11.6
+      },
+      "raw": {
+        "volume": {
+          "amount": 418889136000,
+          "adv20": 190417226800,
+          "vol_ratio": 2.2,
+          "close_pos": 0.467,
+          "vol_quality": 1.03,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 281800.0,
+          "ma60": 289083.33,
+          "dist_ma20": 15.68,
+          "dist_ma60": 12.77,
+          "breakout_20": false,
+          "high_20": 327500,
+          "close_pos": 0.467,
+          "upper_wick_ratio": 0.533,
+          "body_ratio": 0.422,
+          "higher_lows_5d": true,
+          "ret_5d": 22.33,
+          "ret_20d": 25.63,
+          "up_days_10d": 5,
+          "from_high_pct": -3.55
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": 450.2,
+          "foreign_5d_eok": 574.8,
+          "organ_3d_eok": 1241.0,
+          "organ_5d_eok": 1262.2,
+          "combined_3d_eok": 1691.2,
+          "combined_5d_eok": 1837.0,
+          "today_foreign_eok": -148.8,
+          "today_organ_eok": 238.0,
+          "flow_adv_ratio": 0.888,
+          "foreign_3d_ratio": 0.236,
+          "organ_3d_ratio": 0.652,
+          "combined_5d_ratio": 0.965,
+          "dual_buy": true,
+          "consec_foreign": 0,
+          "consec_inst": 4,
+          "consec_dual": 0,
+          "flow_amount_krw": 169123124000,
+          "flow_amount_eok": 1691.2,
+          "flow_tier": "50억+"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 46.7,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": -0.16,
+          "first_30m_hold": null,
+          "strength_proxy": 79.7
+        },
+        "risk": {
+          "atr_pct": 4.77,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 2.4,
+          "chg_pct": 2.84,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 326000,
+      "open": 316500.0,
+      "high": 338000.0,
+      "low": 315500.0,
+      "prev_close": 317000.0,
+      "chg_pct": 2.84,
+      "atr_pct": 4.77,
+      "ma20": 281800,
+      "ma60": 289083,
+      "adv20": 190417226800,
+      "vol_ratio": 2.2,
+      "close_pos": 0.467,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 169123124000,
+      "flow_amount_eok": 1691.2,
+      "flow_tier": "50억+",
+      "reason": "양봉 +2.8% · 거래대금 2.2배 · 외인 +450억·기관 +1241억 · 60일선 +12.8% · 5일 +22.3%",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "자동차",
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "실적",
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "실적",
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "외국인 매도에 발목…산타랠리 기대 못 미친 코스피",
+            "url": "https://n.news.naver.com/mnews/article/422/0000939585",
+            "source": "연합뉴스TV",
+            "datetime": "2026-12-24T20:21:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "BYD outsells Kia in EU for first time as plug-in hybrid push pays off",
+            "url": "https://n.news.naver.com/mnews/article/640/0000098633",
+            "source": "코리아중앙데일리",
+            "datetime": "2026-12-24T19:36:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "\"반도체 대기업 잘나갈 때 청년인재 키워야 中企도 살아\" ['반도체만 ...",
+            "url": "https://n.news.naver.com/mnews/article/014/0005624513",
+            "source": "파이낸셜뉴스",
+            "datetime": "2026-12-24T18:20:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 15,
+        "recent_title_count": 21,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 6,
+      "code": "036460",
+      "name": "한국가스공사",
+      "grade": "도전",
+      "score": 61.2,
+      "scores": {
+        "volume": 25.5,
+        "chart": 68.9,
+        "flow": 90.0,
+        "momentum": 29.3,
+        "risk": 80.1
+      },
+      "contrib": {
+        "volume": 5.1,
+        "chart": 17.2,
+        "flow": 22.5,
+        "momentum": 4.4,
+        "risk": 12.0
+      },
+      "raw": {
+        "volume": {
+          "amount": 12236155650,
+          "adv20": 6895230208,
+          "vol_ratio": 1.77,
+          "close_pos": 0.25,
+          "vol_quality": 0.44,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 36232.5,
+          "ma60": 36480.83,
+          "dist_ma20": 3.64,
+          "dist_ma60": 2.93,
+          "breakout_20": true,
+          "high_20": 37500,
+          "close_pos": 0.25,
+          "upper_wick_ratio": 0.75,
+          "body_ratio": 0.188,
+          "higher_lows_5d": false,
+          "ret_5d": 3.87,
+          "ret_20d": 5.33,
+          "up_days_10d": 5,
+          "from_high_pct": -1.57
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": 131.8,
+          "foreign_5d_eok": 91.8,
+          "organ_3d_eok": 119.2,
+          "organ_5d_eok": 121.1,
+          "combined_3d_eok": 251.0,
+          "combined_5d_eok": 212.9,
+          "today_foreign_eok": 41.8,
+          "today_organ_eok": 73.9,
+          "flow_adv_ratio": 3.641,
+          "foreign_3d_ratio": 1.912,
+          "organ_3d_ratio": 1.729,
+          "combined_5d_ratio": 3.087,
+          "dual_buy": true,
+          "consec_foreign": 3,
+          "consec_inst": 1,
+          "consec_dual": 1,
+          "flow_amount_krw": 25102263900,
+          "flow_amount_eok": 251.0,
+          "flow_tier": "50억+"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 25.0,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 0.13,
+          "first_30m_hold": null,
+          "strength_proxy": 65.3
+        },
+        "risk": {
+          "atr_pct": 2.39,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 0.1,
+          "chg_pct": 0.54,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 37550,
+      "open": 37400.0,
+      "high": 38150.0,
+      "low": 37350.0,
+      "prev_close": 37350.0,
+      "chg_pct": 0.54,
+      "atr_pct": 2.39,
+      "ma20": 36232,
+      "ma60": 36481,
+      "adv20": 6895230208,
+      "vol_ratio": 1.77,
+      "close_pos": 0.25,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 25102263900,
+      "flow_amount_eok": 251.0,
+      "flow_tier": "50억+",
+      "reason": "양봉 +0.5% · 거래대금 1.8배 · 외인 +132억·기관 +119억 · 60일선 +2.9% · 5일 +3.9% · 20일 고점 돌파",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "유틸리티·기타",
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "수주",
+          "계약",
+          "실적",
+          "인수"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "수주",
+          "계약",
+          "실적",
+          "인수"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "경제력만 보면 'AA+'인데… 부채·안보에 깎인 韓신용등급",
+            "url": "https://n.news.naver.com/mnews/article/014/0005624493",
+            "source": "파이낸셜뉴스",
+            "datetime": "2026-12-24T18:12:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "코스닥 입성한 제논, AI 플랫폼 확대·수익성 강화 속도",
+            "url": "https://n.news.naver.com/mnews/article/092/0002450869",
+            "source": "지디넷코리아",
+            "datetime": "2026-12-24T10:58:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "한국가스공사(주) 풍문 또는 보도에 대한 해명(미확정)",
+            "url": null,
+            "source": "KOSCOM",
+            "datetime": "2026-12-24T09:14:30+09:00",
+            "kind": "공시"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 9,
+        "recent_title_count": 17,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 7,
+      "code": "012330",
+      "name": "현대모비스",
+      "grade": "도전",
+      "score": 60.0,
+      "scores": {
+        "volume": 14.9,
+        "chart": 73.6,
+        "flow": 71.1,
+        "momentum": 62.2,
+        "risk": 77.0
+      },
+      "contrib": {
+        "volume": 3.0,
+        "chart": 18.4,
+        "flow": 17.8,
+        "momentum": 9.3,
+        "risk": 11.6
+      },
+      "raw": {
+        "volume": {
+          "amount": 169829173000,
+          "adv20": 156916683800,
+          "vol_ratio": 1.08,
+          "close_pos": 0.75,
+          "vol_quality": 0.81,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 383950.0,
+          "ma60": 361375.0,
+          "dist_ma20": 20.07,
+          "dist_ma60": 27.57,
+          "breakout_20": true,
+          "high_20": 457500,
+          "close_pos": 0.75,
+          "upper_wick_ratio": 0.25,
+          "body_ratio": 0.545,
+          "higher_lows_5d": true,
+          "ret_5d": 17.3,
+          "ret_20d": 38.86,
+          "up_days_10d": 7,
+          "from_high_pct": -1.18
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -404.5,
+          "foreign_5d_eok": -839.2,
+          "organ_3d_eok": 1531.8,
+          "organ_5d_eok": 2686.3,
+          "combined_3d_eok": 1127.3,
+          "combined_5d_eok": 1847.0,
+          "today_foreign_eok": -55.0,
+          "today_organ_eok": 160.8,
+          "flow_adv_ratio": 0.718,
+          "foreign_3d_ratio": -0.258,
+          "organ_3d_ratio": 0.976,
+          "combined_5d_ratio": 1.177,
+          "dual_buy": false,
+          "consec_foreign": 0,
+          "consec_inst": 11,
+          "consec_dual": 0,
+          "flow_amount_krw": 112733034000,
+          "flow_amount_eok": 1127.3,
+          "flow_tier": "50억+"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 75.0,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 0.9,
+          "first_30m_hold": null,
+          "strength_proxy": 95.7
+        },
+        "risk": {
+          "atr_pct": 4.87,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 3.16,
+          "chg_pct": 3.6,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 461000,
+      "open": 449000.0,
+      "high": 466500.0,
+      "low": 444500.0,
+      "prev_close": 445000.0,
+      "chg_pct": 3.6,
+      "atr_pct": 4.87,
+      "ma20": 383950,
+      "ma60": 361375,
+      "adv20": 156916683800,
+      "vol_ratio": 1.08,
+      "close_pos": 0.75,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 112733034000,
+      "flow_amount_eok": 1127.3,
+      "flow_tier": "50억+",
+      "reason": "양봉 +3.6% · 거래대금 1.1배 · 외인 -404억·기관 +1532억 · 60일선 +27.6% · 5일 +17.3% · 20일 고점 돌파",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "자동차",
+      "catalyst": {
+        "status": "ok",
+        "tags": [],
+        "bad_tags": [],
+        "good_tags": [],
+        "sentiment": "중립",
+        "titles": [
+          {
+            "title": "“5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감",
+            "url": "https://n.news.naver.com/mnews/article/138/0002253322",
+            "source": "디지털데일리",
+            "datetime": "2026-12-24T17:43:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "외국인·개미 4조 던질 때 기관은 3.8조 담았다",
+            "url": "https://n.news.naver.com/mnews/article/037/0000039391",
+            "source": "주간동아",
+            "datetime": "2026-12-24T17:41:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
+            "url": "https://n.news.naver.com/mnews/article/015/0005369541",
+            "source": "한국경제",
+            "datetime": "2026-12-24T17:37:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 10,
+        "recent_title_count": 20,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 8,
+      "code": "000120",
+      "name": "CJ대한통운",
+      "grade": "관찰",
+      "score": 59.3,
+      "scores": {
+        "volume": 39.3,
+        "chart": 72.5,
+        "flow": 39.7,
+        "momentum": 63.7,
+        "risk": 92.0
+      },
+      "contrib": {
+        "volume": 7.9,
+        "chart": 18.1,
+        "flow": 9.9,
+        "momentum": 9.6,
+        "risk": 13.8
+      },
+      "raw": {
+        "volume": {
+          "amount": 7071941000,
+          "adv20": 3868046305,
+          "vol_ratio": 1.83,
+          "close_pos": 0.659,
+          "vol_quality": 1.21,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 70995.0,
+          "ma60": 69236.67,
+          "dist_ma20": 1.13,
+          "dist_ma60": 3.7,
+          "breakout_20": false,
+          "high_20": 75800,
+          "close_pos": 0.659,
+          "upper_wick_ratio": 0.341,
+          "body_ratio": 0.537,
+          "higher_lows_5d": false,
+          "ret_5d": 6.06,
+          "ret_20d": 2.72,
+          "up_days_10d": 4,
+          "from_high_pct": -1.91
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": 0.6,
+          "foreign_5d_eok": -28.7,
+          "organ_3d_eok": 8.0,
+          "organ_5d_eok": -10.8,
+          "combined_3d_eok": 8.6,
+          "combined_5d_eok": -39.5,
+          "today_foreign_eok": -7.9,
+          "today_organ_eok": 10.1,
+          "flow_adv_ratio": 0.222,
+          "foreign_3d_ratio": 0.016,
+          "organ_3d_ratio": 0.206,
+          "combined_5d_ratio": -1.02,
+          "dual_buy": true,
+          "consec_foreign": 0,
+          "consec_inst": 2,
+          "consec_dual": 0,
+          "flow_amount_krw": 858373300,
+          "flow_amount_eok": 8.6,
+          "flow_tier": "<20억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 65.9,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 0.72,
+          "first_30m_hold": null,
+          "strength_proxy": 91.0
+        },
+        "risk": {
+          "atr_pct": 3.34,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 3.47,
+          "chg_pct": 3.91,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 71800,
+      "open": 69600.0,
+      "high": 73200.0,
+      "low": 69100.0,
+      "prev_close": 69100.0,
+      "chg_pct": 3.91,
+      "atr_pct": 3.34,
+      "ma20": 70995,
+      "ma60": 69237,
+      "adv20": 3868046305,
+      "vol_ratio": 1.83,
+      "close_pos": 0.659,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 858373300,
+      "flow_amount_eok": 8.6,
+      "flow_tier": "<20억",
+      "reason": "양봉 +3.9% · 거래대금 1.8배 · 외인 +1억·기관 +8억 · 60일선 +3.7% · 5일 +6.1%",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "기타",
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "CJ대한통운 “배송 서비스 챗봇에서 개인정보 유출…이름·동 단위 주...",
+            "url": "https://n.news.naver.com/mnews/article/056/0012319809",
+            "source": "KBS",
+            "datetime": "2026-12-24T16:29:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "반값택배 넘어 퀵서비스까지…편의점, 생활물류 경쟁 확대",
+            "url": "https://n.news.naver.com/mnews/article/629/0000565233",
+            "source": "더팩트",
+            "datetime": "2026-12-24T15:50:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "자회사 매출은 넣고 탄소배출은 빼고…ESG 공시의 빈틈",
+            "url": "https://n.news.naver.com/mnews/article/648/0000053781",
+            "source": "비즈워치",
+            "datetime": "2026-12-24T15:23:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 14,
+        "recent_title_count": 20,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 9,
+      "code": "001430",
+      "name": "세아베스틸지주",
+      "grade": "관찰",
+      "score": 56.4,
+      "scores": {
+        "volume": 35.3,
+        "chart": 84.6,
+        "flow": 29.9,
+        "momentum": 61.1,
+        "risk": 77.0
+      },
+      "contrib": {
+        "volume": 7.1,
+        "chart": 21.1,
+        "flow": 7.5,
+        "momentum": 9.2,
+        "risk": 11.6
+      },
+      "raw": {
+        "volume": {
+          "amount": 14465130400,
+          "adv20": 8364276080,
+          "vol_ratio": 1.73,
+          "close_pos": 0.64,
+          "vol_quality": 1.11,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 37540.0,
+          "ma60": 35501.67,
+          "dist_ma20": 8.15,
+          "dist_ma60": 14.36,
+          "breakout_20": true,
+          "high_20": 40200,
+          "close_pos": 0.64,
+          "upper_wick_ratio": 0.36,
+          "body_ratio": 0.547,
+          "higher_lows_5d": true,
+          "ret_5d": 8.7,
+          "ret_20d": 18.71,
+          "up_days_10d": 4,
+          "from_high_pct": -3.22
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -31.3,
+          "foreign_5d_eok": -29.7,
+          "organ_3d_eok": 38.2,
+          "organ_5d_eok": 38.2,
+          "combined_3d_eok": 6.9,
+          "combined_5d_eok": 8.5,
+          "today_foreign_eok": -1.1,
+          "today_organ_eok": 2.0,
+          "flow_adv_ratio": 0.082,
+          "foreign_3d_ratio": -0.374,
+          "organ_3d_ratio": 0.456,
+          "combined_5d_ratio": 0.101,
+          "dual_buy": false,
+          "consec_foreign": 0,
+          "consec_inst": 3,
+          "consec_dual": 0,
+          "flow_amount_krw": 688915950,
+          "flow_amount_eok": 6.9,
+          "flow_tier": "<20억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 64.0,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 1.31,
+          "first_30m_hold": null,
+          "strength_proxy": 90.2
+        },
+        "risk": {
+          "atr_pct": 5.49,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 6.26,
+          "chg_pct": 6.7,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 40600,
+      "open": 38550.0,
+      "high": 41950.0,
+      "low": 38200.0,
+      "prev_close": 38050.0,
+      "chg_pct": 6.7,
+      "atr_pct": 5.49,
+      "ma20": 37540,
+      "ma60": 35502,
+      "adv20": 8364276080,
+      "vol_ratio": 1.73,
+      "close_pos": 0.64,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 688915950,
+      "flow_amount_eok": 6.9,
+      "flow_tier": "<20억",
+      "reason": "양봉 +6.7% · 거래대금 1.7배 · 외인 -31억·기관 +38억 · 60일선 +14.4% · 5일 +8.7% · 20일 고점 돌파",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "기타",
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "(주)세아베스틸지주 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
+            "url": null,
+            "source": "KOSCOM",
+            "datetime": "2026-12-24T13:10:27+09:00",
+            "kind": "공시"
+          },
+          {
+            "title": "'세아' 미국 항공우주 시장 공략 '시동'..내년 1분기 상업생산",
+            "url": "https://n.news.naver.com/mnews/article/008/0005459620",
+            "source": "머니투데이",
+            "datetime": "2026-12-23T17:20:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "“전기요금 깎아준다고?” 철강사 반색",
+            "url": "https://n.news.naver.com/mnews/article/050/0000114837",
+            "source": "한경비즈니스",
+            "datetime": "2026-12-23T10:37:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 8,
+        "recent_title_count": 15,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 10,
+      "code": "011170",
+      "name": "롯데케미칼",
+      "grade": "관찰",
+      "score": 55.9,
+      "scores": {
+        "volume": 23.8,
+        "chart": 75.9,
+        "flow": 51.6,
+        "momentum": 52.3,
+        "risk": 76.1
+      },
+      "contrib": {
+        "volume": 4.8,
+        "chart": 19.0,
+        "flow": 12.9,
+        "momentum": 7.8,
+        "risk": 11.4
+      },
+      "raw": {
+        "volume": {
+          "amount": 7954707300,
+          "adv20": 5536956022,
+          "vol_ratio": 1.44,
+          "close_pos": 0.576,
+          "vol_quality": 0.83,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 50260.0,
+          "ma60": 50343.33,
+          "dist_ma20": 15.2,
+          "dist_ma60": 15.01,
+          "breakout_20": true,
+          "high_20": 57300,
+          "close_pos": 0.576,
+          "upper_wick_ratio": 0.424,
+          "body_ratio": 0.424,
+          "higher_lows_5d": true,
+          "ret_5d": 6.83,
+          "ret_20d": 32.65,
+          "up_days_10d": 5,
+          "from_high_pct": -2.36
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -5.3,
+          "foreign_5d_eok": -39.2,
+          "organ_3d_eok": 39.4,
+          "organ_5d_eok": 59.7,
+          "combined_3d_eok": 34.1,
+          "combined_5d_eok": 20.5,
+          "today_foreign_eok": -3.4,
+          "today_organ_eok": 6.8,
+          "flow_adv_ratio": 0.616,
+          "foreign_3d_ratio": -0.095,
+          "organ_3d_ratio": 0.711,
+          "combined_5d_ratio": 0.37,
+          "dual_buy": false,
+          "consec_foreign": 0,
+          "consec_inst": 2,
+          "consec_dual": 0,
+          "flow_amount_krw": 3411580500,
+          "flow_amount_eok": 34.1,
+          "flow_tier": "20~50억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 57.6,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": -0.18,
+          "first_30m_hold": null,
+          "strength_proxy": 85.1
+        },
+        "risk": {
+          "atr_pct": 5.32,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 1.86,
+          "chg_pct": 2.3,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 57900,
+      "open": 56500.0,
+      "high": 59300.0,
+      "low": 56000.0,
+      "prev_close": 56600.0,
+      "chg_pct": 2.3,
+      "atr_pct": 5.32,
+      "ma20": 50260,
+      "ma60": 50343,
+      "adv20": 5536956022,
+      "vol_ratio": 1.44,
+      "close_pos": 0.576,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 3411580500,
+      "flow_amount_eok": 34.1,
+      "flow_tier": "20~50억",
+      "reason": "양봉 +2.3% · 거래대금 1.4배 · 외인 -5억·기관 +39억 · 60일선 +15.0% · 5일 +6.8% · 20일 고점 돌파",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "에너지·화학",
+      "catalyst": {
+        "status": "ok",
+        "tags": [],
+        "bad_tags": [],
+        "good_tags": [],
+        "sentiment": "중립",
+        "titles": [
+          {
+            "title": "“내년에 봅시다” 열흘 쉬는 기업들",
+            "url": "https://n.news.naver.com/mnews/article/050/0000114892",
+            "source": "한경비즈니스",
+            "datetime": "2026-12-24T11:30:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "\"연말연시 그냥 쉬세요\" 10일 휴가 주는 회사가 있다고?",
+            "url": "https://n.news.naver.com/mnews/article/018/0006430507",
+            "source": "이데일리",
+            "datetime": "2026-12-24T10:28:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "[격변 2026] AI가 제조업 판 흔들고 주력산업 구조조정 본격화…산업...",
+            "url": "https://n.news.naver.com/mnews/article/119/0003170168",
+            "source": "데일리안",
+            "datetime": "2026-12-24T07:01:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 14,
+        "recent_title_count": 18,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 11,
+      "code": "011070",
+      "name": "LG이노텍",
+      "grade": "관찰",
+      "score": 55.7,
+      "scores": {
+        "volume": 33.2,
+        "chart": 89.9,
+        "flow": 15.4,
+        "momentum": 74.8,
+        "risk": 77.0
+      },
+      "contrib": {
+        "volume": 6.6,
+        "chart": 22.5,
+        "flow": 3.9,
+        "momentum": 11.2,
+        "risk": 11.6
+      },
+      "raw": {
+        "volume": {
+          "amount": 86516730000,
+          "adv20": 57405574500,
+          "vol_ratio": 1.51,
+          "close_pos": 0.868,
+          "vol_quality": 1.31,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 322600.0,
+          "ma60": 354983.33,
+          "dist_ma20": 14.69,
+          "dist_ma60": 4.23,
+          "breakout_20": true,
+          "high_20": 352000,
+          "close_pos": 0.868,
+          "upper_wick_ratio": 0.132,
+          "body_ratio": 0.642,
+          "higher_lows_5d": true,
+          "ret_5d": 13.32,
+          "ret_20d": 44.25,
+          "up_days_10d": 6,
+          "from_high_pct": -0.94
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -92.0,
+          "foreign_5d_eok": -113.0,
+          "organ_3d_eok": 85.6,
+          "organ_5d_eok": 131.1,
+          "combined_3d_eok": -6.3,
+          "combined_5d_eok": 18.1,
+          "today_foreign_eok": 1.3,
+          "today_organ_eok": 33.9,
+          "flow_adv_ratio": -0.011,
+          "foreign_3d_ratio": -0.16,
+          "organ_3d_ratio": 0.149,
+          "combined_5d_ratio": 0.031,
+          "dual_buy": false,
+          "consec_foreign": 1,
+          "consec_inst": 5,
+          "consec_dual": 1,
+          "flow_amount_krw": -632374500,
+          "flow_amount_eok": -6.3,
+          "flow_tier": "<20억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 86.8,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 1.44,
+          "first_30m_hold": null,
+          "strength_proxy": 103.0
+        },
+        "risk": {
+          "atr_pct": 5.72,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 5.88,
+          "chg_pct": 6.32,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 370000,
+      "open": 353000.0,
+      "high": 373500.0,
+      "low": 347000.0,
+      "prev_close": 348000.0,
+      "chg_pct": 6.32,
+      "atr_pct": 5.72,
+      "ma20": 322600,
+      "ma60": 354983,
+      "adv20": 57405574500,
+      "vol_ratio": 1.51,
+      "close_pos": 0.868,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": -632374500,
+      "flow_amount_eok": -6.3,
+      "flow_tier": "<20억",
+      "reason": "양봉 +6.3% · 거래대금 1.5배 · 외인 -92억·기관 +86억 · 60일선 +4.2% · 5일 +13.3% · 20일 고점 돌파",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "반도체·IT",
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "빅테크가 줄 서서 사가는 AI기판…삼성전기·LG이노텍 주목할 이유 [반...",
+            "url": "https://n.news.naver.com/mnews/article/009/0005782557",
+            "source": "매일경제",
+            "datetime": "2026-12-24T17:49:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
+            "url": "https://n.news.naver.com/mnews/article/081/0003712071",
+            "source": "서울신문",
+            "datetime": "2026-12-24T16:01:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "\"머리 다음은 팔다리\"…6년 뒤 1290조 시장 열린다 [피지컬AI 증시 밸류...",
+            "url": "https://n.news.naver.com/mnews/article/015/0005369300",
+            "source": "한국경제",
+            "datetime": "2026-12-24T09:01:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 13,
+        "recent_title_count": 17,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 12,
+      "code": "066570",
+      "name": "LG전자",
+      "grade": "관찰",
+      "score": 55.4,
+      "scores": {
+        "volume": 30.0,
+        "chart": 71.5,
+        "flow": 38.2,
+        "momentum": 69.3,
+        "risk": 77.0
+      },
+      "contrib": {
+        "volume": 6.0,
+        "chart": 17.9,
+        "flow": 9.6,
+        "momentum": 10.4,
+        "risk": 11.6
+      },
+      "raw": {
+        "volume": {
+          "amount": 180175022400,
+          "adv20": 120838471410,
+          "vol_ratio": 1.49,
+          "close_pos": 0.763,
+          "vol_quality": 1.14,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 156760.0,
+          "ma60": 158371.67,
+          "dist_ma20": 13.29,
+          "dist_ma60": 12.14,
+          "breakout_20": false,
+          "high_20": 179400,
+          "close_pos": 0.763,
+          "upper_wick_ratio": 0.237,
+          "body_ratio": 0.629,
+          "higher_lows_5d": true,
+          "ret_5d": 9.56,
+          "ret_20d": 31.26,
+          "up_days_10d": 9,
+          "from_high_pct": -1.28
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -357.5,
+          "foreign_5d_eok": -345.3,
+          "organ_3d_eok": 486.9,
+          "organ_5d_eok": 1172.2,
+          "combined_3d_eok": 129.3,
+          "combined_5d_eok": 826.8,
+          "today_foreign_eok": -62.8,
+          "today_organ_eok": 105.7,
+          "flow_adv_ratio": 0.107,
+          "foreign_3d_ratio": -0.296,
+          "organ_3d_ratio": 0.403,
+          "combined_5d_ratio": 0.684,
+          "dual_buy": false,
+          "consec_foreign": 0,
+          "consec_inst": 8,
+          "consec_dual": 0,
+          "flow_amount_krw": 12932231400,
+          "flow_amount_eok": 129.3,
+          "flow_tier": "50억+"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 76.3,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 1.0,
+          "first_30m_hold": null,
+          "strength_proxy": 97.6
+        },
+        "risk": {
+          "atr_pct": 4.98,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 4.15,
+          "chg_pct": 4.59,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 177600,
+      "open": 171500.0,
+      "high": 179900.0,
+      "low": 170200.0,
+      "prev_close": 169800.0,
+      "chg_pct": 4.59,
+      "atr_pct": 4.98,
+      "ma20": 156760,
+      "ma60": 158372,
+      "adv20": 120838471410,
+      "vol_ratio": 1.49,
+      "close_pos": 0.763,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 12932231400,
+      "flow_amount_eok": 129.3,
+      "flow_tier": "50억+",
+      "reason": "양봉 +4.6% · 거래대금 1.5배 · 외인 -358억·기관 +487억 · 60일선 +12.1% · 5일 +9.6%",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "반도체·IT",
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "수주"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "수주"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "1년 새 30% 비싸진 노트북… 구독 서비스로 수요 되살린다",
+            "url": "https://n.news.naver.com/mnews/article/014/0005624484",
+            "source": "파이낸셜뉴스",
+            "datetime": "2026-12-24T18:10:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "외국인·개미 4조 던질 때 기관은 3.8조 담았다",
+            "url": "https://n.news.naver.com/mnews/article/037/0000039391",
+            "source": "주간동아",
+            "datetime": "2026-12-24T17:41:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "가트너가 찍은 韓 기업…LG씨엔에스 ‘불기둥’ [오늘, 이 종목]",
+            "url": "https://n.news.naver.com/mnews/article/024/0000110575",
+            "source": "매경이코노미",
+            "datetime": "2026-12-24T16:51:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 14,
+        "recent_title_count": 15,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 13,
+      "code": "002380",
+      "name": "KCC",
+      "grade": "관찰",
+      "score": 53.7,
+      "scores": {
+        "volume": 11.3,
+        "chart": 55.8,
+        "flow": 82.7,
+        "momentum": 39.6,
+        "risk": 72.6
+      },
+      "contrib": {
+        "volume": 2.3,
+        "chart": 13.9,
+        "flow": 20.7,
+        "momentum": 5.9,
+        "risk": 10.9
+      },
+      "raw": {
+        "volume": {
+          "amount": 9898999000,
+          "adv20": 8952832150,
+          "vol_ratio": 1.11,
+          "close_pos": 0.485,
+          "vol_quality": 0.54,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 425600.0,
+          "ma60": 406258.33,
+          "dist_ma20": 9.73,
+          "dist_ma60": 14.95,
+          "breakout_20": false,
+          "high_20": 475000,
+          "close_pos": 0.485,
+          "upper_wick_ratio": 0.515,
+          "body_ratio": 0.121,
+          "higher_lows_5d": true,
+          "ret_5d": 2.86,
+          "ret_20d": 38.78,
+          "up_days_10d": 7,
+          "from_high_pct": -1.79
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": 44.5,
+          "foreign_5d_eok": 45.2,
+          "organ_3d_eok": 21.5,
+          "organ_5d_eok": 29.7,
+          "combined_3d_eok": 66.0,
+          "combined_5d_eok": 74.9,
+          "today_foreign_eok": 36.0,
+          "today_organ_eok": 15.9,
+          "flow_adv_ratio": 0.737,
+          "foreign_3d_ratio": 0.497,
+          "organ_3d_ratio": 0.24,
+          "combined_5d_ratio": 0.837,
+          "dual_buy": true,
+          "consec_foreign": 4,
+          "consec_inst": 1,
+          "consec_dual": 1,
+          "flow_amount_krw": 6597601500,
+          "flow_amount_eok": 66.0,
+          "flow_tier": "50억+"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 48.5,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 1.31,
+          "first_30m_hold": null,
+          "strength_proxy": 76.1
+        },
+        "risk": {
+          "atr_pct": 5.22,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 1.3,
+          "chg_pct": 1.74,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 467000,
+      "open": 465000.0,
+      "high": 475500.0,
+      "low": 459000.0,
+      "prev_close": 459000.0,
+      "chg_pct": 1.74,
+      "atr_pct": 5.22,
+      "ma20": 425600,
+      "ma60": 406258,
+      "adv20": 8952832150,
+      "vol_ratio": 1.11,
+      "close_pos": 0.485,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 6597601500,
+      "flow_amount_eok": 66.0,
+      "flow_tier": "50억+",
+      "reason": "양봉 +1.7% · 거래대금 1.1배 · 외인 +44억·기관 +22억 · 60일선 +14.9% · 5일 +2.9%",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "기타",
+      "catalyst": {
+        "status": "ok",
+        "tags": [],
+        "bad_tags": [],
+        "good_tags": [],
+        "sentiment": "중립",
+        "titles": [
+          {
+            "title": "태어났을 뿐인데 ‘떼부자’ 됐다…주식재산 3세에 145억, 13세에 308억...",
+            "url": "https://n.news.naver.com/mnews/article/011/0004696111",
+            "source": "서울경제",
+            "datetime": "2026-12-23T23:13:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "'로봇 기술력 UP' 시스윈로보틱스, 자율주행 특허 잇단 획득",
+            "url": "https://n.news.naver.com/mnews/article/030/0003500118",
+            "source": "전자신문",
+            "datetime": "2026-12-23T11:44:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "KCC, AI 기반 자동차 보수 조색 기술로 IR52 장영실상 수상",
+            "url": "https://n.news.naver.com/mnews/article/629/0000564313",
+            "source": "더팩트",
+            "datetime": "2026-12-22T14:23:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 13,
+        "recent_title_count": 20,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": 14,
+      "code": "088350",
+      "name": "한화생명",
+      "grade": "관찰",
+      "score": 53.2,
+      "scores": {
+        "volume": 29.5,
+        "chart": 63.8,
+        "flow": 44.0,
+        "momentum": 43.8,
+        "risk": 92.0
+      },
+      "contrib": {
+        "volume": 5.9,
+        "chart": 15.9,
+        "flow": 11.0,
+        "momentum": 6.6,
+        "risk": 13.8
+      },
+      "raw": {
+        "volume": {
+          "amount": 16155783500,
+          "adv20": 9229630865,
+          "vol_ratio": 1.75,
+          "close_pos": 0.413,
+          "vol_quality": 0.72,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 3853.75,
+          "ma60": 4112.42,
+          "dist_ma20": 6.39,
+          "dist_ma60": -0.3,
+          "breakout_20": true,
+          "high_20": 4025,
+          "close_pos": 0.413,
+          "upper_wick_ratio": 0.587,
+          "body_ratio": 0.37,
+          "higher_lows_5d": true,
+          "ret_5d": 5.67,
+          "ret_20d": 17.99,
+          "up_days_10d": 6,
+          "from_high_pct": -3.19
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -16.0,
+          "foreign_5d_eok": -49.9,
+          "organ_3d_eok": 44.2,
+          "organ_5d_eok": 90.9,
+          "combined_3d_eok": 28.2,
+          "combined_5d_eok": 41.1,
+          "today_foreign_eok": -3.8,
+          "today_organ_eok": 12.4,
+          "flow_adv_ratio": 0.306,
+          "foreign_3d_ratio": -0.173,
+          "organ_3d_ratio": 0.479,
+          "combined_5d_ratio": 0.445,
+          "dual_buy": false,
+          "consec_foreign": 0,
+          "consec_inst": 6,
+          "consec_dual": 0,
+          "flow_amount_krw": 2820211445,
+          "flow_amount_eok": 28.2,
+          "flow_tier": "20~50억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 41.3,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 0.37,
+          "first_30m_hold": null,
+          "strength_proxy": 76.2
+        },
+        "risk": {
+          "atr_pct": 4.21,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 2.06,
+          "chg_pct": 2.5,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 4100,
+      "open": 4015.0,
+      "high": 4235.0,
+      "low": 4005.0,
+      "prev_close": 4000.0,
+      "chg_pct": 2.5,
+      "atr_pct": 4.21,
+      "ma20": 3854,
+      "ma60": 4112,
+      "adv20": 9229630865,
+      "vol_ratio": 1.75,
+      "close_pos": 0.413,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 2820211445,
+      "flow_amount_eok": 28.2,
+      "flow_tier": "20~50억",
+      "reason": "양봉 +2.5% · 거래대금 1.8배 · 외인 -16억·기관 +44억 · 60일선 -0.3% · 5일 +5.7% · 20일 고점 돌파",
+      "role": "candidate",
+      "source": "마감후보",
+      "sector": "기타",
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "CES 2027이 찍은 로봇·자율주행 [한경 프리미엄9 TODAY]",
+            "url": "https://n.news.naver.com/mnews/article/015/0005369582",
+            "source": "한국경제",
+            "datetime": "2026-12-24T17:58:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일)",
+            "url": "https://n.news.naver.com/mnews/article/015/0005369492",
+            "source": "한국경제",
+            "datetime": "2026-12-24T16:14:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "한화생명, 임직원이 만든 AI 에이전트 3400개 돌파…업무혁신 속도",
+            "url": "https://n.news.naver.com/mnews/article/030/0003500483",
+            "source": "전자신문",
+            "datetime": "2026-12-24T12:03:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 12,
+        "recent_title_count": 14,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    }
+  ],
+  "exploration": {
+    "method": "diversified_round_robin",
+    "min_score": 50.0,
+    "limit": 15,
+    "pool_size": 14,
+    "bucket_counts": {
+      "70~79": 3,
+      "60~69": 4,
+      "50~59": 7
+    },
+    "note": "그림자 탐색 문턱 50점 이상 · 점수 구간별 라운드로빈(80+ 0종 · 70~79 3종 · 60~69 4종 · 50~59 7종)"
+  },
+  "min_score_threshold": 72.0,
+  "min_flow_tier": "20~50억",
+  "control_count": 10,
+  "control_note": "상위 후보와 같은 호가 체결·대응 규칙으로 채점하는 탈락 종목 대조군(날짜 시드 결정론적 랜덤 최대 10종목)",
+  "controls": [
+    {
+      "rank": null,
+      "code": "029780",
+      "name": "삼성카드",
+      "grade": "관찰",
+      "score": 53.6,
+      "scores": {
+        "volume": 2.4,
+        "chart": 77.0,
+        "flow": 66.5,
+        "momentum": 40.4,
+        "risk": 74.6
+      },
+      "contrib": {
+        "volume": 0.5,
+        "chart": 19.2,
+        "flow": 16.6,
+        "momentum": 6.1,
+        "risk": 11.2
+      },
+      "raw": {
+        "volume": {
+          "amount": 2018965000,
+          "adv20": 5496397892,
+          "vol_ratio": 0.37,
+          "close_pos": 0.412,
+          "vol_quality": 0.15,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 42885.0,
+          "ma60": 42050.83,
+          "dist_ma20": 3.77,
+          "dist_ma60": 5.82,
+          "breakout_20": false,
+          "high_20": 44900,
+          "close_pos": 0.412,
+          "upper_wick_ratio": 0.118,
+          "body_ratio": 0.471,
+          "higher_lows_5d": true,
+          "ret_5d": 7.23,
+          "ret_20d": 8.27,
+          "up_days_10d": 6,
+          "from_high_pct": -1.11
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -0.4,
+          "foreign_5d_eok": -0.1,
+          "organ_3d_eok": 36.8,
+          "organ_5d_eok": 55.0,
+          "combined_3d_eok": 36.4,
+          "combined_5d_eok": 54.9,
+          "today_foreign_eok": 0.2,
+          "today_organ_eok": 12.7,
+          "flow_adv_ratio": 0.663,
+          "foreign_3d_ratio": -0.007,
+          "organ_3d_ratio": 0.67,
+          "combined_5d_ratio": 0.999,
+          "dual_buy": false,
+          "consec_foreign": 1,
+          "consec_inst": 5,
+          "consec_dual": 1,
+          "flow_amount_krw": 3644485800,
+          "flow_amount_eok": 36.4,
+          "flow_tier": "20~50억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 41.2,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 0.56,
+          "first_30m_hold": null,
+          "strength_proxy": 63.5
+        },
+        "risk": {
+          "atr_pct": 2.94,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": -0.78,
+          "chg_pct": -0.34,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 44500,
+      "open": 44900.0,
+      "high": 45000.0,
+      "low": 44150.0,
+      "prev_close": 44650.0,
+      "chg_pct": -0.34,
+      "atr_pct": 2.94,
+      "ma20": 42885,
+      "ma60": 42051,
+      "adv20": 5496397892,
+      "vol_ratio": 0.37,
+      "close_pos": 0.412,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 3644485800,
+      "flow_amount_eok": 36.4,
+      "flow_tier": "20~50억",
+      "reason": "양봉 -0.3% · 거래대금 0.4배 · 외인 -0억·기관 +37억 · 60일선 +5.8% · 5일 +7.2%",
+      "sector": "금융",
+      "rejected_stage": "1차 풀 탈락",
+      "role": "control",
+      "control_no": 1,
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "‘색동 날개’ 38년 역사 속으로…‘통합 대한항공’ 출범에 소환된 ...",
+            "url": "https://n.news.naver.com/mnews/article/016/0002741561",
+            "source": "헤럴드경제",
+            "datetime": "2026-12-24T17:57:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "[삼성카드 밸류업]③ 'ROE 9%' 정조준…본업 한계 넘을 승부수는",
+            "url": "https://n.news.naver.com/mnews/article/293/0000095349",
+            "source": "블로터",
+            "datetime": "2026-12-24T12:00:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "“모니모 가입하면 5000원 준다”…삼성증권, 신규 고객 유치 나서",
+            "url": "https://n.news.naver.com/mnews/article/138/0002253262",
+            "source": "디지털데일리",
+            "datetime": "2026-12-24T10:45:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 14,
+        "recent_title_count": 16,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": null,
+      "code": "047040",
+      "name": "대우건설",
+      "grade": "관찰",
+      "score": 39.2,
+      "scores": {
+        "volume": 5.9,
+        "chart": 46.8,
+        "flow": 43.3,
+        "momentum": 38.1,
+        "risk": 64.9
+      },
+      "contrib": {
+        "volume": 1.2,
+        "chart": 11.7,
+        "flow": 10.8,
+        "momentum": 5.7,
+        "risk": 9.7
+      },
+      "raw": {
+        "volume": {
+          "amount": 28250454740,
+          "adv20": 33383914381,
+          "vol_ratio": 0.85,
+          "close_pos": 0.436,
+          "vol_quality": 0.37,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 11567.0,
+          "ma60": 12601.17,
+          "dist_ma20": 3.14,
+          "dist_ma60": -5.33,
+          "breakout_20": false,
+          "high_20": 12550,
+          "close_pos": 0.436,
+          "upper_wick_ratio": 0.564,
+          "body_ratio": 0.385,
+          "higher_lows_5d": true,
+          "ret_5d": 5.39,
+          "ret_20d": 20.87,
+          "up_days_10d": 6,
+          "from_high_pct": -1.81
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": 60.2,
+          "foreign_5d_eok": 72.3,
+          "organ_3d_eok": 15.1,
+          "organ_5d_eok": 18.4,
+          "combined_3d_eok": 75.3,
+          "combined_5d_eok": 90.7,
+          "today_foreign_eok": 35.1,
+          "today_organ_eok": 20.2,
+          "flow_adv_ratio": 0.226,
+          "foreign_3d_ratio": 0.18,
+          "organ_3d_ratio": 0.045,
+          "combined_5d_ratio": 0.272,
+          "dual_buy": true,
+          "consec_foreign": 1,
+          "consec_inst": 1,
+          "consec_dual": 1,
+          "flow_amount_krw": 7534828580,
+          "flow_amount_eok": 75.3,
+          "flow_tier": "50억+"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 43.6,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": -0.76,
+          "first_30m_hold": null,
+          "strength_proxy": 77.6
+        },
+        "risk": {
+          "atr_pct": 4.93,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 0.07,
+          "chg_pct": 0.51,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 11930,
+      "open": 11780.0,
+      "high": 12150.0,
+      "low": 11760.0,
+      "prev_close": 11870.0,
+      "chg_pct": 0.51,
+      "atr_pct": 4.93,
+      "ma20": 11567,
+      "ma60": 12601,
+      "adv20": 33383914381,
+      "vol_ratio": 0.85,
+      "close_pos": 0.436,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 7534828580,
+      "flow_amount_eok": 75.3,
+      "flow_tier": "50억+",
+      "reason": "양봉 +0.5% · 거래대금 0.8배 · 외인 +60억·기관 +15억 · 60일선 -5.3% · 5일 +5.4%",
+      "sector": "기타",
+      "rejected_stage": "1차 풀 탈락",
+      "role": "control",
+      "control_no": 2,
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "수주",
+          "계약"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "수주",
+          "계약"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "대우건설, 수소연료전지 사업 확장 속도",
+            "url": "https://n.news.naver.com/mnews/article/011/0004696457",
+            "source": "서울경제",
+            "datetime": "2026-12-24T18:48:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "백명식 금성피엠 회장, 한경협 최고경영자과정 총동문회장 추대",
+            "url": "https://n.news.naver.com/mnews/article/025/0003575083",
+            "source": "중앙일보",
+            "datetime": "2026-12-24T17:56:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "꾸준한 '역세권 단지' 인기...새해 눈여겨볼 곳은",
+            "url": "https://n.news.naver.com/mnews/article/014/0005624470",
+            "source": "파이낸셜뉴스",
+            "datetime": "2026-12-24T17:53:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 8,
+        "recent_title_count": 17,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": null,
+      "code": "042660",
+      "name": "한화오션",
+      "grade": "관찰",
+      "score": 31.9,
+      "scores": {
+        "volume": 0.8,
+        "chart": 45.4,
+        "flow": 35.1,
+        "momentum": 25.6,
+        "risk": 52.0
+      },
+      "contrib": {
+        "volume": 0.2,
+        "chart": 11.3,
+        "flow": 8.8,
+        "momentum": 3.8,
+        "risk": 7.8
+      },
+      "raw": {
+        "volume": {
+          "amount": 22957552400,
+          "adv20": 41498287758,
+          "vol_ratio": 0.55,
+          "close_pos": 0.087,
+          "vol_quality": 0.05,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 50765.0,
+          "ma60": 54007.5,
+          "dist_ma20": 2.63,
+          "dist_ma60": -3.53,
+          "breakout_20": false,
+          "high_20": 54500,
+          "close_pos": 0.087,
+          "upper_wick_ratio": 0.391,
+          "body_ratio": 0.522,
+          "higher_lows_5d": true,
+          "ret_5d": 0.19,
+          "ret_20d": 25.69,
+          "up_days_10d": 6,
+          "from_high_pct": -3.87
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": 83.0,
+          "foreign_5d_eok": -52.6,
+          "organ_3d_eok": -6.1,
+          "organ_5d_eok": 118.4,
+          "combined_3d_eok": 76.9,
+          "combined_5d_eok": 65.8,
+          "today_foreign_eok": 55.2,
+          "today_organ_eok": 57.9,
+          "flow_adv_ratio": 0.185,
+          "foreign_3d_ratio": 0.2,
+          "organ_3d_ratio": -0.015,
+          "combined_5d_ratio": 0.158,
+          "dual_buy": false,
+          "consec_foreign": 3,
+          "consec_inst": 2,
+          "consec_dual": 2,
+          "flow_amount_krw": 7691390600,
+          "flow_amount_eok": 76.9,
+          "flow_tier": "50억+"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 8.7,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 0.19,
+          "first_30m_hold": null,
+          "strength_proxy": 46.5
+        },
+        "risk": {
+          "atr_pct": 5.18,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": -2.51,
+          "chg_pct": -2.07,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 52100,
+      "open": 53300.0,
+      "high": 54200.0,
+      "low": 51900.0,
+      "prev_close": 53200.0,
+      "chg_pct": -2.07,
+      "atr_pct": 5.18,
+      "ma20": 50765,
+      "ma60": 54008,
+      "adv20": 41498287758,
+      "vol_ratio": 0.55,
+      "close_pos": 0.087,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 7691390600,
+      "flow_amount_eok": 76.9,
+      "flow_tier": "50억+",
+      "reason": "양봉 -2.1% · 거래대금 0.6배 · 외인 +83억·기관 -6억 · 60일선 -3.5% · 5일 +0.2%",
+      "sector": "산업재",
+      "rejected_stage": "1차 풀 탈락",
+      "role": "control",
+      "control_no": 3,
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "전환사채",
+          "적자",
+          "계약"
+        ],
+        "bad_tags": [
+          "전환사채",
+          "적자"
+        ],
+        "good_tags": [
+          "계약"
+        ],
+        "sentiment": "악재",
+        "titles": [
+          {
+            "title": "한화오션에 공적자금 회수 시동 … 수은 \"1.3조원 영구채 쪼개달라\"",
+            "url": "https://n.news.naver.com/mnews/article/009/0005782476",
+            "source": "매일경제",
+            "datetime": "2026-12-24T17:20:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "중수청 칼날 드리운 한화…곳곳 기술유출 의혹 [기업 백브리핑]",
+            "url": "https://n.news.naver.com/mnews/article/374/0000551303",
+            "source": "SBS Biz",
+            "datetime": "2026-12-24T17:07:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "美 ITAR 완화, K방산 수출 숨통 트이나…\"부품은 기회, 완제품 장벽은...",
+            "url": "https://n.news.naver.com/mnews/article/003/0014404933",
+            "source": "뉴시스",
+            "datetime": "2026-12-24T11:35:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 15,
+        "recent_title_count": 19,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": null,
+      "code": "138930",
+      "name": "BNK금융지주",
+      "grade": "관찰",
+      "score": 54.2,
+      "scores": {
+        "volume": 4.3,
+        "chart": 82.1,
+        "flow": 52.4,
+        "momentum": 44.0,
+        "risk": 87.3
+      },
+      "contrib": {
+        "volume": 0.9,
+        "chart": 20.5,
+        "flow": 13.1,
+        "momentum": 6.6,
+        "risk": 13.1
+      },
+      "raw": {
+        "volume": {
+          "amount": 5992727040,
+          "adv20": 12567425654,
+          "vol_ratio": 0.48,
+          "close_pos": 0.564,
+          "vol_quality": 0.27,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 13257.0,
+          "ma60": 13603.83,
+          "dist_ma20": 5.0,
+          "dist_ma60": 2.32,
+          "breakout_20": true,
+          "high_20": 13910,
+          "close_pos": 0.564,
+          "upper_wick_ratio": 0.436,
+          "body_ratio": 0.308,
+          "higher_lows_5d": true,
+          "ret_5d": 7.49,
+          "ret_20d": 11.45,
+          "up_days_10d": 7,
+          "from_high_pct": -1.21
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -9.6,
+          "foreign_5d_eok": -16.3,
+          "organ_3d_eok": 64.1,
+          "organ_5d_eok": 101.3,
+          "combined_3d_eok": 54.5,
+          "combined_5d_eok": 85.0,
+          "today_foreign_eok": -7.2,
+          "today_organ_eok": 24.3,
+          "flow_adv_ratio": 0.434,
+          "foreign_3d_ratio": -0.077,
+          "organ_3d_ratio": 0.51,
+          "combined_5d_ratio": 0.676,
+          "dual_buy": false,
+          "consec_foreign": 0,
+          "consec_inst": 5,
+          "consec_dual": 0,
+          "flow_amount_krw": 5450133610,
+          "flow_amount_eok": 54.5,
+          "flow_tier": "50억+"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 56.4,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 0.8,
+          "first_30m_hold": null,
+          "strength_proxy": 82.8
+        },
+        "risk": {
+          "atr_pct": 3.53,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 1.24,
+          "chg_pct": 1.68,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 13920,
+      "open": 13800.0,
+      "high": 14090.0,
+      "low": 13700.0,
+      "prev_close": 13690.0,
+      "chg_pct": 1.68,
+      "atr_pct": 3.53,
+      "ma20": 13257,
+      "ma60": 13604,
+      "adv20": 12567425654,
+      "vol_ratio": 0.48,
+      "close_pos": 0.564,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 5450133610,
+      "flow_amount_eok": 54.5,
+      "flow_tier": "50억+",
+      "reason": "양봉 +1.7% · 거래대금 0.5배 · 외인 -10억·기관 +64억 · 60일선 +2.3% · 5일 +7.5% · 20일 고점 돌파",
+      "sector": "기타",
+      "rejected_stage": "1차 풀 탈락",
+      "role": "control",
+      "control_no": 4,
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "실적",
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "실적",
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "“경남은행 통합 검토 현실적 대안”…노조 “퇴진 운동”",
+            "url": "https://n.news.naver.com/mnews/article/056/0012319942",
+            "source": "KBS",
+            "datetime": "2026-12-24T19:44:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "지역 스타트업의 든든한 ‘지원군’ BNK부산은행",
+            "url": "https://n.news.naver.com/mnews/article/082/0001413451",
+            "source": "부산일보",
+            "datetime": "2026-12-24T17:55:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "4대 은행 이어 연합회까지…은행권 해킹 확산",
+            "url": "https://n.news.naver.com/mnews/article/088/0001047797",
+            "source": "매일신문",
+            "datetime": "2026-12-24T16:39:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 14,
+        "recent_title_count": 17,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": null,
+      "code": "007390",
+      "name": "네이처셀",
+      "grade": "관찰",
+      "score": 39.3,
+      "scores": {
+        "volume": 13.3,
+        "chart": 43.2,
+        "flow": 19.5,
+        "momentum": 53.2,
+        "risk": 86.7
+      },
+      "contrib": {
+        "volume": 2.7,
+        "chart": 10.8,
+        "flow": 4.9,
+        "momentum": 8.0,
+        "risk": 13.0
+      },
+      "raw": {
+        "volume": {
+          "amount": 5691555000,
+          "adv20": 5160037062,
+          "vol_ratio": 1.1,
+          "close_pos": 0.62,
+          "vol_quality": 0.68,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 20295.0,
+          "ma60": 21731.83,
+          "dist_ma20": -2.69,
+          "dist_ma60": -9.12,
+          "breakout_20": false,
+          "high_20": 22700,
+          "close_pos": 0.62,
+          "upper_wick_ratio": 0.38,
+          "body_ratio": 0.37,
+          "higher_lows_5d": true,
+          "ret_5d": 1.44,
+          "ret_20d": -3.66,
+          "up_days_10d": 4,
+          "from_high_pct": -1.74
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -9.8,
+          "foreign_5d_eok": -3.8,
+          "organ_3d_eok": 11.7,
+          "organ_5d_eok": 15.5,
+          "combined_3d_eok": 1.9,
+          "combined_5d_eok": 11.8,
+          "today_foreign_eok": 0.6,
+          "today_organ_eok": 5.4,
+          "flow_adv_ratio": 0.037,
+          "foreign_3d_ratio": -0.19,
+          "organ_3d_ratio": 0.227,
+          "combined_5d_ratio": 0.228,
+          "dual_buy": false,
+          "consec_foreign": 1,
+          "consec_inst": 1,
+          "consec_dual": 1,
+          "flow_amount_krw": 189362050,
+          "flow_amount_eok": 1.9,
+          "flow_tier": "<20억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 62.0,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": -0.15,
+          "first_30m_hold": null,
+          "strength_proxy": 86.5
+        },
+        "risk": {
+          "atr_pct": 4.36,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 1.15,
+          "chg_pct": 1.59,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 19750,
+      "open": 19410.0,
+      "high": 20100.0,
+      "low": 19180.0,
+      "prev_close": 19440.0,
+      "chg_pct": 1.59,
+      "atr_pct": 4.36,
+      "ma20": 20295,
+      "ma60": 21732,
+      "adv20": 5160037062,
+      "vol_ratio": 1.1,
+      "close_pos": 0.62,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 189362050,
+      "flow_amount_eok": 1.9,
+      "flow_tier": "<20억",
+      "reason": "양봉 +1.6% · 거래대금 1.1배 · 외인 -10억·기관 +12억 · 60일선 -9.1% · 5일 +1.4%",
+      "sector": "기타",
+      "rejected_stage": "1차 풀 탈락",
+      "role": "control",
+      "control_no": 5,
+      "catalyst": {
+        "status": "ok",
+        "tags": [],
+        "bad_tags": [],
+        "good_tags": [],
+        "sentiment": "중립",
+        "titles": [
+          {
+            "title": "(주)네이처셀 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
+            "url": null,
+            "source": "KOSCOM",
+            "datetime": "2026-12-21T09:08:29+09:00",
+            "kind": "공시"
+          },
+          {
+            "title": "TG-C도 못 넘은 골관절염 치료제 문턱…K바이오, 후보군 가능성은",
+            "url": "https://n.news.naver.com/mnews/article/018/0006428426",
+            "source": "이데일리",
+            "datetime": "2026-12-21T08:03:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "오늘의 메모[12월 18일]",
+            "url": "https://n.news.naver.com/mnews/article/011/0004693875",
+            "source": "서울경제",
+            "datetime": "2026-12-17T13:42:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 13,
+        "recent_title_count": 7,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": null,
+      "code": "051600",
+      "name": "한전KPS",
+      "grade": "관찰",
+      "score": 30.6,
+      "scores": {
+        "volume": 4.2,
+        "chart": 46.5,
+        "flow": 10.0,
+        "momentum": 32.2,
+        "risk": 71.8
+      },
+      "contrib": {
+        "volume": 0.8,
+        "chart": 11.6,
+        "flow": 2.5,
+        "momentum": 4.8,
+        "risk": 10.8
+      },
+      "raw": {
+        "volume": {
+          "amount": 1856349600,
+          "adv20": 3294583072,
+          "vol_ratio": 0.56,
+          "close_pos": 0.467,
+          "vol_quality": 0.26,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 36120.0,
+          "ma60": 38583.33,
+          "dist_ma20": 4.1,
+          "dist_ma60": -2.55,
+          "breakout_20": false,
+          "high_20": 38000,
+          "close_pos": 0.467,
+          "upper_wick_ratio": 0.4,
+          "body_ratio": 0.133,
+          "higher_lows_5d": true,
+          "ret_5d": 2.73,
+          "ret_20d": 12.41,
+          "up_days_10d": 5,
+          "from_high_pct": -1.05
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -6.2,
+          "foreign_5d_eok": -10.9,
+          "organ_3d_eok": 4.2,
+          "organ_5d_eok": 10.2,
+          "combined_3d_eok": -2.0,
+          "combined_5d_eok": -0.8,
+          "today_foreign_eok": -0.6,
+          "today_organ_eok": 2.4,
+          "flow_adv_ratio": -0.061,
+          "foreign_3d_ratio": -0.189,
+          "organ_3d_ratio": 0.128,
+          "combined_5d_ratio": -0.023,
+          "dual_buy": false,
+          "consec_foreign": 0,
+          "consec_inst": 2,
+          "consec_dual": 0,
+          "flow_amount_krw": -200986300,
+          "flow_amount_eok": -2.0,
+          "flow_tier": "<20억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 46.7,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": -0.53,
+          "first_30m_hold": null,
+          "strength_proxy": 71.3
+        },
+        "risk": {
+          "atr_pct": 2.75,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": -1.23,
+          "chg_pct": -0.79,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 37600,
+      "open": 37700.0,
+      "high": 38000.0,
+      "low": 37250.0,
+      "prev_close": 37900.0,
+      "chg_pct": -0.79,
+      "atr_pct": 2.75,
+      "ma20": 36120,
+      "ma60": 38583,
+      "adv20": 3294583072,
+      "vol_ratio": 0.56,
+      "close_pos": 0.467,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": -200986300,
+      "flow_amount_eok": -2.0,
+      "flow_tier": "<20억",
+      "reason": "양봉 -0.8% · 거래대금 0.6배 · 외인 -6억·기관 +4억 · 60일선 -2.5% · 5일 +2.7%",
+      "sector": "기타",
+      "rejected_stage": "1차 풀 탈락",
+      "role": "control",
+      "control_no": 6,
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "계약"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "계약"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "16개 공공기관 추가 이전 나주 빛가람혁신도시 '5만 자족도시' 완성",
+            "url": "https://n.news.naver.com/mnews/article/421/0009363510",
+            "source": "뉴스1",
+            "datetime": "2026-12-24T11:11:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "한전KPS-경상북도-영덕군, 재생에너지 산업활성화 협력",
+            "url": "https://n.news.naver.com/mnews/article/119/0003170280",
+            "source": "데일리안",
+            "datetime": "2026-12-24T10:26:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "김홍연 한전KPS 사장, 48년 전력산업 외길…세계로 뻗어가는 K-정비 기...",
+            "url": "https://n.news.naver.com/mnews/article/660/0000124344",
+            "source": "kbc광주방송",
+            "datetime": "2026-12-24T10:02:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 13,
+        "recent_title_count": 15,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": null,
+      "code": "271560",
+      "name": "오리온",
+      "grade": "관찰",
+      "score": 40.8,
+      "scores": {
+        "volume": 6.6,
+        "chart": 61.3,
+        "flow": 29.2,
+        "momentum": 38.4,
+        "risk": 74.1
+      },
+      "contrib": {
+        "volume": 1.3,
+        "chart": 15.3,
+        "flow": 7.3,
+        "momentum": 5.8,
+        "risk": 11.1
+      },
+      "raw": {
+        "volume": {
+          "amount": 6341517000,
+          "adv20": 9384643740,
+          "vol_ratio": 0.68,
+          "close_pos": 0.6,
+          "vol_quality": 0.41,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 116035.0,
+          "ma60": 113598.33,
+          "dist_ma20": 0.83,
+          "dist_ma60": 2.99,
+          "breakout_20": false,
+          "high_20": 122000,
+          "close_pos": 0.6,
+          "upper_wick_ratio": 0.4,
+          "body_ratio": 0.0,
+          "higher_lows_5d": false,
+          "ret_5d": 0.0,
+          "ret_20d": -2.42,
+          "up_days_10d": 4,
+          "from_high_pct": -0.85
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -64.3,
+          "foreign_5d_eok": -115.4,
+          "organ_3d_eok": 72.2,
+          "organ_5d_eok": 119.0,
+          "combined_3d_eok": 7.9,
+          "combined_5d_eok": 3.6,
+          "today_foreign_eok": -20.6,
+          "today_organ_eok": 26.8,
+          "flow_adv_ratio": 0.084,
+          "foreign_3d_ratio": -0.685,
+          "organ_3d_ratio": 0.769,
+          "combined_5d_ratio": 0.038,
+          "dual_buy": false,
+          "consec_foreign": 0,
+          "consec_inst": 12,
+          "consec_dual": 0,
+          "flow_amount_krw": 789713800,
+          "flow_amount_eok": 7.9,
+          "flow_tier": "<20억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 60.0,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": -0.43,
+          "first_30m_hold": null,
+          "strength_proxy": 80.0
+        },
+        "risk": {
+          "atr_pct": 2.99,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": -0.87,
+          "chg_pct": -0.43,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 117000,
+      "open": 117000.0,
+      "high": 118000.0,
+      "low": 115500.0,
+      "prev_close": 117500.0,
+      "chg_pct": -0.43,
+      "atr_pct": 2.99,
+      "ma20": 116035,
+      "ma60": 113598,
+      "adv20": 9384643740,
+      "vol_ratio": 0.68,
+      "close_pos": 0.6,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": 789713800,
+      "flow_amount_eok": 7.9,
+      "flow_tier": "<20억",
+      "reason": "양봉 -0.4% · 거래대금 0.7배 · 외인 -64억·기관 +72억 · 60일선 +3.0% · 5일 +0.0%",
+      "sector": "소비재",
+      "rejected_stage": "1차 풀 탈락",
+      "role": "control",
+      "control_no": 7,
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "실적",
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "실적",
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "홍석현·홍정도 일가 중앙일보 27년 경영 마침표, 이석준·허흥범 각자...",
+            "url": "https://n.news.naver.com/mnews/article/088/0001047825",
+            "source": "매일신문",
+            "datetime": "2026-12-24T20:15:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "삼양은 中에 공장, 오리온은 베트남에 물류센터…K-푸드 영토 확장",
+            "url": "https://n.news.naver.com/mnews/article/003/0014404138",
+            "source": "뉴시스",
+            "datetime": "2026-12-24T07:00:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "‘불닭’ 11억개 중국서 만든다…삼양식품, 中 자싱공장 준공",
+            "url": "https://n.news.naver.com/mnews/article/020/0003772022",
+            "source": "동아일보",
+            "datetime": "2026-12-23T16:46:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 14,
+        "recent_title_count": 14,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": null,
+      "code": "175330",
+      "name": "JB금융지주",
+      "grade": "관찰",
+      "score": 32.4,
+      "scores": {
+        "volume": 3.8,
+        "chart": 50.3,
+        "flow": 0.0,
+        "momentum": 43.9,
+        "risk": 83.3
+      },
+      "contrib": {
+        "volume": 0.8,
+        "chart": 12.6,
+        "flow": 0.0,
+        "momentum": 6.6,
+        "risk": 12.5
+      },
+      "raw": {
+        "volume": {
+          "amount": 5916806000,
+          "adv20": 15789230275,
+          "vol_ratio": 0.37,
+          "close_pos": 0.643,
+          "vol_quality": 0.24,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 23740.0,
+          "ma60": 25565.0,
+          "dist_ma20": 2.15,
+          "dist_ma60": -5.14,
+          "breakout_20": false,
+          "high_20": 25250,
+          "close_pos": 0.643,
+          "upper_wick_ratio": 0.357,
+          "body_ratio": 0.143,
+          "higher_lows_5d": true,
+          "ret_5d": 6.36,
+          "ret_20d": -0.82,
+          "up_days_10d": 6,
+          "from_high_pct": -1.02
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -21.5,
+          "foreign_5d_eok": -40.1,
+          "organ_3d_eok": 2.4,
+          "organ_5d_eok": 29.0,
+          "combined_3d_eok": -19.1,
+          "combined_5d_eok": -11.1,
+          "today_foreign_eok": -7.7,
+          "today_organ_eok": -4.5,
+          "flow_adv_ratio": -0.121,
+          "foreign_3d_ratio": -0.136,
+          "organ_3d_ratio": 0.015,
+          "combined_5d_ratio": -0.07,
+          "dual_buy": false,
+          "consec_foreign": 0,
+          "consec_inst": 0,
+          "consec_dual": 0,
+          "flow_amount_krw": -1906282700,
+          "flow_amount_eok": -19.1,
+          "flow_tier": "<20억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 64.3,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 0.63,
+          "first_30m_hold": null,
+          "strength_proxy": 84.3
+        },
+        "risk": {
+          "atr_pct": 4.32,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": 0.6,
+          "chg_pct": 1.04,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 24250,
+      "open": 24150.0,
+      "high": 24500.0,
+      "low": 23800.0,
+      "prev_close": 24000.0,
+      "chg_pct": 1.04,
+      "atr_pct": 4.32,
+      "ma20": 23740,
+      "ma60": 25565,
+      "adv20": 15789230275,
+      "vol_ratio": 0.37,
+      "close_pos": 0.643,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": -1906282700,
+      "flow_amount_eok": -19.1,
+      "flow_tier": "<20억",
+      "reason": "양봉 +1.0% · 거래대금 0.4배 · 외인 -22억·기관 +2억 · 60일선 -5.1% · 5일 +6.4%",
+      "sector": "기타",
+      "rejected_stage": "1차 풀 탈락",
+      "role": "control",
+      "control_no": 8,
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "CB",
+          "자사주",
+          "배당"
+        ],
+        "bad_tags": [
+          "CB"
+        ],
+        "good_tags": [
+          "자사주",
+          "배당"
+        ],
+        "sentiment": "악재",
+        "titles": [
+          {
+            "title": "중소기업·소상공인 금융지원 유공자 77점 포상…엄을용 농협은행 부...",
+            "url": "https://n.news.naver.com/mnews/article/016/0002741520",
+            "source": "헤럴드경제",
+            "datetime": "2026-12-24T15:29:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "“휴일 해외송금도 실시간으로”…전북은행, 리플망 첫 도입",
+            "url": "https://n.news.naver.com/mnews/article/016/0002741409",
+            "source": "헤럴드경제",
+            "datetime": "2026-12-24T11:35:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "전주사랑상품권 내년 2천500억으로 500억 ↑…월 한도 20만원",
+            "url": "https://n.news.naver.com/mnews/article/001/0016518587",
+            "source": "연합뉴스",
+            "datetime": "2026-12-24T10:24:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 14,
+        "recent_title_count": 16,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": null,
+      "code": "281740",
+      "name": "레이크머티리얼즈",
+      "grade": "관찰",
+      "score": 26.4,
+      "scores": {
+        "volume": 1.0,
+        "chart": 58.4,
+        "flow": 5.0,
+        "momentum": 32.3,
+        "risk": 37.0
+      },
+      "contrib": {
+        "volume": 0.2,
+        "chart": 14.6,
+        "flow": 1.2,
+        "momentum": 4.8,
+        "risk": 5.5
+      },
+      "raw": {
+        "volume": {
+          "amount": 6167475820,
+          "adv20": 14653527354,
+          "vol_ratio": 0.42,
+          "close_pos": 0.149,
+          "vol_quality": 0.06,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 12889.5,
+          "ma60": 11752.83,
+          "dist_ma20": -0.93,
+          "dist_ma60": 8.65,
+          "breakout_20": false,
+          "high_20": 15250,
+          "close_pos": 0.149,
+          "upper_wick_ratio": 0.09,
+          "body_ratio": 0.761,
+          "higher_lows_5d": true,
+          "ret_5d": -9.11,
+          "ret_20d": 22.67,
+          "up_days_10d": 6,
+          "from_high_pct": -4.27
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -39.6,
+          "foreign_5d_eok": -73.0,
+          "organ_3d_eok": 10.8,
+          "organ_5d_eok": 16.0,
+          "combined_3d_eok": -28.8,
+          "combined_5d_eok": -57.0,
+          "today_foreign_eok": -11.0,
+          "today_organ_eok": 18.1,
+          "flow_adv_ratio": -0.197,
+          "foreign_3d_ratio": -0.27,
+          "organ_3d_ratio": 0.073,
+          "combined_5d_ratio": -0.389,
+          "dual_buy": false,
+          "consec_foreign": 0,
+          "consec_inst": 1,
+          "consec_dual": 0,
+          "flow_amount_krw": -2882914450,
+          "flow_amount_eok": -28.8,
+          "flow_tier": "<20억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 14.9,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": -0.08,
+          "first_30m_hold": null,
+          "strength_proxy": 46.0
+        },
+        "risk": {
+          "atr_pct": 8.24,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": -4.35,
+          "chg_pct": -3.91,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 12770,
+      "open": 13280.0,
+      "high": 13340.0,
+      "low": 12670.0,
+      "prev_close": 13290.0,
+      "chg_pct": -3.91,
+      "atr_pct": 8.24,
+      "ma20": 12890,
+      "ma60": 11753,
+      "adv20": 14653527354,
+      "vol_ratio": 0.42,
+      "close_pos": 0.149,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": -2882914450,
+      "flow_amount_eok": -28.8,
+      "flow_tier": "<20억",
+      "reason": "양봉 -3.9% · 거래대금 0.4배 · 외인 -40억·기관 +11억 · 60일선 +8.7% · 5일 -9.1%",
+      "sector": "기타",
+      "rejected_stage": "1차 풀 탈락",
+      "role": "control",
+      "control_no": 9,
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "[서울데이터랩] 코스닥, 장 초반 1% 안팎 반등…반도체·로봇주 강세에...",
+            "url": "https://n.news.naver.com/mnews/article/081/0003709714",
+            "source": "서울신문",
+            "datetime": "2026-12-17T09:27:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "(주)레이크머티리얼즈 공매도 과열종목 지정(공매도 거래 금지 적용)",
+            "url": null,
+            "source": "KOSCOM",
+            "datetime": "2026-12-16T20:13:14+09:00",
+            "kind": "공시"
+          },
+          {
+            "title": "(주)레이크머티리얼즈 현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+            "url": null,
+            "source": "KOSCOM",
+            "datetime": "2026-12-16T16:10:51+09:00",
+            "kind": "공시"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 15,
+        "recent_title_count": 4,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    },
+    {
+      "rank": null,
+      "code": "009150",
+      "name": "삼성전기",
+      "grade": "관찰",
+      "score": 23.7,
+      "scores": {
+        "volume": 1.0,
+        "chart": 35.0,
+        "flow": 0.4,
+        "momentum": 38.6,
+        "risk": 59.1
+      },
+      "contrib": {
+        "volume": 0.2,
+        "chart": 8.8,
+        "flow": 0.1,
+        "momentum": 5.8,
+        "risk": 8.9
+      },
+      "raw": {
+        "volume": {
+          "amount": 226624188000,
+          "adv20": 700829488300,
+          "vol_ratio": 0.32,
+          "close_pos": 0.2,
+          "vol_quality": 0.06,
+          "intraday_pace": null,
+          "live_vol_ratio": null,
+          "is_live": false
+        },
+        "chart": {
+          "ma20": 950200.0,
+          "ma60": 1062616.67,
+          "dist_ma20": -1.92,
+          "dist_ma60": -12.29,
+          "breakout_20": false,
+          "high_20": 1104000,
+          "close_pos": 0.2,
+          "upper_wick_ratio": 0.16,
+          "body_ratio": 0.64,
+          "higher_lows_5d": true,
+          "ret_5d": -6.24,
+          "ret_20d": 18.73,
+          "up_days_10d": 3,
+          "from_high_pct": -2.1
+        },
+        "flow": {
+          "latest_flow_date": "2026-12-23",
+          "foreign_3d_eok": -787.1,
+          "foreign_5d_eok": -372.2,
+          "organ_3d_eok": -211.5,
+          "organ_5d_eok": 587.6,
+          "combined_3d_eok": -998.6,
+          "combined_5d_eok": 215.4,
+          "today_foreign_eok": -288.9,
+          "today_organ_eok": -352.4,
+          "flow_adv_ratio": -0.142,
+          "foreign_3d_ratio": -0.112,
+          "organ_3d_ratio": -0.03,
+          "combined_5d_ratio": 0.031,
+          "dual_buy": false,
+          "consec_foreign": 0,
+          "consec_inst": 0,
+          "consec_dual": 0,
+          "flow_amount_krw": -99855577000,
+          "flow_amount_eok": -998.6,
+          "flow_tier": "<20억"
+        },
+        "momentum": {
+          "is_live": false,
+          "strength_is_proxy": true,
+          "ob_ratio": null,
+          "ob_ratio_delta": null,
+          "day_pos_pct": 20.0,
+          "price_speed_30m": null,
+          "amount_speed_30m": null,
+          "open_gap_pct": 1.28,
+          "first_30m_hold": null,
+          "strength_proxy": 50.4
+        },
+        "risk": {
+          "atr_pct": 5.7,
+          "net_thickness_pct": 6.79,
+          "roundtrip_cost_pct": 0.21,
+          "kospi_chg_pct": 0.44,
+          "kosdaq_chg_pct": -0.45,
+          "market_score": 6.0,
+          "market_total": 10.0,
+          "market_flags": {
+            "kospi_above_ma20": true,
+            "kospi_above_ma60": false,
+            "kosdaq_above_ma20": true,
+            "kosdaq_above_ma60": false
+          },
+          "rel_strength_pct": -0.87,
+          "chg_pct": -0.43,
+          "cost_line_ticks": 0
+        }
+      },
+      "close": 932000,
+      "open": 948000.0,
+      "high": 952000.0,
+      "low": 927000.0,
+      "prev_close": 936000.0,
+      "chg_pct": -0.43,
+      "atr_pct": 5.7,
+      "ma20": 950200,
+      "ma60": 1062617,
+      "adv20": 700829488300,
+      "vol_ratio": 0.32,
+      "close_pos": 0.2,
+      "momentum_is_proxy": true,
+      "flow_amount_krw": -99855577000,
+      "flow_amount_eok": -998.6,
+      "flow_tier": "<20억",
+      "reason": "양봉 -0.4% · 거래대금 0.3배 · 외인 -787억·기관 -212억 · 60일선 -12.3% · 5일 -6.2%",
+      "sector": "반도체·IT",
+      "rejected_stage": "1차 풀 탈락",
+      "role": "control",
+      "control_no": 10,
+      "catalyst": {
+        "status": "ok",
+        "tags": [
+          "배당"
+        ],
+        "bad_tags": [],
+        "good_tags": [
+          "배당"
+        ],
+        "sentiment": "호재",
+        "titles": [
+          {
+            "title": "韓 과학기술 이끌 17人…'국가과학자' 14년만에 부활",
+            "url": "https://n.news.naver.com/mnews/article/015/0005369576",
+            "source": "한국경제",
+            "datetime": "2026-12-24T17:52:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "빅테크가 줄 서서 사가는 AI기판…삼성전기·LG이노텍 주목할 이유 [반...",
+            "url": "https://n.news.naver.com/mnews/article/009/0005782557",
+            "source": "매일경제",
+            "datetime": "2026-12-24T17:49:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "5년간 年1억 … 국가대표 과학자 17명 뽑았다",
+            "url": "https://n.news.naver.com/mnews/article/009/0005782517",
+            "source": "매일경제",
+            "datetime": "2026-12-24T17:43:00+09:00",
+            "kind": "뉴스"
+          }
+        ],
+        "news_count": 12,
+        "disclosure_count": 9,
+        "recent_title_count": 17,
+        "tag_window_days": 30,
+        "sources": [
+          "naver_news",
+          "naver_disclosure"
+        ],
+        "fetched_at": "2026-12-24T20:25:25+09:00",
+        "reason": null
+      }
+    }
+  ],
+  "sector_distribution": {
+    "candidates": {
+      "기타": 4,
+      "반도체·IT": 3,
+      "산업재": 2,
+      "에너지·화학": 2,
+      "자동차": 2,
+      "유틸리티·기타": 1
+    },
+    "controls": {
+      "기타": 6,
+      "금융": 1,
+      "반도체·IT": 1,
+      "산업재": 1,
+      "소비재": 1
+    },
+    "candidate_distinct": 6,
+    "control_distinct": 5,
+    "top_sector": "기타",
+    "top_count": 4,
+    "crowded": false,
+    "note": "상위 후보의 업종 분포 — 동일 업종 쏠림 확인용"
+  }
 }
