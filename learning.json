@@ -1,0 +1,284 @@
+{
+  "version": 3,
+  "min_samples": 20,
+  "new_sample_step": 5,
+  "weights": {
+    "volume": 20,
+    "chart": 25,
+    "flow": 25,
+    "momentum": 15,
+    "risk": 15
+  },
+  "active_exit_policy": "기본",
+  "active_sizing_policy": "균등",
+  "last_learned_at": null,
+  "last_sample_count": 0,
+  "factor_stats": {
+    "sample_counts": {
+      "win": 0,
+      "flat": 0,
+      "lose": 0
+    },
+    "factors": {},
+    "layer_scores": {}
+  },
+  "exit_variant_stats": {
+    "기본": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null,
+      "sum_net_ret_pct": 0.0,
+      "avg_days": null
+    },
+    "짧은스윙": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null,
+      "sum_net_ret_pct": 0.0,
+      "avg_days": null
+    },
+    "이익보호": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null,
+      "sum_net_ret_pct": 0.0,
+      "avg_days": null
+    },
+    "끝까지": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null,
+      "sum_net_ret_pct": 0.0,
+      "avg_days": null
+    },
+    "반절_이익보호": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null,
+      "sum_net_ret_pct": 0.0,
+      "avg_days": null
+    },
+    "힘빠짐_선제탈출": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null,
+      "sum_net_ret_pct": 0.0,
+      "avg_days": null
+    }
+  },
+  "sizing_variant_stats": {
+    "균등": {
+      "n": 0,
+      "total_return_pct": 0.0,
+      "mdd_pct": 0.0,
+      "return_risk_ratio": null,
+      "win_rate": null,
+      "avg_trade_ret_pct": null,
+      "final_equity_index": 100.0
+    },
+    "점수차등": {
+      "n": 0,
+      "total_return_pct": 0.0,
+      "mdd_pct": 0.0,
+      "return_risk_ratio": null,
+      "win_rate": null,
+      "avg_trade_ret_pct": null,
+      "final_equity_index": 100.0
+    },
+    "변동성맞춤": {
+      "n": 0,
+      "total_return_pct": 0.0,
+      "mdd_pct": 0.0,
+      "return_risk_ratio": null,
+      "win_rate": null,
+      "avg_trade_ret_pct": null,
+      "final_equity_index": 100.0
+    },
+    "현금여유_대응형": {
+      "n": 0,
+      "total_return_pct": 0.0,
+      "mdd_pct": 0.0,
+      "return_risk_ratio": null,
+      "win_rate": null,
+      "avg_trade_ret_pct": null,
+      "final_equity_index": 100.0
+    }
+  },
+  "period_stats": {
+    "first_change_date": null,
+    "before": {
+      "label": "학습 전(v2.0) 구간",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    },
+    "after": {
+      "label": "첫 가중치 변경 이후",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    }
+  },
+  "tag_counts": {},
+  "changelog": [],
+  "last_result": null,
+  "level": 0,
+  "level_info": {
+    "level": 0,
+    "label": "Lv.0",
+    "name": "수집 전용",
+    "desc": "표본만 모읍니다 · 가중치·대응 규칙·비중 자동 변경 금지",
+    "total": 0,
+    "next_at": 20,
+    "progress": 0.0
+  },
+  "weather_stats": {
+    "순풍": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    },
+    "보통": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    },
+    "역풍": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    }
+  },
+  "entry_slot_stats": {
+    "09:05": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    },
+    "10:30": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    },
+    "14:00": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    }
+  },
+  "selection_edge": {
+    "candidate": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    },
+    "control": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    },
+    "edge_pct": null,
+    "note": "표본 수집 중 — 상위 후보와 대조군 그림자가 모두 완료되면 변별력을 계산합니다"
+  },
+  "weakness_report": {
+    "sample_count": 0,
+    "min_samples": 20,
+    "status": "표본 수집 중 (0/20건)",
+    "overall": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    },
+    "worst_weather": null,
+    "weather_table": {
+      "순풍": {
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "win_rate": null
+      },
+      "보통": {
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "win_rate": null
+      },
+      "역풍": {
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "win_rate": null
+      }
+    },
+    "score_bands": [
+      {
+        "band": "85+",
+        "lo": 85.0,
+        "hi": null,
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "win_rate": null,
+        "warning": false
+      },
+      {
+        "band": "75~84",
+        "lo": 75.0,
+        "hi": 85.0,
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "win_rate": null,
+        "warning": false
+      },
+      {
+        "band": "72~74",
+        "lo": 72.0,
+        "hi": 75.0,
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "win_rate": null,
+        "warning": false
+      },
+      {
+        "band": "60~71",
+        "lo": 60.0,
+        "hi": 72.0,
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "win_rate": null,
+        "warning": false
+      },
+      {
+        "band": "<60",
+        "lo": null,
+        "hi": 60.0,
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "win_rate": null,
+        "warning": false
+      }
+    ],
+    "false_strong_band": null,
+    "top_loss_tags": [],
+    "slippage": {
+      "entry_avg_slippage_pct": null,
+      "entry_max_slippage_pct": null,
+      "exit_avg_slippage_pct": null,
+      "exit_max_slippage_pct": null,
+      "thin_orderbook_n": 0,
+      "thin_orderbook_avg_ret_pct": null,
+      "warning": false,
+      "note": "슬리피지 표본 없음"
+    },
+    "feature_traps": [],
+    "suggestion": "표본 수집 중 (0/20건)"
+  },
+  "pending_eval": null,
+  "rollback": {
+    "status": "normal",
+    "pending_eval": null,
+    "last_check": null,
+    "last_rollback": null,
+    "last_result": null
+  },
+  "weather_policy_overrides": {},
+  "status_warning": null,
+  "sample_count": 0,
+  "control_sample_count": 0
+}

@@ -1,0 +1,33 @@
+{
+  "updated_at": null,
+  "scan_date": null,
+  "target_date": null,
+  "market": null,
+  "market_weather": null,
+  "weather_score": null,
+  "weather_tags": [],
+  "weather_reason": null,
+  "universe_count": 300,
+  "analyzed_count": 0,
+  "pool_count": 0,
+  "flow_ready_count": 0,
+  "candidate_count": 0,
+  "grade_counts": {
+    "강함": 0,
+    "도전": 0,
+    "관찰": 0
+  },
+  "weights_used": {
+    "volume": 20,
+    "chart": 25,
+    "flow": 25,
+    "momentum": 15,
+    "risk": 15
+  },
+  "active_exit_policy": "기본",
+  "momentum_note": null,
+  "candidates": [],
+  "control_count": 0,
+  "control_note": "상위 후보와 같은 호가 체결·대응 규칙으로 채점하는 탈락 종목 대조군(날짜 시드 결정론적 랜덤 최대 5종목)",
+  "controls": []
+}

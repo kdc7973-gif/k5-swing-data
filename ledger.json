@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "initial_cash": 10000000,
+  "target_assets": 100000000,
+  "cash": 10000000,
+  "positions": [],
+  "trades": [],
+  "equity_history": [],
+  "risk_mode": "normal",
+  "consecutive_losses": 0,
+  "risk_mode_reason": null,
+  "baseline_kospi": null,
+  "baseline_date": null,
+  "latest_kospi": null,
+  "created_at": "2026-12-24T12:40:36+09:00",
+  "updated_at": "2026-12-24T12:40:36+09:00"
+}
