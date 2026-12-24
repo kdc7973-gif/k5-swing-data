@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T20:25:25+09:00",
+  "updated_at": "2026-12-24T21:11:07+09:00",
   "kst_date": "2026-12-24",
-  "kst_time": "20:25",
+  "kst_time": "21:11",
   "indicators": {
     "sp500": {
       "key": "sp500",
@@ -71,7 +71,7 @@
       "value": 1334.9,
       "chg_pct": -0.27,
       "unit": "KRW",
-      "as_of": "2026-12-24T20:21:33+09:00",
+      "as_of": "2026-12-24T21:05:13+09:00",
       "market_status": "OPEN",
       "name": "미국 USD",
       "prev_close": null,
@@ -116,10 +116,10 @@
       "key": "vix",
       "label": "VIX 공포지수",
       "group": "위험",
-      "value": 15.58,
-      "chg_pct": -0.64,
+      "value": 15.61,
+      "chg_pct": -0.45,
       "unit": "pt",
-      "as_of": "2026-12-24T06:10:50-05:00",
+      "as_of": "2026-12-24T06:56:41-05:00",
       "market_status": "OPEN",
       "name": "VIX",
       "status": "ok",
