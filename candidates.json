@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:54:48+09:00",
+  "updated_at": "2026-12-25T02:18:33+09:00",
   "scan_date": "2026-12-24",
   "target_date": "2026-12-28",
   "market": {
@@ -22,9 +22,9 @@
   "market_weather": "보통",
   "weather_score": 0,
   "weather_tags": [
-    "시장폭약함"
+    "시장폭 약함"
   ],
-  "weather_reason": "미국 4지수 평균 +1.09% · 국내 상승 비율 30.3%",
+  "weather_reason": "미국 4지수 평균 +0.54% · 국내 상승 비율 30.3%",
   "universe_count": 300,
   "analyzed_count": 300,
   "pool_count": 18,
@@ -62,9 +62,9 @@
       "확대": 1
     },
     "leader_tag": {
-      "후발": 7,
-      "상위권": 7,
-      "업종_1등": 1
+      "상위권": 6,
+      "업종_1등": 2,
+      "후발": 7
     }
   },
   "weights_used": {
@@ -182,9 +182,9 @@
             "squeeze_ratio": 1.1,
             "range5_avg_pct": 6.696,
             "range20_avg_pct": 6.082,
-            "leader_tag": "후발",
-            "sector_rank": 5,
-            "sector_size": 10,
+            "leader_tag": "상위권",
+            "sector_rank": 7,
+            "sector_size": 21,
             "sector_ret_20d": 22.43,
             "sector": "에너지·화학"
           },
@@ -293,9 +293,9 @@
         "squeeze_ratio": 1.1,
         "range5_avg_pct": 6.696,
         "range20_avg_pct": 6.082,
-        "leader_tag": "후발",
-        "sector_rank": 5,
-        "sector_size": 10,
+        "leader_tag": "상위권",
+        "sector_rank": 7,
+        "sector_size": 21,
         "sector_ret_20d": 22.43,
         "sector": "에너지·화학"
       },
@@ -313,6 +313,12 @@
         "trend_tag": "보통"
       },
       "reason": "양봉 +4.8% · 거래대금 1.4배 · 외인 +53억·기관 +25억 · 60일선 +20.8% · 5일 +11.3% · 20일 고점 돌파",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "에너지·화학",
+      "sector_avg_chg_pct": -1.11,
+      "linked_indicator_avg_chg_pct": -0.36,
+      "sector_headline_count": 0,
       "role": "candidate",
       "source": "마감후보",
       "sector": "에너지·화학",
@@ -359,7 +365,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -468,11 +474,11 @@
             "squeeze_ratio": 0.73,
             "range5_avg_pct": 3.043,
             "range20_avg_pct": 4.173,
-            "leader_tag": "후발",
-            "sector_rank": 15,
-            "sector_size": 30,
+            "leader_tag": "업종_1등",
+            "sector_rank": 1,
+            "sector_size": 10,
             "sector_ret_20d": 18.79,
-            "sector": "산업재"
+            "sector": "운송·물류"
           },
           "indicators": {
             "rsi_14": 70.0,
@@ -579,11 +585,11 @@
         "squeeze_ratio": 0.73,
         "range5_avg_pct": 3.043,
         "range20_avg_pct": 4.173,
-        "leader_tag": "후발",
-        "sector_rank": 15,
-        "sector_size": 30,
+        "leader_tag": "업종_1등",
+        "sector_rank": 1,
+        "sector_size": 10,
         "sector_ret_20d": 18.79,
-        "sector": "산업재"
+        "sector": "운송·물류"
       },
       "indicators": {
         "rsi_14": 70.0,
@@ -599,9 +605,15 @@
         "trend_tag": "보통"
       },
       "reason": "양봉 +2.0% · 거래대금 2.0배 · 외인 +241억·기관 +113억 · 60일선 +17.2% · 5일 +8.1% · 20일 고점 돌파",
+      "leading_sector_tag": "주도업종",
+      "leading_sector_rank": 3,
+      "sector_name": "운송·물류",
+      "sector_avg_chg_pct": 0.38,
+      "linked_indicator_avg_chg_pct": -0.34,
+      "sector_headline_count": 2,
       "role": "candidate",
       "source": "마감후보",
-      "sector": "산업재",
+      "sector": "운송·물류",
       "catalyst": {
         "status": "ok",
         "tags": [
@@ -645,7 +657,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -755,10 +767,10 @@
             "range5_avg_pct": 3.77,
             "range20_avg_pct": 4.056,
             "leader_tag": "후발",
-            "sector_rank": 17,
-            "sector_size": 30,
+            "sector_rank": 8,
+            "sector_size": 11,
             "sector_ret_20d": 17.2,
-            "sector": "산업재"
+            "sector": "건설·부동산"
           },
           "indicators": {
             "rsi_14": 70.6,
@@ -866,10 +878,10 @@
         "range5_avg_pct": 3.77,
         "range20_avg_pct": 4.056,
         "leader_tag": "후발",
-        "sector_rank": 17,
-        "sector_size": 30,
+        "sector_rank": 8,
+        "sector_size": 11,
         "sector_ret_20d": 17.2,
-        "sector": "산업재"
+        "sector": "건설·부동산"
       },
       "indicators": {
         "rsi_14": 70.6,
@@ -885,9 +897,15 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 +2.8% · 거래대금 1.2배 · 외인 -7억·기관 +38억 · 60일선 +15.9% · 5일 +6.4% · 20일 고점 돌파",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "건설·부동산",
+      "sector_avg_chg_pct": 0.19,
+      "linked_indicator_avg_chg_pct": null,
+      "sector_headline_count": 0,
       "role": "candidate",
       "source": "마감후보",
-      "sector": "산업재",
+      "sector": "건설·부동산",
       "catalyst": {
         "status": "ok",
         "tags": [
@@ -931,7 +949,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -1041,10 +1059,10 @@
             "range5_avg_pct": 2.825,
             "range20_avg_pct": 3.231,
             "leader_tag": "후발",
-            "sector_rank": 107,
-            "sector_size": 170,
+            "sector_rank": 6,
+            "sector_size": 10,
             "sector_ret_20d": 2.72,
-            "sector": "기타"
+            "sector": "운송·물류"
           },
           "indicators": {
             "rsi_14": 55.1,
@@ -1152,10 +1170,10 @@
         "range5_avg_pct": 2.825,
         "range20_avg_pct": 3.231,
         "leader_tag": "후발",
-        "sector_rank": 107,
-        "sector_size": 170,
+        "sector_rank": 6,
+        "sector_size": 10,
         "sector_ret_20d": 2.72,
-        "sector": "기타"
+        "sector": "운송·물류"
       },
       "indicators": {
         "rsi_14": 55.1,
@@ -1171,9 +1189,15 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 +3.9% · 거래대금 1.8배 · 외인 +11억·기관 +34억 · 60일선 +3.7% · 5일 +6.1%",
+      "leading_sector_tag": "주도업종",
+      "leading_sector_rank": 3,
+      "sector_name": "운송·물류",
+      "sector_avg_chg_pct": 0.38,
+      "linked_indicator_avg_chg_pct": -0.34,
+      "sector_headline_count": 2,
       "role": "candidate",
       "source": "마감후보",
-      "sector": "기타",
+      "sector": "운송·물류",
       "catalyst": {
         "status": "ok",
         "tags": [
@@ -1215,7 +1239,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -1325,8 +1349,8 @@
             "range5_avg_pct": 2.495,
             "range20_avg_pct": 2.667,
             "leader_tag": "후발",
-            "sector_rank": 6,
-            "sector_size": 6,
+            "sector_rank": 11,
+            "sector_size": 13,
             "sector_ret_20d": 5.33,
             "sector": "유틸리티·기타"
           },
@@ -1436,8 +1460,8 @@
         "range5_avg_pct": 2.495,
         "range20_avg_pct": 2.667,
         "leader_tag": "후발",
-        "sector_rank": 6,
-        "sector_size": 6,
+        "sector_rank": 11,
+        "sector_size": 13,
         "sector_ret_20d": 5.33,
         "sector": "유틸리티·기타"
       },
@@ -1455,6 +1479,12 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 +0.5% · 거래대금 1.8배 · 외인 +164억·기관 +111억 · 60일선 +2.9% · 5일 +3.9% · 20일 고점 돌파",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "유틸리티·기타",
+      "sector_avg_chg_pct": -0.3,
+      "linked_indicator_avg_chg_pct": null,
+      "sector_headline_count": 0,
       "role": "candidate",
       "source": "마감후보",
       "sector": "유틸리티·기타",
@@ -1503,7 +1533,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -1614,7 +1644,7 @@
             "range20_avg_pct": 7.83,
             "leader_tag": "상위권",
             "sector_rank": 3,
-            "sector_size": 17,
+            "sector_size": 66,
             "sector_ret_20d": 59.12,
             "sector": "반도체·IT"
           },
@@ -1725,7 +1755,7 @@
         "range20_avg_pct": 7.83,
         "leader_tag": "상위권",
         "sector_rank": 3,
-        "sector_size": 17,
+        "sector_size": 66,
         "sector_ret_20d": 59.12,
         "sector": "반도체·IT"
       },
@@ -1743,6 +1773,12 @@
         "trend_tag": "강한추세_자금유입"
       },
       "reason": "양봉 +7.4% · 거래대금 1.4배 · 외인 +666억·기관 +344억 · 60일선 +34.2% · 5일 +5.9% · 20일 고점 돌파",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "반도체·IT",
+      "sector_avg_chg_pct": -0.07,
+      "linked_indicator_avg_chg_pct": 0.3,
+      "sector_headline_count": 0,
       "role": "candidate",
       "source": "마감후보",
       "sector": "반도체·IT",
@@ -1760,6 +1796,13 @@
         "sentiment": "호재",
         "titles": [
           {
+            "title": "넥스트레이드 거래종목 편출입…내년에 더 늘어난다",
+            "url": "https://n.news.naver.com/mnews/article/119/0003170620",
+            "source": "데일리안",
+            "datetime": "2026-12-25T00:31:00+09:00",
+            "kind": "뉴스"
+          },
+          {
             "title": "넥스트레이드, 다음달 거래종목 630개로 확대…카카오 등 신규 편입",
             "url": "https://n.news.naver.com/mnews/article/374/0000551320",
             "source": "SBS Biz",
@@ -1772,13 +1815,6 @@
             "source": "주간동아",
             "datetime": "2026-12-24T17:41:00+09:00",
             "kind": "뉴스"
-          },
-          {
-            "title": "잇단 해킹에 뜨는 보안주…SI 기업까지 수혜 확산",
-            "url": "https://n.news.naver.com/mnews/article/018/0006430761",
-            "source": "이데일리",
-            "datetime": "2026-12-24T17:25:00+09:00",
-            "kind": "뉴스"
           }
         ],
         "news_count": 12,
@@ -1789,7 +1825,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -1898,9 +1934,9 @@
             "squeeze_ratio": 0.87,
             "range5_avg_pct": 4.93,
             "range20_avg_pct": 5.648,
-            "leader_tag": "후발",
-            "sector_rank": 9,
-            "sector_size": 17,
+            "leader_tag": "상위권",
+            "sector_rank": 13,
+            "sector_size": 66,
             "sector_ret_20d": 31.26,
             "sector": "반도체·IT"
           },
@@ -2009,9 +2045,9 @@
         "squeeze_ratio": 0.87,
         "range5_avg_pct": 4.93,
         "range20_avg_pct": 5.648,
-        "leader_tag": "후발",
-        "sector_rank": 9,
-        "sector_size": 17,
+        "leader_tag": "상위권",
+        "sector_rank": 13,
+        "sector_size": 66,
         "sector_ret_20d": 31.26,
         "sector": "반도체·IT"
       },
@@ -2029,6 +2065,12 @@
         "trend_tag": "강한추세_자금유입"
       },
       "reason": "양봉 +4.6% · 거래대금 1.5배 · 외인 -152억·기관 +730억 · 60일선 +12.1% · 5일 +9.6%",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "반도체·IT",
+      "sector_avg_chg_pct": -0.07,
+      "linked_indicator_avg_chg_pct": 0.3,
+      "sector_headline_count": 0,
       "role": "candidate",
       "source": "마감후보",
       "sector": "반도체·IT",
@@ -2044,24 +2086,24 @@
         "sentiment": "호재",
         "titles": [
           {
-            "title": "1년 새 30% 비싸진 노트북… 구독 서비스로 수요 되살린다",
-            "url": "https://n.news.naver.com/mnews/article/014/0005624484",
-            "source": "파이낸셜뉴스",
-            "datetime": "2026-12-24T18:10:00+09:00",
+            "title": "부품 줍고 주차 안내까지…휴머노이드 어디까지 왔나",
+            "url": "https://n.news.naver.com/mnews/article/422/0000939633",
+            "source": "연합뉴스TV",
+            "datetime": "2026-12-25T00:44:00+09:00",
             "kind": "뉴스"
           },
           {
-            "title": "외국인·개미 4조 던질 때 기관은 3.8조 담았다",
-            "url": "https://n.news.naver.com/mnews/article/037/0000039391",
-            "source": "주간동아",
-            "datetime": "2026-12-24T17:41:00+09:00",
+            "title": "“부장님, 내년에 다시 뵙겠습니다”…크리스마스부터 ‘열흘’ 통 크...",
+            "url": "https://n.news.naver.com/mnews/article/011/0004696486",
+            "source": "서울경제",
+            "datetime": "2026-12-24T23:23:00+09:00",
             "kind": "뉴스"
           },
           {
-            "title": "가트너가 찍은 韓 기업…LG씨엔에스 ‘불기둥’ [오늘, 이 종목]",
-            "url": "https://n.news.naver.com/mnews/article/024/0000110575",
-            "source": "매경이코노미",
-            "datetime": "2026-12-24T16:51:00+09:00",
+            "title": "춘천 수열단지 3조 9천억 데이터센터 추진",
+            "url": "https://n.news.naver.com/mnews/article/056/0012320087",
+            "source": "KBS",
+            "datetime": "2026-12-24T21:56:00+09:00",
             "kind": "뉴스"
           }
         ],
@@ -2073,7 +2115,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -2182,11 +2224,11 @@
             "squeeze_ratio": 0.89,
             "range5_avg_pct": 5.718,
             "range20_avg_pct": 6.43,
-            "leader_tag": "상위권",
-            "sector_rank": 39,
-            "sector_size": 170,
+            "leader_tag": "후발",
+            "sector_rank": 5,
+            "sector_size": 7,
             "sector_ret_20d": 18.71,
-            "sector": "기타"
+            "sector": "소재"
           },
           "indicators": {
             "rsi_14": 62.7,
@@ -2293,11 +2335,11 @@
         "squeeze_ratio": 0.89,
         "range5_avg_pct": 5.718,
         "range20_avg_pct": 6.43,
-        "leader_tag": "상위권",
-        "sector_rank": 39,
-        "sector_size": 170,
+        "leader_tag": "후발",
+        "sector_rank": 5,
+        "sector_size": 7,
         "sector_ret_20d": 18.71,
-        "sector": "기타"
+        "sector": "소재"
       },
       "indicators": {
         "rsi_14": 62.7,
@@ -2313,9 +2355,15 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 +6.7% · 거래대금 1.7배 · 외인 -32억·기관 +67억 · 60일선 +14.4% · 5일 +8.7% · 20일 고점 돌파",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "소재",
+      "sector_avg_chg_pct": -0.92,
+      "linked_indicator_avg_chg_pct": -0.34,
+      "sector_headline_count": 0,
       "role": "candidate",
       "source": "마감후보",
-      "sector": "기타",
+      "sector": "소재",
       "catalyst": {
         "status": "ok",
         "tags": [
@@ -2357,7 +2405,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -2466,9 +2514,9 @@
             "squeeze_ratio": 0.94,
             "range5_avg_pct": 5.688,
             "range20_avg_pct": 6.054,
-            "leader_tag": "업종_1등",
-            "sector_rank": 1,
-            "sector_size": 7,
+            "leader_tag": "상위권",
+            "sector_rank": 2,
+            "sector_size": 12,
             "sector_ret_20d": 38.86,
             "sector": "자동차"
           },
@@ -2577,9 +2625,9 @@
         "squeeze_ratio": 0.94,
         "range5_avg_pct": 5.688,
         "range20_avg_pct": 6.054,
-        "leader_tag": "업종_1등",
-        "sector_rank": 1,
-        "sector_size": 7,
+        "leader_tag": "상위권",
+        "sector_rank": 2,
+        "sector_size": 12,
         "sector_ret_20d": 38.86,
         "sector": "자동차"
       },
@@ -2597,6 +2645,12 @@
         "trend_tag": "보통"
       },
       "reason": "양봉 +3.6% · 거래대금 1.1배 · 외인 -323억·기관 +1041억 · 60일선 +27.6% · 5일 +17.3% · 20일 고점 돌파",
+      "leading_sector_tag": "주도업종",
+      "leading_sector_rank": 1,
+      "sector_name": "자동차",
+      "sector_avg_chg_pct": 0.74,
+      "linked_indicator_avg_chg_pct": -0.34,
+      "sector_headline_count": 2,
       "role": "candidate",
       "source": "마감후보",
       "sector": "자동차",
@@ -2637,7 +2691,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -2747,8 +2801,8 @@
             "range5_avg_pct": 5.326,
             "range20_avg_pct": 6.884,
             "leader_tag": "상위권",
-            "sector_rank": 6,
-            "sector_size": 17,
+            "sector_rank": 8,
+            "sector_size": 66,
             "sector_ret_20d": 44.25,
             "sector": "반도체·IT"
           },
@@ -2858,8 +2912,8 @@
         "range5_avg_pct": 5.326,
         "range20_avg_pct": 6.884,
         "leader_tag": "상위권",
-        "sector_rank": 6,
-        "sector_size": 17,
+        "sector_rank": 8,
+        "sector_size": 66,
         "sector_ret_20d": 44.25,
         "sector": "반도체·IT"
       },
@@ -2877,6 +2931,12 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 +6.3% · 거래대금 1.5배 · 외인 -159억·기관 +280억 · 60일선 +4.2% · 5일 +13.3% · 20일 고점 돌파",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "반도체·IT",
+      "sector_avg_chg_pct": -0.07,
+      "linked_indicator_avg_chg_pct": 0.3,
+      "sector_headline_count": 0,
       "role": "candidate",
       "source": "마감후보",
       "sector": "반도체·IT",
@@ -2921,7 +2981,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -3032,7 +3092,7 @@
             "range20_avg_pct": 5.112,
             "leader_tag": "상위권",
             "sector_rank": 2,
-            "sector_size": 10,
+            "sector_size": 21,
             "sector_ret_20d": 32.65,
             "sector": "에너지·화학"
           },
@@ -3143,7 +3203,7 @@
         "range20_avg_pct": 5.112,
         "leader_tag": "상위권",
         "sector_rank": 2,
-        "sector_size": 10,
+        "sector_size": 21,
         "sector_ret_20d": 32.65,
         "sector": "에너지·화학"
       },
@@ -3161,6 +3221,12 @@
         "trend_tag": "강한추세_자금유입"
       },
       "reason": "양봉 +2.3% · 거래대금 1.4배 · 외인 -23억·기관 +73억 · 60일선 +15.0% · 5일 +6.8% · 20일 고점 돌파",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "에너지·화학",
+      "sector_avg_chg_pct": -1.11,
+      "linked_indicator_avg_chg_pct": -0.36,
+      "sector_headline_count": 0,
       "role": "candidate",
       "source": "마감후보",
       "sector": "에너지·화학",
@@ -3201,7 +3267,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -3310,11 +3376,11 @@
             "squeeze_ratio": 0.77,
             "range5_avg_pct": 3.469,
             "range20_avg_pct": 4.486,
-            "leader_tag": "상위권",
-            "sector_rank": 41,
-            "sector_size": 170,
+            "leader_tag": "후발",
+            "sector_rank": 11,
+            "sector_size": 29,
             "sector_ret_20d": 17.99,
-            "sector": "기타"
+            "sector": "금융"
           },
           "indicators": {
             "rsi_14": 59.2,
@@ -3421,11 +3487,11 @@
         "squeeze_ratio": 0.77,
         "range5_avg_pct": 3.469,
         "range20_avg_pct": 4.486,
-        "leader_tag": "상위권",
-        "sector_rank": 41,
-        "sector_size": 170,
+        "leader_tag": "후발",
+        "sector_rank": 11,
+        "sector_size": 29,
         "sector_ret_20d": 17.99,
-        "sector": "기타"
+        "sector": "금융"
       },
       "indicators": {
         "rsi_14": 59.2,
@@ -3441,9 +3507,15 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 +2.5% · 거래대금 1.8배 · 외인 -16억·기관 +64억 · 60일선 -0.3% · 5일 +5.7% · 20일 고점 돌파",
+      "leading_sector_tag": "주도업종",
+      "leading_sector_rank": 2,
+      "sector_name": "금융",
+      "sector_avg_chg_pct": 0.47,
+      "linked_indicator_avg_chg_pct": 0.2,
+      "sector_headline_count": 2,
       "role": "candidate",
       "source": "마감후보",
-      "sector": "기타",
+      "sector": "금융",
       "catalyst": {
         "status": "ok",
         "tags": [
@@ -3485,7 +3557,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -3594,11 +3666,11 @@
             "squeeze_ratio": 0.76,
             "range5_avg_pct": 4.028,
             "range20_avg_pct": 5.267,
-            "leader_tag": "상위권",
-            "sector_rank": 7,
-            "sector_size": 170,
+            "leader_tag": "업종_1등",
+            "sector_rank": 1,
+            "sector_size": 11,
             "sector_ret_20d": 38.78,
-            "sector": "기타"
+            "sector": "건설·부동산"
           },
           "indicators": {
             "rsi_14": 66.6,
@@ -3705,11 +3777,11 @@
         "squeeze_ratio": 0.76,
         "range5_avg_pct": 4.028,
         "range20_avg_pct": 5.267,
-        "leader_tag": "상위권",
-        "sector_rank": 7,
-        "sector_size": 170,
+        "leader_tag": "업종_1등",
+        "sector_rank": 1,
+        "sector_size": 11,
         "sector_ret_20d": 38.78,
-        "sector": "기타"
+        "sector": "건설·부동산"
       },
       "indicators": {
         "rsi_14": 66.6,
@@ -3725,9 +3797,15 @@
         "trend_tag": "강한추세_자금유입"
       },
       "reason": "양봉 +1.7% · 거래대금 1.1배 · 외인 +21억·기관 +56억 · 60일선 +14.9% · 5일 +2.9%",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "건설·부동산",
+      "sector_avg_chg_pct": 0.19,
+      "linked_indicator_avg_chg_pct": null,
+      "sector_headline_count": 0,
       "role": "candidate",
       "source": "마감후보",
-      "sector": "기타",
+      "sector": "건설·부동산",
       "catalyst": {
         "status": "ok",
         "tags": [],
@@ -3765,7 +3843,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -3874,11 +3952,11 @@
             "squeeze_ratio": 1.09,
             "range5_avg_pct": 5.858,
             "range20_avg_pct": 5.387,
-            "leader_tag": "상위권",
-            "sector_rank": 42,
-            "sector_size": 170,
+            "leader_tag": "후발",
+            "sector_rank": 8,
+            "sector_size": 13,
             "sector_ret_20d": 17.72,
-            "sector": "기타"
+            "sector": "유틸리티·기타"
           },
           "indicators": {
             "rsi_14": 64.6,
@@ -3985,11 +4063,11 @@
         "squeeze_ratio": 1.09,
         "range5_avg_pct": 5.858,
         "range20_avg_pct": 5.387,
-        "leader_tag": "상위권",
-        "sector_rank": 42,
-        "sector_size": 170,
+        "leader_tag": "후발",
+        "sector_rank": 8,
+        "sector_size": 13,
         "sector_ret_20d": 17.72,
-        "sector": "기타"
+        "sector": "유틸리티·기타"
       },
       "indicators": {
         "rsi_14": 64.6,
@@ -4005,9 +4083,15 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 +1.7% · 거래대금 1.0배 · 외인 +7억·기관 +9억 · 60일선 +11.9% · 5일 +10.2%",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "유틸리티·기타",
+      "sector_avg_chg_pct": -0.3,
+      "linked_indicator_avg_chg_pct": null,
+      "sector_headline_count": 0,
       "role": "candidate",
       "source": "마감후보",
-      "sector": "기타",
+      "sector": "유틸리티·기타",
       "catalyst": {
         "status": "ok",
         "tags": [
@@ -4051,7 +4135,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -4161,8 +4245,8 @@
             "range5_avg_pct": 7.858,
             "range20_avg_pct": 4.632,
             "leader_tag": "후발",
-            "sector_rank": 4,
-            "sector_size": 7,
+            "sector_rank": 7,
+            "sector_size": 12,
             "sector_ret_20d": 25.63,
             "sector": "자동차"
           },
@@ -4272,8 +4356,8 @@
         "range5_avg_pct": 7.858,
         "range20_avg_pct": 4.632,
         "leader_tag": "후발",
-        "sector_rank": 4,
-        "sector_size": 7,
+        "sector_rank": 7,
+        "sector_size": 12,
         "sector_ret_20d": 25.63,
         "sector": "자동차"
       },
@@ -4291,6 +4375,12 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 +2.8% · 거래대금 2.2배 · 외인 -659억·기관 +981억 · 60일선 +12.8% · 5일 +22.3%",
+      "leading_sector_tag": "주도업종",
+      "leading_sector_rank": 1,
+      "sector_name": "자동차",
+      "sector_avg_chg_pct": 0.74,
+      "linked_indicator_avg_chg_pct": -0.34,
+      "sector_headline_count": 2,
       "role": "candidate",
       "source": "마감후보",
       "sector": "자동차",
@@ -4308,24 +4398,24 @@
         "sentiment": "호재",
         "titles": [
           {
+            "title": "현대차·기아도 접었는데… KGM·한국GM ‘PHEV 승부수’",
+            "url": "https://n.news.naver.com/mnews/article/005/0001893369",
+            "source": "국민일보",
+            "datetime": "2026-12-25T00:44:00+09:00",
+            "kind": "뉴스"
+          },
+          {
+            "title": "BYD의 EU 약진…현대차 이어 기아도 제쳐",
+            "url": "https://n.news.naver.com/mnews/article/025/0003575131",
+            "source": "중앙일보",
+            "datetime": "2026-12-25T00:03:00+09:00",
+            "kind": "뉴스"
+          },
+          {
             "title": "바쁜데 “차 빼주세요” 필요 없네… 시간 맞춰 로봇이 알아서 빼준다",
             "url": "https://n.news.naver.com/mnews/article/081/0003712175",
             "source": "서울신문",
             "datetime": "2026-12-24T20:49:00+09:00",
-            "kind": "뉴스"
-          },
-          {
-            "title": "외국인 매도에 발목…산타랠리 기대 못 미친 코스피",
-            "url": "https://n.news.naver.com/mnews/article/422/0000939585",
-            "source": "연합뉴스TV",
-            "datetime": "2026-12-24T20:21:00+09:00",
-            "kind": "뉴스"
-          },
-          {
-            "title": "BYD outsells Kia in EU for first time as plug-in hybrid push pays off",
-            "url": "https://n.news.naver.com/mnews/article/640/0000098633",
-            "source": "코리아중앙데일리",
-            "datetime": "2026-12-24T19:36:00+09:00",
             "kind": "뉴스"
           }
         ],
@@ -4337,7 +4427,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     }
@@ -4468,8 +4558,8 @@
             "range5_avg_pct": 2.541,
             "range20_avg_pct": 3.235,
             "leader_tag": "후발",
-            "sector_rank": 12,
-            "sector_size": 19,
+            "sector_rank": 17,
+            "sector_size": 29,
             "sector_ret_20d": 8.27,
             "sector": "금융"
           },
@@ -4579,8 +4669,8 @@
         "range5_avg_pct": 2.541,
         "range20_avg_pct": 3.235,
         "leader_tag": "후발",
-        "sector_rank": 12,
-        "sector_size": 19,
+        "sector_rank": 17,
+        "sector_size": 29,
         "sector_ret_20d": 8.27,
         "sector": "금융"
       },
@@ -4598,6 +4688,12 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 -0.3% · 거래대금 0.4배 · 외인 -2억·기관 +28억 · 60일선 +5.8% · 5일 +7.2%",
+      "leading_sector_tag": "주도업종",
+      "leading_sector_rank": 2,
+      "sector_name": "금융",
+      "sector_avg_chg_pct": 0.47,
+      "linked_indicator_avg_chg_pct": 0.2,
+      "sector_headline_count": 2,
       "sector": "금융",
       "rejected_stage": "1차 풀 탈락",
       "role": "control",
@@ -4643,7 +4739,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -4755,11 +4851,11 @@
             "squeeze_ratio": 0.72,
             "range5_avg_pct": 4.358,
             "range20_avg_pct": 6.02,
-            "leader_tag": "상위권",
-            "sector_rank": 32,
-            "sector_size": 170,
+            "leader_tag": "후발",
+            "sector_rank": 6,
+            "sector_size": 11,
             "sector_ret_20d": 20.87,
-            "sector": "기타"
+            "sector": "건설·부동산"
           },
           "indicators": {
             "rsi_14": 53.1,
@@ -4866,11 +4962,11 @@
         "squeeze_ratio": 0.72,
         "range5_avg_pct": 4.358,
         "range20_avg_pct": 6.02,
-        "leader_tag": "상위권",
-        "sector_rank": 32,
-        "sector_size": 170,
+        "leader_tag": "후발",
+        "sector_rank": 6,
+        "sector_size": 11,
         "sector_ret_20d": 20.87,
-        "sector": "기타"
+        "sector": "건설·부동산"
       },
       "indicators": {
         "rsi_14": 53.1,
@@ -4886,19 +4982,23 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 +0.5% · 거래대금 0.8배 · 외인 +62억·기관 +21억 · 60일선 -5.3% · 5일 +5.4%",
-      "sector": "기타",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "건설·부동산",
+      "sector_avg_chg_pct": 0.19,
+      "linked_indicator_avg_chg_pct": null,
+      "sector_headline_count": 0,
+      "sector": "건설·부동산",
       "rejected_stage": "1차 풀 탈락",
       "role": "control",
       "control_no": 2,
       "catalyst": {
         "status": "ok",
         "tags": [
-          "수주",
           "계약"
         ],
         "bad_tags": [],
         "good_tags": [
-          "수주",
           "계약"
         ],
         "sentiment": "호재",
@@ -4933,7 +5033,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -5046,8 +5146,8 @@
             "range5_avg_pct": 4.393,
             "range20_avg_pct": 5.567,
             "leader_tag": "후발",
-            "sector_rank": 11,
-            "sector_size": 30,
+            "sector_rank": 15,
+            "sector_size": 41,
             "sector_ret_20d": 25.69,
             "sector": "산업재"
           },
@@ -5157,8 +5257,8 @@
         "range5_avg_pct": 4.393,
         "range20_avg_pct": 5.567,
         "leader_tag": "후발",
-        "sector_rank": 11,
-        "sector_size": 30,
+        "sector_rank": 15,
+        "sector_size": 41,
         "sector_ret_20d": 25.69,
         "sector": "산업재"
       },
@@ -5176,6 +5276,12 @@
         "trend_tag": "보통"
       },
       "reason": "양봉 -2.1% · 거래대금 0.6배 · 외인 +50억·기관 +68억 · 60일선 -3.5% · 5일 +0.2%",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "산업재",
+      "sector_avg_chg_pct": -1.32,
+      "linked_indicator_avg_chg_pct": 0.26,
+      "sector_headline_count": 0,
       "sector": "산업재",
       "rejected_stage": "1차 풀 탈락",
       "role": "control",
@@ -5226,7 +5332,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -5339,10 +5445,10 @@
             "range5_avg_pct": 2.765,
             "range20_avg_pct": 3.95,
             "leader_tag": "후발",
-            "sector_rank": 68,
-            "sector_size": 170,
+            "sector_rank": 15,
+            "sector_size": 29,
             "sector_ret_20d": 11.45,
-            "sector": "기타"
+            "sector": "금융"
           },
           "indicators": {
             "rsi_14": 60.0,
@@ -5450,10 +5556,10 @@
         "range5_avg_pct": 2.765,
         "range20_avg_pct": 3.95,
         "leader_tag": "후발",
-        "sector_rank": 68,
-        "sector_size": 170,
+        "sector_rank": 15,
+        "sector_size": 29,
         "sector_ret_20d": 11.45,
-        "sector": "기타"
+        "sector": "금융"
       },
       "indicators": {
         "rsi_14": 60.0,
@@ -5469,7 +5575,13 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 +1.7% · 거래대금 0.5배 · 외인 -34억·기관 +78억 · 60일선 +2.3% · 5일 +7.5% · 20일 고점 돌파",
-      "sector": "기타",
+      "leading_sector_tag": "주도업종",
+      "leading_sector_rank": 2,
+      "sector_name": "금융",
+      "sector_avg_chg_pct": 0.47,
+      "linked_indicator_avg_chg_pct": 0.2,
+      "sector_headline_count": 2,
+      "sector": "금융",
       "rejected_stage": "1차 풀 탈락",
       "role": "control",
       "control_no": 4,
@@ -5487,10 +5599,10 @@
         "sentiment": "호재",
         "titles": [
           {
-            "title": "“경남은행 통합 검토 현실적 대안”…노조 “퇴진 운동”",
-            "url": "https://n.news.naver.com/mnews/article/056/0012319942",
+            "title": "“경남은행 통합검토 현실적 대안”…노조 “퇴진 운동”",
+            "url": "https://n.news.naver.com/mnews/article/056/0012320152",
             "source": "KBS",
-            "datetime": "2026-12-24T19:44:00+09:00",
+            "datetime": "2026-12-24T22:09:00+09:00",
             "kind": "뉴스"
           },
           {
@@ -5516,7 +5628,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -5629,10 +5741,10 @@
             "range5_avg_pct": 3.729,
             "range20_avg_pct": 4.894,
             "leader_tag": "후발",
-            "sector_rank": 139,
-            "sector_size": 170,
+            "sector_rank": 25,
+            "sector_size": 38,
             "sector_ret_20d": -3.66,
-            "sector": "기타"
+            "sector": "바이오·제약"
           },
           "indicators": {
             "rsi_14": 42.7,
@@ -5740,10 +5852,10 @@
         "range5_avg_pct": 3.729,
         "range20_avg_pct": 4.894,
         "leader_tag": "후발",
-        "sector_rank": 139,
-        "sector_size": 170,
+        "sector_rank": 25,
+        "sector_size": 38,
         "sector_ret_20d": -3.66,
-        "sector": "기타"
+        "sector": "바이오·제약"
       },
       "indicators": {
         "rsi_14": 42.7,
@@ -5759,7 +5871,13 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 +1.6% · 거래대금 1.1배 · 외인 +5억·기관 +7억 · 60일선 -9.1% · 5일 +1.4%",
-      "sector": "기타",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "바이오·제약",
+      "sector_avg_chg_pct": -2.31,
+      "linked_indicator_avg_chg_pct": 0.73,
+      "sector_headline_count": 0,
+      "sector": "바이오·제약",
       "rejected_stage": "1차 풀 탈락",
       "role": "control",
       "control_no": 5,
@@ -5800,7 +5918,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -5913,10 +6031,10 @@
             "range5_avg_pct": 2.308,
             "range20_avg_pct": 3.139,
             "leader_tag": "후발",
-            "sector_rank": 61,
-            "sector_size": 170,
+            "sector_rank": 9,
+            "sector_size": 13,
             "sector_ret_20d": 12.41,
-            "sector": "기타"
+            "sector": "유틸리티·기타"
           },
           "indicators": {
             "rsi_14": 56.7,
@@ -6024,10 +6142,10 @@
         "range5_avg_pct": 2.308,
         "range20_avg_pct": 3.139,
         "leader_tag": "후발",
-        "sector_rank": 61,
-        "sector_size": 170,
+        "sector_rank": 9,
+        "sector_size": 13,
         "sector_ret_20d": 12.41,
-        "sector": "기타"
+        "sector": "유틸리티·기타"
       },
       "indicators": {
         "rsi_14": 56.7,
@@ -6043,7 +6161,13 @@
         "trend_tag": "보통"
       },
       "reason": "양봉 -0.8% · 거래대금 0.6배 · 외인 -1억·기관 +3억 · 60일선 -2.5% · 5일 +2.7%",
-      "sector": "기타",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "유틸리티·기타",
+      "sector_avg_chg_pct": -0.3,
+      "linked_indicator_avg_chg_pct": null,
+      "sector_headline_count": 0,
+      "sector": "유틸리티·기타",
       "rejected_stage": "1차 풀 탈락",
       "role": "control",
       "control_no": 6,
@@ -6088,7 +6212,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -6201,8 +6325,8 @@
             "range5_avg_pct": 2.719,
             "range20_avg_pct": 3.2,
             "leader_tag": "후발",
-            "sector_rank": 9,
-            "sector_size": 15,
+            "sector_rank": 17,
+            "sector_size": 35,
             "sector_ret_20d": -2.42,
             "sector": "소비재"
           },
@@ -6312,8 +6436,8 @@
         "range5_avg_pct": 2.719,
         "range20_avg_pct": 3.2,
         "leader_tag": "후발",
-        "sector_rank": 9,
-        "sector_size": 15,
+        "sector_rank": 17,
+        "sector_size": 35,
         "sector_ret_20d": -2.42,
         "sector": "소비재"
       },
@@ -6331,6 +6455,12 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 -0.4% · 거래대금 0.7배 · 외인 -56억·기관 +67억 · 60일선 +3.0% · 5일 +0.0%",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "소비재",
+      "sector_avg_chg_pct": -1.61,
+      "linked_indicator_avg_chg_pct": -0.32,
+      "sector_headline_count": 0,
       "sector": "소비재",
       "rejected_stage": "1차 풀 탈락",
       "role": "control",
@@ -6378,7 +6508,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -6491,10 +6621,10 @@
             "range5_avg_pct": 3.157,
             "range20_avg_pct": 4.559,
             "leader_tag": "후발",
-            "sector_rank": 126,
-            "sector_size": 170,
+            "sector_rank": 24,
+            "sector_size": 29,
             "sector_ret_20d": -0.82,
-            "sector": "기타"
+            "sector": "금융"
           },
           "indicators": {
             "rsi_14": 50.3,
@@ -6602,10 +6732,10 @@
         "range5_avg_pct": 3.157,
         "range20_avg_pct": 4.559,
         "leader_tag": "후발",
-        "sector_rank": 126,
-        "sector_size": 170,
+        "sector_rank": 24,
+        "sector_size": 29,
         "sector_ret_20d": -0.82,
-        "sector": "기타"
+        "sector": "금융"
       },
       "indicators": {
         "rsi_14": 50.3,
@@ -6621,7 +6751,13 @@
         "trend_tag": "자금이탈_주의"
       },
       "reason": "양봉 +1.0% · 거래대금 0.4배 · 외인 -18억·기관 -4억 · 60일선 -5.1% · 5일 +6.4%",
-      "sector": "기타",
+      "leading_sector_tag": "주도업종",
+      "leading_sector_rank": 2,
+      "sector_name": "금융",
+      "sector_avg_chg_pct": 0.47,
+      "linked_indicator_avg_chg_pct": 0.2,
+      "sector_headline_count": 2,
+      "sector": "금융",
       "rejected_stage": "1차 풀 탈락",
       "role": "control",
       "control_no": 8,
@@ -6671,7 +6807,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -6784,10 +6920,10 @@
             "range5_avg_pct": 6.86,
             "range20_avg_pct": 8.597,
             "leader_tag": "상위권",
-            "sector_rank": 27,
-            "sector_size": 170,
+            "sector_rank": 6,
+            "sector_size": 21,
             "sector_ret_20d": 22.67,
-            "sector": "기타"
+            "sector": "에너지·화학"
           },
           "indicators": {
             "rsi_14": 52.1,
@@ -6895,10 +7031,10 @@
         "range5_avg_pct": 6.86,
         "range20_avg_pct": 8.597,
         "leader_tag": "상위권",
-        "sector_rank": 27,
-        "sector_size": 170,
+        "sector_rank": 6,
+        "sector_size": 21,
         "sector_ret_20d": 22.67,
-        "sector": "기타"
+        "sector": "에너지·화학"
       },
       "indicators": {
         "rsi_14": 52.1,
@@ -6914,7 +7050,13 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 -3.9% · 거래대금 0.4배 · 외인 -10억·기관 +2억 · 60일선 +8.7% · 5일 -9.1%",
-      "sector": "기타",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "에너지·화학",
+      "sector_avg_chg_pct": -1.11,
+      "linked_indicator_avg_chg_pct": -0.36,
+      "sector_headline_count": 0,
+      "sector": "에너지·화학",
       "rejected_stage": "1차 풀 탈락",
       "role": "control",
       "control_no": 9,
@@ -6959,7 +7101,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     },
@@ -7071,9 +7213,9 @@
             "squeeze_ratio": 0.63,
             "range5_avg_pct": 4.656,
             "range20_avg_pct": 7.39,
-            "leader_tag": "후발",
-            "sector_rank": 10,
-            "sector_size": 17,
+            "leader_tag": "상위권",
+            "sector_rank": 18,
+            "sector_size": 66,
             "sector_ret_20d": 18.73,
             "sector": "반도체·IT"
           },
@@ -7182,9 +7324,9 @@
         "squeeze_ratio": 0.63,
         "range5_avg_pct": 4.656,
         "range20_avg_pct": 7.39,
-        "leader_tag": "후발",
-        "sector_rank": 10,
-        "sector_size": 17,
+        "leader_tag": "상위권",
+        "sector_rank": 18,
+        "sector_size": 66,
         "sector_ret_20d": 18.73,
         "sector": "반도체·IT"
       },
@@ -7202,6 +7344,12 @@
         "trend_tag": "추세약함"
       },
       "reason": "양봉 -0.4% · 거래대금 0.3배 · 외인 -907억·기관 -287억 · 60일선 -12.3% · 5일 -6.2%",
+      "leading_sector_tag": "비주도",
+      "leading_sector_rank": null,
+      "sector_name": "반도체·IT",
+      "sector_avg_chg_pct": -0.07,
+      "linked_indicator_avg_chg_pct": 0.3,
+      "sector_headline_count": 0,
       "sector": "반도체·IT",
       "rejected_stage": "1차 풀 탈락",
       "role": "control",
@@ -7218,6 +7366,13 @@
         "sentiment": "호재",
         "titles": [
           {
+            "title": "첫 ‘리더급 국가과학기술자’ 17명 선정",
+            "url": "https://n.news.naver.com/mnews/article/023/0004017436",
+            "source": "조선일보",
+            "datetime": "2026-12-25T00:32:00+09:00",
+            "kind": "뉴스"
+          },
+          {
             "title": "韓 과학기술 이끌 17人…'국가과학자' 14년만에 부활",
             "url": "https://n.news.naver.com/mnews/article/015/0005369576",
             "source": "한국경제",
@@ -7230,13 +7385,6 @@
             "source": "매일경제",
             "datetime": "2026-12-24T17:49:00+09:00",
             "kind": "뉴스"
-          },
-          {
-            "title": "5년간 年1억 … 국가대표 과학자 17명 뽑았다",
-            "url": "https://n.news.naver.com/mnews/article/009/0005782517",
-            "source": "매일경제",
-            "datetime": "2026-12-24T17:43:00+09:00",
-            "kind": "뉴스"
           }
         ],
         "news_count": 12,
@@ -7247,32 +7395,37 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:54:48+09:00",
+        "fetched_at": "2026-12-25T02:18:33+09:00",
         "reason": null
       }
     }
   ],
   "sector_distribution": {
     "candidates": {
-      "기타": 5,
       "반도체·IT": 3,
-      "산업재": 2,
+      "건설·부동산": 2,
       "에너지·화학": 2,
+      "운송·물류": 2,
+      "유틸리티·기타": 2,
       "자동차": 2,
-      "유틸리티·기타": 1
+      "금융": 1,
+      "소재": 1
     },
     "controls": {
-      "기타": 6,
-      "금융": 1,
+      "금융": 3,
+      "건설·부동산": 1,
+      "바이오·제약": 1,
       "반도체·IT": 1,
       "산업재": 1,
-      "소비재": 1
+      "소비재": 1,
+      "에너지·화학": 1,
+      "유틸리티·기타": 1
     },
-    "candidate_distinct": 6,
-    "control_distinct": 5,
-    "top_sector": "기타",
-    "top_count": 5,
-    "crowded": true,
-    "note": "상위 후보의 업종 분포 — 동일 업종 쏠림 확인용 · ⚠️ 기타 5종목 집중"
+    "candidate_distinct": 8,
+    "control_distinct": 8,
+    "top_sector": "반도체·IT",
+    "top_count": 3,
+    "crowded": false,
+    "note": "상위 후보의 업종 분포 — 동일 업종 쏠림 확인용"
   }
 }

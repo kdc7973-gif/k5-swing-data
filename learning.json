@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "min_samples": 20,
   "new_sample_step": 5,
   "weights": {
@@ -1447,6 +1447,47 @@
         "near_ratio_pct": null,
         "down_ratio_pct": null
       }
+    }
+  },
+  "leading_sector_buckets": {
+    "주도업종": {
+      "bucket": "주도업종",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "비주도": {
+      "bucket": "비주도",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "미분류": {
+      "bucket": "미분류",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     }
   }
 }
