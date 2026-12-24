@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 7,
   "min_samples": 20,
   "new_sample_step": 5,
   "weights": {
@@ -28,42 +28,98 @@
       "avg_net_ret_pct": null,
       "win_rate": null,
       "sum_net_ret_pct": 0.0,
-      "avg_days": null
+      "avg_days": null,
+      "median_pct": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "짧은스윙": {
       "n": 0,
       "avg_net_ret_pct": null,
       "win_rate": null,
       "sum_net_ret_pct": 0.0,
-      "avg_days": null
+      "avg_days": null,
+      "median_pct": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "이익보호": {
       "n": 0,
       "avg_net_ret_pct": null,
       "win_rate": null,
       "sum_net_ret_pct": 0.0,
-      "avg_days": null
+      "avg_days": null,
+      "median_pct": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "끝까지": {
       "n": 0,
       "avg_net_ret_pct": null,
       "win_rate": null,
       "sum_net_ret_pct": 0.0,
-      "avg_days": null
+      "avg_days": null,
+      "median_pct": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "반절_이익보호": {
       "n": 0,
       "avg_net_ret_pct": null,
       "win_rate": null,
       "sum_net_ret_pct": 0.0,
-      "avg_days": null
+      "avg_days": null,
+      "median_pct": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "힘빠짐_선제탈출": {
       "n": 0,
       "avg_net_ret_pct": null,
       "win_rate": null,
       "sum_net_ret_pct": 0.0,
-      "avg_days": null
+      "avg_days": null,
+      "median_pct": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "fixed_tp7_sl5": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null,
+      "sum_net_ret_pct": 0.0,
+      "avg_days": null,
+      "median_pct": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     }
   },
   "sizing_variant_stats": {
@@ -74,7 +130,14 @@
       "return_risk_ratio": null,
       "win_rate": null,
       "avg_trade_ret_pct": null,
-      "final_equity_index": 100.0
+      "final_equity_index": 100.0,
+      "median_pct": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "점수차등": {
       "n": 0,
@@ -83,7 +146,14 @@
       "return_risk_ratio": null,
       "win_rate": null,
       "avg_trade_ret_pct": null,
-      "final_equity_index": 100.0
+      "final_equity_index": 100.0,
+      "median_pct": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "변동성맞춤": {
       "n": 0,
@@ -92,7 +162,14 @@
       "return_risk_ratio": null,
       "win_rate": null,
       "avg_trade_ret_pct": null,
-      "final_equity_index": 100.0
+      "final_equity_index": 100.0,
+      "median_pct": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "현금여유_대응형": {
       "n": 0,
@@ -101,7 +178,14 @@
       "return_risk_ratio": null,
       "win_rate": null,
       "avg_trade_ret_pct": null,
-      "final_equity_index": 100.0
+      "final_equity_index": 100.0,
+      "median_pct": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     }
   },
   "period_stats": {
@@ -280,5 +364,702 @@
   "weather_policy_overrides": {},
   "status_warning": null,
   "sample_count": 0,
-  "control_sample_count": 0
+  "control_sample_count": 0,
+  "source_stats": {
+    "마감후보": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    },
+    "장중발굴": {
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "win_rate": null
+    }
+  },
+  "overall_stats": {
+    "n": 0,
+    "avg_net_ret_pct": null,
+    "median_pct": null,
+    "win_rate": null,
+    "up_count": 0,
+    "near_count": 0,
+    "down_count": 0,
+    "up_ratio_pct": null,
+    "near_ratio_pct": null,
+    "down_ratio_pct": null
+  },
+  "score_buckets": {
+    "50~59": {
+      "bucket": "50~59",
+      "lo": 50.0,
+      "hi": 60.0,
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "60~69": {
+      "bucket": "60~69",
+      "lo": 60.0,
+      "hi": 70.0,
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "70~79": {
+      "bucket": "70~79",
+      "lo": 70.0,
+      "hi": 80.0,
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "80+": {
+      "bucket": "80+",
+      "lo": 80.0,
+      "hi": null,
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    }
+  },
+  "flow_buckets": {
+    "<20억": {
+      "bucket": "<20억",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "20~50억": {
+      "bucket": "20~50억",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "50억+": {
+      "bucket": "50억+",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "미수신": {
+      "bucket": "미수신",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    }
+  },
+  "threshold_state": {
+    "min_score_threshold": 72.0,
+    "min_flow_tier": "20~50억",
+    "default_min_score_threshold": 72.0,
+    "default_min_flow_tier": "20~50억",
+    "status": "수집 중",
+    "note": "표본 수집 중 — 기본 문턱 유지",
+    "min_total_samples": 30,
+    "min_bucket_samples": 10,
+    "max_step": 3.0,
+    "total_samples": 0,
+    "updated_at": null,
+    "last_eval": null,
+    "history": []
+  },
+  "mtf_buckets": {
+    "주월_돌파초입": {
+      "bucket": "주월_돌파초입",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "주월_정배열상승": {
+      "bucket": "주월_정배열상승",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "혼조": {
+      "bucket": "혼조",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "역배열하락": {
+      "bucket": "역배열하락",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    },
+    "미수신": {
+      "bucket": "미수신",
+      "n": 0,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
+    }
+  },
+  "tag_buckets": {
+    "wall_tag": {
+      "위_뚫림": {
+        "bucket": "위_뚫림",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "매물_보통": {
+        "bucket": "매물_보통",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "머리위_매물벽": {
+        "bucket": "머리위_매물벽",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "미수신": {
+        "bucket": "미수신",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      }
+    },
+    "high_tag": {
+      "신고가권": {
+        "bucket": "신고가권",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "전고점_근접": {
+        "bucket": "전고점_근접",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "고점_여력": {
+        "bucket": "고점_여력",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "미수신": {
+        "bucket": "미수신",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      }
+    },
+    "dry_pullback_tag": {
+      "마른눌림": {
+        "bucket": "마른눌림",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "보통": {
+        "bucket": "보통",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "매도거래_많음": {
+        "bucket": "매도거래_많음",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "미수신": {
+        "bucket": "미수신",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      }
+    },
+    "squeeze_tag": {
+      "응축": {
+        "bucket": "응축",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "보통": {
+        "bucket": "보통",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "확대": {
+        "bucket": "확대",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "미수신": {
+        "bucket": "미수신",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      }
+    },
+    "leader_tag": {
+      "업종_1등": {
+        "bucket": "업종_1등",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "상위권": {
+        "bucket": "상위권",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "후발": {
+        "bucket": "후발",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "미수신": {
+        "bucket": "미수신",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      }
+    }
+  },
+  "indicator_buckets": {
+    "rsi_tag": {
+      "과열": {
+        "bucket": "과열",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "강세": {
+        "bucket": "강세",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "중립": {
+        "bucket": "중립",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "침체": {
+        "bucket": "침체",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "미수신": {
+        "bucket": "미수신",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      }
+    },
+    "macd_tag": {
+      "골든초입": {
+        "bucket": "골든초입",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "상승확대": {
+        "bucket": "상승확대",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "약세전환": {
+        "bucket": "약세전환",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "하락": {
+        "bucket": "하락",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "미수신": {
+        "bucket": "미수신",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      }
+    },
+    "trend_tag": {
+      "강한추세_자금유입": {
+        "bucket": "강한추세_자금유입",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "추세약함": {
+        "bucket": "추세약함",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "자금이탈_주의": {
+        "bucket": "자금이탈_주의",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "보통": {
+        "bucket": "보통",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "미수신": {
+        "bucket": "미수신",
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      }
+    }
+  }
 }

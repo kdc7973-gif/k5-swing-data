@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:22:07+09:00",
+  "updated_at": "2026-12-24T21:54:48+09:00",
   "scan_date": "2026-12-24",
   "target_date": "2026-12-28",
   "market": {
@@ -187,6 +187,19 @@
             "sector_size": 10,
             "sector_ret_20d": 22.43,
             "sector": "에너지·화학"
+          },
+          "indicators": {
+            "rsi_14": 68.4,
+            "rsi_tag": "강세",
+            "macd": 3264.6,
+            "macd_signal": 1577.15,
+            "macd_hist": 1687.45,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 23.4,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.359,
+            "trend_tag": "보통"
           }
         },
         "flow": {
@@ -286,6 +299,19 @@
         "sector_ret_20d": 22.43,
         "sector": "에너지·화학"
       },
+      "indicators": {
+        "rsi_14": 68.4,
+        "rsi_tag": "강세",
+        "macd": 3264.6,
+        "macd_signal": 1577.15,
+        "macd_hist": 1687.45,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 23.4,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.359,
+        "trend_tag": "보통"
+      },
       "reason": "양봉 +4.8% · 거래대금 1.4배 · 외인 +53억·기관 +25억 · 60일선 +20.8% · 5일 +11.3% · 20일 고점 돌파",
       "role": "candidate",
       "source": "마감후보",
@@ -333,7 +359,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -447,6 +473,19 @@
             "sector_size": 30,
             "sector_ret_20d": 18.79,
             "sector": "산업재"
+          },
+          "indicators": {
+            "rsi_14": 70.0,
+            "rsi_tag": "과열",
+            "macd": 7454.3,
+            "macd_signal": 5923.59,
+            "macd_hist": 1530.71,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 22.9,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.427,
+            "trend_tag": "보통"
           }
         },
         "flow": {
@@ -546,6 +585,19 @@
         "sector_ret_20d": 18.79,
         "sector": "산업재"
       },
+      "indicators": {
+        "rsi_14": 70.0,
+        "rsi_tag": "과열",
+        "macd": 7454.3,
+        "macd_signal": 5923.59,
+        "macd_hist": 1530.71,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 22.9,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.427,
+        "trend_tag": "보통"
+      },
       "reason": "양봉 +2.0% · 거래대금 2.0배 · 외인 +241억·기관 +113억 · 60일선 +17.2% · 5일 +8.1% · 20일 고점 돌파",
       "role": "candidate",
       "source": "마감후보",
@@ -593,7 +645,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -707,6 +759,19 @@
             "sector_size": 30,
             "sector_ret_20d": 17.2,
             "sector": "산업재"
+          },
+          "indicators": {
+            "rsi_14": 70.6,
+            "rsi_tag": "과열",
+            "macd": 747.03,
+            "macd_signal": 536.49,
+            "macd_hist": 210.54,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 13.0,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.319,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -806,6 +871,19 @@
         "sector_ret_20d": 17.2,
         "sector": "산업재"
       },
+      "indicators": {
+        "rsi_14": 70.6,
+        "rsi_tag": "과열",
+        "macd": 747.03,
+        "macd_signal": 536.49,
+        "macd_hist": 210.54,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 13.0,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.319,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 +2.8% · 거래대금 1.2배 · 외인 -7억·기관 +38억 · 60일선 +15.9% · 5일 +6.4% · 20일 고점 돌파",
       "role": "candidate",
       "source": "마감후보",
@@ -853,7 +931,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -967,6 +1045,19 @@
             "sector_size": 170,
             "sector_ret_20d": 2.72,
             "sector": "기타"
+          },
+          "indicators": {
+            "rsi_14": 55.1,
+            "rsi_tag": "강세",
+            "macd": -129.01,
+            "macd_signal": 238.72,
+            "macd_hist": -367.74,
+            "macd_cross_up_3d": false,
+            "macd_tag": "하락",
+            "adx_14": 18.2,
+            "obv_slope_20d": "보통",
+            "obv_20d_ratio": -0.047,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -1066,6 +1157,19 @@
         "sector_ret_20d": 2.72,
         "sector": "기타"
       },
+      "indicators": {
+        "rsi_14": 55.1,
+        "rsi_tag": "강세",
+        "macd": -129.01,
+        "macd_signal": 238.72,
+        "macd_hist": -367.74,
+        "macd_cross_up_3d": false,
+        "macd_tag": "하락",
+        "adx_14": 18.2,
+        "obv_slope_20d": "보통",
+        "obv_20d_ratio": -0.047,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 +3.9% · 거래대금 1.8배 · 외인 +11억·기관 +34억 · 60일선 +3.7% · 5일 +6.1%",
       "role": "candidate",
       "source": "마감후보",
@@ -1111,7 +1215,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -1225,6 +1329,19 @@
             "sector_size": 6,
             "sector_ret_20d": 5.33,
             "sector": "유틸리티·기타"
+          },
+          "indicators": {
+            "rsi_14": 58.5,
+            "rsi_tag": "강세",
+            "macd": 104.58,
+            "macd_signal": -54.61,
+            "macd_hist": 159.19,
+            "macd_cross_up_3d": true,
+            "macd_tag": "골든초입",
+            "adx_14": 14.2,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.185,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -1324,6 +1441,19 @@
         "sector_ret_20d": 5.33,
         "sector": "유틸리티·기타"
       },
+      "indicators": {
+        "rsi_14": 58.5,
+        "rsi_tag": "강세",
+        "macd": 104.58,
+        "macd_signal": -54.61,
+        "macd_hist": 159.19,
+        "macd_cross_up_3d": true,
+        "macd_tag": "골든초입",
+        "adx_14": 14.2,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.185,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 +0.5% · 거래대금 1.8배 · 외인 +164억·기관 +111억 · 60일선 +2.9% · 5일 +3.9% · 20일 고점 돌파",
       "role": "candidate",
       "source": "마감후보",
@@ -1331,20 +1461,25 @@
       "catalyst": {
         "status": "ok",
         "tags": [
-          "수주",
           "계약",
           "실적",
           "인수"
         ],
         "bad_tags": [],
         "good_tags": [
-          "수주",
           "계약",
           "실적",
           "인수"
         ],
         "sentiment": "호재",
         "titles": [
+          {
+            "title": "에너지 기관 3곳 울산행…관건은 ‘통합 본사’",
+            "url": "https://n.news.naver.com/mnews/article/056/0012320047",
+            "source": "KBS",
+            "datetime": "2026-12-24T21:36:00+09:00",
+            "kind": "뉴스"
+          },
           {
             "title": "경제력만 보면 'AA+'인데… 부채·안보에 깎인 韓신용등급",
             "url": "https://n.news.naver.com/mnews/article/014/0005624493",
@@ -1358,13 +1493,6 @@
             "source": "지디넷코리아",
             "datetime": "2026-12-24T10:58:00+09:00",
             "kind": "뉴스"
-          },
-          {
-            "title": "한국가스공사(주) 풍문 또는 보도에 대한 해명(미확정)",
-            "url": null,
-            "source": "KOSCOM",
-            "datetime": "2026-12-24T09:14:30+09:00",
-            "kind": "공시"
           }
         ],
         "news_count": 12,
@@ -1375,7 +1503,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -1489,6 +1617,19 @@
             "sector_size": 17,
             "sector_ret_20d": 59.12,
             "sector": "반도체·IT"
+          },
+          "indicators": {
+            "rsi_14": 68.5,
+            "rsi_tag": "강세",
+            "macd": 6521.68,
+            "macd_signal": 5694.49,
+            "macd_hist": 827.19,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 31.5,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.405,
+            "trend_tag": "강한추세_자금유입"
           }
         },
         "flow": {
@@ -1588,6 +1729,19 @@
         "sector_ret_20d": 59.12,
         "sector": "반도체·IT"
       },
+      "indicators": {
+        "rsi_14": 68.5,
+        "rsi_tag": "강세",
+        "macd": 6521.68,
+        "macd_signal": 5694.49,
+        "macd_hist": 827.19,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 31.5,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.405,
+        "trend_tag": "강한추세_자금유입"
+      },
       "reason": "양봉 +7.4% · 거래대금 1.4배 · 외인 +666억·기관 +344억 · 60일선 +34.2% · 5일 +5.9% · 20일 고점 돌파",
       "role": "candidate",
       "source": "마감후보",
@@ -1635,7 +1789,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -1749,6 +1903,19 @@
             "sector_size": 17,
             "sector_ret_20d": 31.26,
             "sector": "반도체·IT"
+          },
+          "indicators": {
+            "rsi_14": 66.7,
+            "rsi_tag": "강세",
+            "macd": 5649.66,
+            "macd_signal": 2758.65,
+            "macd_hist": 2891.01,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 30.5,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.341,
+            "trend_tag": "강한추세_자금유입"
           }
         },
         "flow": {
@@ -1848,6 +2015,19 @@
         "sector_ret_20d": 31.26,
         "sector": "반도체·IT"
       },
+      "indicators": {
+        "rsi_14": 66.7,
+        "rsi_tag": "강세",
+        "macd": 5649.66,
+        "macd_signal": 2758.65,
+        "macd_hist": 2891.01,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 30.5,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.341,
+        "trend_tag": "강한추세_자금유입"
+      },
       "reason": "양봉 +4.6% · 거래대금 1.5배 · 외인 -152억·기관 +730억 · 60일선 +12.1% · 5일 +9.6%",
       "role": "candidate",
       "source": "마감후보",
@@ -1893,7 +2073,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -2007,6 +2187,19 @@
             "sector_size": 170,
             "sector_ret_20d": 18.71,
             "sector": "기타"
+          },
+          "indicators": {
+            "rsi_14": 62.7,
+            "rsi_tag": "강세",
+            "macd": 1342.04,
+            "macd_signal": 1213.62,
+            "macd_hist": 128.42,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 17.7,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.18,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -2106,6 +2299,19 @@
         "sector_ret_20d": 18.71,
         "sector": "기타"
       },
+      "indicators": {
+        "rsi_14": 62.7,
+        "rsi_tag": "강세",
+        "macd": 1342.04,
+        "macd_signal": 1213.62,
+        "macd_hist": 128.42,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 17.7,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.18,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 +6.7% · 거래대금 1.7배 · 외인 -32억·기관 +67억 · 60일선 +14.4% · 5일 +8.7% · 20일 고점 돌파",
       "role": "candidate",
       "source": "마감후보",
@@ -2151,7 +2357,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -2265,6 +2471,19 @@
             "sector_size": 7,
             "sector_ret_20d": 38.86,
             "sector": "자동차"
+          },
+          "indicators": {
+            "rsi_14": 73.2,
+            "rsi_tag": "과열",
+            "macd": 25327.29,
+            "macd_signal": 15904.64,
+            "macd_hist": 9422.65,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 21.3,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.421,
+            "trend_tag": "보통"
           }
         },
         "flow": {
@@ -2364,6 +2583,19 @@
         "sector_ret_20d": 38.86,
         "sector": "자동차"
       },
+      "indicators": {
+        "rsi_14": 73.2,
+        "rsi_tag": "과열",
+        "macd": 25327.29,
+        "macd_signal": 15904.64,
+        "macd_hist": 9422.65,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 21.3,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.421,
+        "trend_tag": "보통"
+      },
       "reason": "양봉 +3.6% · 거래대금 1.1배 · 외인 -323억·기관 +1041억 · 60일선 +27.6% · 5일 +17.3% · 20일 고점 돌파",
       "role": "candidate",
       "source": "마감후보",
@@ -2405,7 +2637,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -2519,6 +2751,19 @@
             "sector_size": 17,
             "sector_ret_20d": 44.25,
             "sector": "반도체·IT"
+          },
+          "indicators": {
+            "rsi_14": 62.8,
+            "rsi_tag": "강세",
+            "macd": 7343.39,
+            "macd_signal": 190.67,
+            "macd_hist": 7152.71,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 17.6,
+            "obv_slope_20d": "보통",
+            "obv_20d_ratio": 0.014,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -2618,6 +2863,19 @@
         "sector_ret_20d": 44.25,
         "sector": "반도체·IT"
       },
+      "indicators": {
+        "rsi_14": 62.8,
+        "rsi_tag": "강세",
+        "macd": 7343.39,
+        "macd_signal": 190.67,
+        "macd_hist": 7152.71,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 17.6,
+        "obv_slope_20d": "보통",
+        "obv_20d_ratio": 0.014,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 +6.3% · 거래대금 1.5배 · 외인 -159억·기관 +280억 · 60일선 +4.2% · 5일 +13.3% · 20일 고점 돌파",
       "role": "candidate",
       "source": "마감후보",
@@ -2663,7 +2921,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -2777,6 +3035,19 @@
             "sector_size": 10,
             "sector_ret_20d": 32.65,
             "sector": "에너지·화학"
+          },
+          "indicators": {
+            "rsi_14": 68.2,
+            "rsi_tag": "강세",
+            "macd": 2360.51,
+            "macd_signal": 1408.26,
+            "macd_hist": 952.25,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 37.6,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.395,
+            "trend_tag": "강한추세_자금유입"
           }
         },
         "flow": {
@@ -2876,6 +3147,19 @@
         "sector_ret_20d": 32.65,
         "sector": "에너지·화학"
       },
+      "indicators": {
+        "rsi_14": 68.2,
+        "rsi_tag": "강세",
+        "macd": 2360.51,
+        "macd_signal": 1408.26,
+        "macd_hist": 952.25,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 37.6,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.395,
+        "trend_tag": "강한추세_자금유입"
+      },
       "reason": "양봉 +2.3% · 거래대금 1.4배 · 외인 -23억·기관 +73억 · 60일선 +15.0% · 5일 +6.8% · 20일 고점 돌파",
       "role": "candidate",
       "source": "마감후보",
@@ -2917,7 +3201,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -3031,6 +3315,19 @@
             "sector_size": 170,
             "sector_ret_20d": 17.99,
             "sector": "기타"
+          },
+          "indicators": {
+            "rsi_14": 59.2,
+            "rsi_tag": "강세",
+            "macd": 10.01,
+            "macd_signal": -39.58,
+            "macd_hist": 49.59,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 18.6,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.251,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -3130,6 +3427,19 @@
         "sector_ret_20d": 17.99,
         "sector": "기타"
       },
+      "indicators": {
+        "rsi_14": 59.2,
+        "rsi_tag": "강세",
+        "macd": 10.01,
+        "macd_signal": -39.58,
+        "macd_hist": 49.59,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 18.6,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.251,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 +2.5% · 거래대금 1.8배 · 외인 -16억·기관 +64억 · 60일선 -0.3% · 5일 +5.7% · 20일 고점 돌파",
       "role": "candidate",
       "source": "마감후보",
@@ -3175,7 +3485,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -3289,6 +3599,19 @@
             "sector_size": 170,
             "sector_ret_20d": 38.78,
             "sector": "기타"
+          },
+          "indicators": {
+            "rsi_14": 66.6,
+            "rsi_tag": "강세",
+            "macd": 20520.89,
+            "macd_signal": 17393.86,
+            "macd_hist": 3127.03,
+            "macd_cross_up_3d": false,
+            "macd_tag": "약세전환",
+            "adx_14": 32.4,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.476,
+            "trend_tag": "강한추세_자금유입"
           }
         },
         "flow": {
@@ -3388,6 +3711,19 @@
         "sector_ret_20d": 38.78,
         "sector": "기타"
       },
+      "indicators": {
+        "rsi_14": 66.6,
+        "rsi_tag": "강세",
+        "macd": 20520.89,
+        "macd_signal": 17393.86,
+        "macd_hist": 3127.03,
+        "macd_cross_up_3d": false,
+        "macd_tag": "약세전환",
+        "adx_14": 32.4,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.476,
+        "trend_tag": "강한추세_자금유입"
+      },
       "reason": "양봉 +1.7% · 거래대금 1.1배 · 외인 +21억·기관 +56억 · 60일선 +14.9% · 5일 +2.9%",
       "role": "candidate",
       "source": "마감후보",
@@ -3414,10 +3750,10 @@
             "kind": "뉴스"
           },
           {
-            "title": "13세에 308억, 3세에 145억...국내 최연소 주식 슈퍼리치",
-            "url": "https://n.news.naver.com/mnews/article/018/0006429685",
-            "source": "이데일리",
-            "datetime": "2026-12-23T08:18:00+09:00",
+            "title": "KCC, AI 기반 자동차 보수 조색 기술로 IR52 장영실상 수상",
+            "url": "https://n.news.naver.com/mnews/article/629/0000564313",
+            "source": "더팩트",
+            "datetime": "2026-12-22T14:23:00+09:00",
             "kind": "뉴스"
           }
         ],
@@ -3429,7 +3765,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -3543,6 +3879,19 @@
             "sector_size": 170,
             "sector_ret_20d": 17.72,
             "sector": "기타"
+          },
+          "indicators": {
+            "rsi_14": 64.6,
+            "rsi_tag": "강세",
+            "macd": 272.08,
+            "macd_signal": 166.23,
+            "macd_hist": 105.85,
+            "macd_cross_up_3d": true,
+            "macd_tag": "골든초입",
+            "adx_14": 17.7,
+            "obv_slope_20d": "하락",
+            "obv_20d_ratio": -0.325,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -3642,6 +3991,19 @@
         "sector_ret_20d": 17.72,
         "sector": "기타"
       },
+      "indicators": {
+        "rsi_14": 64.6,
+        "rsi_tag": "강세",
+        "macd": 272.08,
+        "macd_signal": 166.23,
+        "macd_hist": 105.85,
+        "macd_cross_up_3d": true,
+        "macd_tag": "골든초입",
+        "adx_14": 17.7,
+        "obv_slope_20d": "하락",
+        "obv_20d_ratio": -0.325,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 +1.7% · 거래대금 1.0배 · 외인 +7억·기관 +9억 · 60일선 +11.9% · 5일 +10.2%",
       "role": "candidate",
       "source": "마감후보",
@@ -3689,7 +4051,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -3803,6 +4165,19 @@
             "sector_size": 7,
             "sector_ret_20d": 25.63,
             "sector": "자동차"
+          },
+          "indicators": {
+            "rsi_14": 69.2,
+            "rsi_tag": "강세",
+            "macd": 8592.67,
+            "macd_signal": 1460.58,
+            "macd_hist": 7132.1,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 19.4,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.265,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -3902,6 +4277,19 @@
         "sector_ret_20d": 25.63,
         "sector": "자동차"
       },
+      "indicators": {
+        "rsi_14": 69.2,
+        "rsi_tag": "강세",
+        "macd": 8592.67,
+        "macd_signal": 1460.58,
+        "macd_hist": 7132.1,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 19.4,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.265,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 +2.8% · 거래대금 2.2배 · 외인 -659억·기관 +981억 · 60일선 +12.8% · 5일 +22.3%",
       "role": "candidate",
       "source": "마감후보",
@@ -3949,7 +4337,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     }
@@ -4084,6 +4472,19 @@
             "sector_size": 19,
             "sector_ret_20d": 8.27,
             "sector": "금융"
+          },
+          "indicators": {
+            "rsi_14": 62.7,
+            "rsi_tag": "강세",
+            "macd": 463.58,
+            "macd_signal": 226.74,
+            "macd_hist": 236.83,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 17.2,
+            "obv_slope_20d": "하락",
+            "obv_20d_ratio": -0.103,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -4183,6 +4584,19 @@
         "sector_ret_20d": 8.27,
         "sector": "금융"
       },
+      "indicators": {
+        "rsi_14": 62.7,
+        "rsi_tag": "강세",
+        "macd": 463.58,
+        "macd_signal": 226.74,
+        "macd_hist": 236.83,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 17.2,
+        "obv_slope_20d": "하락",
+        "obv_20d_ratio": -0.103,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 -0.3% · 거래대금 0.4배 · 외인 -2억·기관 +28억 · 60일선 +5.8% · 5일 +7.2%",
       "sector": "금융",
       "rejected_stage": "1차 풀 탈락",
@@ -4229,7 +4643,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -4346,6 +4760,19 @@
             "sector_size": 170,
             "sector_ret_20d": 20.87,
             "sector": "기타"
+          },
+          "indicators": {
+            "rsi_14": 53.1,
+            "rsi_tag": "중립",
+            "macd": -35.47,
+            "macd_signal": -135.73,
+            "macd_hist": 100.26,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 12.7,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.302,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -4445,6 +4872,19 @@
         "sector_ret_20d": 20.87,
         "sector": "기타"
       },
+      "indicators": {
+        "rsi_14": 53.1,
+        "rsi_tag": "중립",
+        "macd": -35.47,
+        "macd_signal": -135.73,
+        "macd_hist": 100.26,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 12.7,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.302,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 +0.5% · 거래대금 0.8배 · 외인 +62억·기관 +21억 · 60일선 -5.3% · 5일 +5.4%",
       "sector": "기타",
       "rejected_stage": "1차 풀 탈락",
@@ -4493,7 +4933,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -4610,6 +5050,19 @@
             "sector_size": 30,
             "sector_ret_20d": 25.69,
             "sector": "산업재"
+          },
+          "indicators": {
+            "rsi_14": 52.6,
+            "rsi_tag": "중립",
+            "macd": 663.37,
+            "macd_signal": 191.08,
+            "macd_hist": 472.29,
+            "macd_cross_up_3d": false,
+            "macd_tag": "약세전환",
+            "adx_14": 24.9,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.267,
+            "trend_tag": "보통"
           }
         },
         "flow": {
@@ -4709,6 +5162,19 @@
         "sector_ret_20d": 25.69,
         "sector": "산업재"
       },
+      "indicators": {
+        "rsi_14": 52.6,
+        "rsi_tag": "중립",
+        "macd": 663.37,
+        "macd_signal": 191.08,
+        "macd_hist": 472.29,
+        "macd_cross_up_3d": false,
+        "macd_tag": "약세전환",
+        "adx_14": 24.9,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.267,
+        "trend_tag": "보통"
+      },
       "reason": "양봉 -2.1% · 거래대금 0.6배 · 외인 +50억·기관 +68억 · 60일선 -3.5% · 5일 +0.2%",
       "sector": "산업재",
       "rejected_stage": "1차 풀 탈락",
@@ -4760,7 +5226,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -4877,6 +5343,19 @@
             "sector_size": 170,
             "sector_ret_20d": 11.45,
             "sector": "기타"
+          },
+          "indicators": {
+            "rsi_14": 60.0,
+            "rsi_tag": "강세",
+            "macd": 67.47,
+            "macd_signal": -19.49,
+            "macd_hist": 86.96,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 15.4,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.299,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -4976,6 +5455,19 @@
         "sector_ret_20d": 11.45,
         "sector": "기타"
       },
+      "indicators": {
+        "rsi_14": 60.0,
+        "rsi_tag": "강세",
+        "macd": 67.47,
+        "macd_signal": -19.49,
+        "macd_hist": 86.96,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 15.4,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.299,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 +1.7% · 거래대금 0.5배 · 외인 -34억·기관 +78억 · 60일선 +2.3% · 5일 +7.5% · 20일 고점 돌파",
       "sector": "기타",
       "rejected_stage": "1차 풀 탈락",
@@ -5024,7 +5516,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -5141,6 +5633,19 @@
             "sector_size": 170,
             "sector_ret_20d": -3.66,
             "sector": "기타"
+          },
+          "indicators": {
+            "rsi_14": 42.7,
+            "rsi_tag": "중립",
+            "macd": -544.2,
+            "macd_signal": -559.28,
+            "macd_hist": 15.08,
+            "macd_cross_up_3d": true,
+            "macd_tag": "골든초입",
+            "adx_14": 18.3,
+            "obv_slope_20d": "하락",
+            "obv_20d_ratio": -0.241,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -5240,6 +5745,19 @@
         "sector_ret_20d": -3.66,
         "sector": "기타"
       },
+      "indicators": {
+        "rsi_14": 42.7,
+        "rsi_tag": "중립",
+        "macd": -544.2,
+        "macd_signal": -559.28,
+        "macd_hist": 15.08,
+        "macd_cross_up_3d": true,
+        "macd_tag": "골든초입",
+        "adx_14": 18.3,
+        "obv_slope_20d": "하락",
+        "obv_20d_ratio": -0.241,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 +1.6% · 거래대금 1.1배 · 외인 +5억·기관 +7억 · 60일선 -9.1% · 5일 +1.4%",
       "sector": "기타",
       "rejected_stage": "1차 풀 탈락",
@@ -5282,7 +5800,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -5399,6 +5917,19 @@
             "sector_size": 170,
             "sector_ret_20d": 12.41,
             "sector": "기타"
+          },
+          "indicators": {
+            "rsi_14": 56.7,
+            "rsi_tag": "강세",
+            "macd": 70.0,
+            "macd_signal": -307.06,
+            "macd_hist": 377.06,
+            "macd_cross_up_3d": false,
+            "macd_tag": "약세전환",
+            "adx_14": 21.6,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.306,
+            "trend_tag": "보통"
           }
         },
         "flow": {
@@ -5498,6 +6029,19 @@
         "sector_ret_20d": 12.41,
         "sector": "기타"
       },
+      "indicators": {
+        "rsi_14": 56.7,
+        "rsi_tag": "강세",
+        "macd": 70.0,
+        "macd_signal": -307.06,
+        "macd_hist": 377.06,
+        "macd_cross_up_3d": false,
+        "macd_tag": "약세전환",
+        "adx_14": 21.6,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.306,
+        "trend_tag": "보통"
+      },
       "reason": "양봉 -0.8% · 거래대금 0.6배 · 외인 -1억·기관 +3억 · 60일선 -2.5% · 5일 +2.7%",
       "sector": "기타",
       "rejected_stage": "1차 풀 탈락",
@@ -5544,7 +6088,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -5661,6 +6205,19 @@
             "sector_size": 15,
             "sector_ret_20d": -2.42,
             "sector": "소비재"
+          },
+          "indicators": {
+            "rsi_14": 52.6,
+            "rsi_tag": "중립",
+            "macd": 376.84,
+            "macd_signal": 502.19,
+            "macd_hist": -125.35,
+            "macd_cross_up_3d": false,
+            "macd_tag": "하락",
+            "adx_14": 11.5,
+            "obv_slope_20d": "하락",
+            "obv_20d_ratio": -0.205,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -5760,6 +6317,19 @@
         "sector_ret_20d": -2.42,
         "sector": "소비재"
       },
+      "indicators": {
+        "rsi_14": 52.6,
+        "rsi_tag": "중립",
+        "macd": 376.84,
+        "macd_signal": 502.19,
+        "macd_hist": -125.35,
+        "macd_cross_up_3d": false,
+        "macd_tag": "하락",
+        "adx_14": 11.5,
+        "obv_slope_20d": "하락",
+        "obv_20d_ratio": -0.205,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 -0.4% · 거래대금 0.7배 · 외인 -56억·기관 +67억 · 60일선 +3.0% · 5일 +0.0%",
       "sector": "소비재",
       "rejected_stage": "1차 풀 탈락",
@@ -5808,7 +6378,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -5925,6 +6495,19 @@
             "sector_size": 170,
             "sector_ret_20d": -0.82,
             "sector": "기타"
+          },
+          "indicators": {
+            "rsi_14": 50.3,
+            "rsi_tag": "중립",
+            "macd": -506.91,
+            "macd_signal": -684.24,
+            "macd_hist": 177.34,
+            "macd_cross_up_3d": false,
+            "macd_tag": "상승확대",
+            "adx_14": 24.6,
+            "obv_slope_20d": "하락",
+            "obv_20d_ratio": -0.202,
+            "trend_tag": "자금이탈_주의"
           }
         },
         "flow": {
@@ -6024,6 +6607,19 @@
         "sector_ret_20d": -0.82,
         "sector": "기타"
       },
+      "indicators": {
+        "rsi_14": 50.3,
+        "rsi_tag": "중립",
+        "macd": -506.91,
+        "macd_signal": -684.24,
+        "macd_hist": 177.34,
+        "macd_cross_up_3d": false,
+        "macd_tag": "상승확대",
+        "adx_14": 24.6,
+        "obv_slope_20d": "하락",
+        "obv_20d_ratio": -0.202,
+        "trend_tag": "자금이탈_주의"
+      },
       "reason": "양봉 +1.0% · 거래대금 0.4배 · 외인 -18억·기관 -4억 · 60일선 -5.1% · 5일 +6.4%",
       "sector": "기타",
       "rejected_stage": "1차 풀 탈락",
@@ -6075,7 +6671,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -6192,6 +6788,19 @@
             "sector_size": 170,
             "sector_ret_20d": 22.67,
             "sector": "기타"
+          },
+          "indicators": {
+            "rsi_14": 52.1,
+            "rsi_tag": "중립",
+            "macd": 553.27,
+            "macd_signal": 590.08,
+            "macd_hist": -36.82,
+            "macd_cross_up_3d": false,
+            "macd_tag": "약세전환",
+            "adx_14": 20.0,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.104,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -6291,6 +6900,19 @@
         "sector_ret_20d": 22.67,
         "sector": "기타"
       },
+      "indicators": {
+        "rsi_14": 52.1,
+        "rsi_tag": "중립",
+        "macd": 553.27,
+        "macd_signal": 590.08,
+        "macd_hist": -36.82,
+        "macd_cross_up_3d": false,
+        "macd_tag": "약세전환",
+        "adx_14": 20.0,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.104,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 -3.9% · 거래대금 0.4배 · 외인 -10억·기관 +2억 · 60일선 +8.7% · 5일 -9.1%",
       "sector": "기타",
       "rejected_stage": "1차 풀 탈락",
@@ -6337,7 +6959,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     },
@@ -6454,6 +7076,19 @@
             "sector_size": 17,
             "sector_ret_20d": 18.73,
             "sector": "반도체·IT"
+          },
+          "indicators": {
+            "rsi_14": 47.8,
+            "rsi_tag": "중립",
+            "macd": -4772.24,
+            "macd_signal": -10568.59,
+            "macd_hist": 5796.35,
+            "macd_cross_up_3d": false,
+            "macd_tag": "약세전환",
+            "adx_14": 12.3,
+            "obv_slope_20d": "상승",
+            "obv_20d_ratio": 0.291,
+            "trend_tag": "추세약함"
           }
         },
         "flow": {
@@ -6553,6 +7188,19 @@
         "sector_ret_20d": 18.73,
         "sector": "반도체·IT"
       },
+      "indicators": {
+        "rsi_14": 47.8,
+        "rsi_tag": "중립",
+        "macd": -4772.24,
+        "macd_signal": -10568.59,
+        "macd_hist": 5796.35,
+        "macd_cross_up_3d": false,
+        "macd_tag": "약세전환",
+        "adx_14": 12.3,
+        "obv_slope_20d": "상승",
+        "obv_20d_ratio": 0.291,
+        "trend_tag": "추세약함"
+      },
       "reason": "양봉 -0.4% · 거래대금 0.3배 · 외인 -907억·기관 -287억 · 60일선 -12.3% · 5일 -6.2%",
       "sector": "반도체·IT",
       "rejected_stage": "1차 풀 탈락",
@@ -6599,7 +7247,7 @@
           "naver_news",
           "naver_disclosure"
         ],
-        "fetched_at": "2026-12-24T21:22:07+09:00",
+        "fetched_at": "2026-12-24T21:54:48+09:00",
         "reason": null
       }
     }
