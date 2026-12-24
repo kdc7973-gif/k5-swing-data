@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-25T02:40:29+09:00",
-  "last_mode": "scan",
-  "mode_label": "후보 스캔",
+  "last_run_at": "2026-12-25T02:51:46+09:00",
+  "last_mode": "status",
+  "mode_label": "상태 확인",
   "ok": true,
-  "skipped": true,
-  "message": "오늘(2026-12-25)은(는) 휴장일(크리스마스)이라 스캔을 건너뜁니다.",
+  "skipped": false,
+  "message": "초기 상태 — 실전 보유 0/3종목 · 총자산 10,000,000원 (+0.00%) · 그림자 진행 0·완료 0 · 학습 표본 0/20건 · 대응 규칙 기본 · 비중 균등 · 🌍 보통",
   "error": null
 }

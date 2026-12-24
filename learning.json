@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "min_samples": 20,
   "new_sample_step": 5,
   "weights": {
@@ -698,7 +698,8 @@
     "pending_eval": null,
     "last_check": null,
     "last_rollback": null,
-    "last_result": null
+    "last_result": null,
+    "consistency_note": null
   },
   "weather_policy_overrides": {},
   "status_warning": null,
@@ -905,7 +906,8 @@
         "bad": false
       }
     },
-    "history": []
+    "history": [],
+    "consistency_note": null
   },
   "mtf_buckets": {
     "주월_돌파초입": {
@@ -1489,5 +1491,269 @@
       "near_ratio_pct": null,
       "down_ratio_pct": null
     }
+  },
+  "auto_apply_weather_weights": false,
+  "weather_weight_profiles": {
+    "auto_apply": false,
+    "min_samples": 20,
+    "profiles": {
+      "순풍": {
+        "weather": "순풍",
+        "n": 0,
+        "status": "collecting",
+        "min_samples": 20,
+        "avg_net_ret_pct": null,
+        "win_rate": null,
+        "layers": {
+          "volume": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          },
+          "chart": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          },
+          "flow": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          },
+          "momentum": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          },
+          "risk": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          }
+        },
+        "weather_weights": null,
+        "note": "표본 수집 중 0/20건 — 기본 가중치 유지"
+      },
+      "보통": {
+        "weather": "보통",
+        "n": 0,
+        "status": "collecting",
+        "min_samples": 20,
+        "avg_net_ret_pct": null,
+        "win_rate": null,
+        "layers": {
+          "volume": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          },
+          "chart": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          },
+          "flow": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          },
+          "momentum": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          },
+          "risk": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          }
+        },
+        "weather_weights": null,
+        "note": "표본 수집 중 0/20건 — 기본 가중치 유지"
+      },
+      "역풍": {
+        "weather": "역풍",
+        "n": 0,
+        "status": "collecting",
+        "min_samples": 20,
+        "avg_net_ret_pct": null,
+        "win_rate": null,
+        "layers": {
+          "volume": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          },
+          "chart": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          },
+          "flow": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          },
+          "momentum": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          },
+          "risk": {
+            "win": null,
+            "lose": null,
+            "diff": null,
+            "corr": null
+          }
+        },
+        "weather_weights": null,
+        "note": "표본 수집 중 0/20건 — 기본 가중치 유지"
+      }
+    }
+  },
+  "consistency_check": {
+    "overall": {
+      "n": 0,
+      "active_periods": 0,
+      "positive_periods": 0,
+      "consistency_score": null,
+      "outlier_trimmed_mean_pct": null,
+      "top1_removed_mean_pct": null,
+      "avg_net_ret_pct": null,
+      "median_pct": null,
+      "verdict": "검증부족",
+      "note": "표본 수집 중 — 기간별 일관성 체크 대기"
+    },
+    "by_weather": {
+      "순풍": {
+        "n": 0,
+        "active_periods": 0,
+        "positive_periods": 0,
+        "consistency_score": null,
+        "outlier_trimmed_mean_pct": null,
+        "top1_removed_mean_pct": null,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "verdict": "검증부족",
+        "note": "표본 수집 중 — 기간별 일관성 체크 대기"
+      },
+      "보통": {
+        "n": 0,
+        "active_periods": 0,
+        "positive_periods": 0,
+        "consistency_score": null,
+        "outlier_trimmed_mean_pct": null,
+        "top1_removed_mean_pct": null,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "verdict": "검증부족",
+        "note": "표본 수집 중 — 기간별 일관성 체크 대기"
+      },
+      "역풍": {
+        "n": 0,
+        "active_periods": 0,
+        "positive_periods": 0,
+        "consistency_score": null,
+        "outlier_trimmed_mean_pct": null,
+        "top1_removed_mean_pct": null,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "verdict": "검증부족",
+        "note": "표본 수집 중 — 기간별 일관성 체크 대기"
+      }
+    },
+    "verdict": "검증부족",
+    "note": "표본 수집 중 — 기간별 일관성 체크 대기"
+  },
+  "score_vs_entry_split": {
+    "n": 0,
+    "excluded": 0,
+    "criteria": {
+      "stock_hit_mfe_pct": 2.0,
+      "chase_gap_pct": 2.0,
+      "pullback_gap_pct": -1.0,
+      "shake_mae_pct": -3.0
+    },
+    "quadrants": {
+      "점수○·자리○": {
+        "quadrant": "점수○·자리○",
+        "ratio_pct": null,
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "점수○·자리×": {
+        "quadrant": "점수○·자리×",
+        "ratio_pct": null,
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "점수×·자리○": {
+        "quadrant": "점수×·자리○",
+        "ratio_pct": null,
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      },
+      "점수×·자리×": {
+        "quadrant": "점수×·자리×",
+        "ratio_pct": null,
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "win_rate": null,
+        "up_count": 0,
+        "near_count": 0,
+        "down_count": 0,
+        "up_ratio_pct": null,
+        "near_ratio_pct": null,
+        "down_ratio_pct": null
+      }
+    },
+    "entry_quality_counts": {
+      "눌림진입": 0,
+      "적정진입": 0,
+      "추격진입": 0,
+      "판정불가": 0
+    },
+    "stock_hit_rate_pct": null,
+    "entry_ok_rate_pct": null,
+    "note": "표본 수집 중 — 점수 vs 진입 자리 4사분면 대기"
   }
 }
