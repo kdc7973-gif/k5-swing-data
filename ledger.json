@@ -5,13 +5,24 @@
   "cash": 10000000,
   "positions": [],
   "trades": [],
-  "equity_history": [],
+  "equity_history": [
+    {
+      "date": "2026-12-24",
+      "equity": 10000000,
+      "cash": 10000000,
+      "positions_value": 0,
+      "return_pct": 0.0,
+      "kospi_close": 5246.43
+    }
+  ],
   "risk_mode": "normal",
   "consecutive_losses": 0,
   "risk_mode_reason": null,
   "baseline_kospi": null,
   "baseline_date": null,
-  "latest_kospi": null,
+  "latest_kospi": 5246.43,
   "created_at": "2026-12-24T12:40:36+09:00",
-  "updated_at": "2026-12-24T12:40:36+09:00"
+  "updated_at": "2026-12-24T23:16:21+09:00",
+  "risk_mode_updated_at": "2026-12-24T23:16:21+09:00",
+  "latest_kospi_date": "2026-12-24"
 }

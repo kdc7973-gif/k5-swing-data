@@ -11,7 +11,7 @@
   },
   "active_exit_policy": "기본",
   "active_sizing_policy": "균등",
-  "last_learned_at": null,
+  "last_learned_at": "2026-12-24T23:16:21+09:00",
   "last_sample_count": 0,
   "factor_stats": {
     "sample_counts": {
@@ -19,15 +19,257 @@
       "flat": 0,
       "lose": 0
     },
-    "factors": {},
-    "layer_scores": {}
+    "factors": {
+      "vol_ratio": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "vol_quality": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "dist_ma20": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "dist_ma60": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "breakout_20": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "close_pos": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "upper_wick_ratio": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "body_ratio": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "higher_lows_5d": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "ret_5d": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "ret_20d": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "up_days_10d": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "foreign_3d_eok": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "organ_3d_eok": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "combined_3d_eok": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "flow_adv_ratio": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "dual_buy": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "consec_foreign": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "consec_inst": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "consec_dual": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "ob_ratio": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "ob_ratio_delta": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "day_pos_pct": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "open_gap_pct": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "first_30m_hold": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "strength_proxy": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "price_speed_30m": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "amount_speed_30m": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "atr_pct": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "rel_strength_pct": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "cost_line_ticks": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "net_thickness_pct": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "mfe_pct": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "mae_pct": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "kospi_chg_pct": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      }
+    },
+    "layer_scores": {
+      "volume": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "chart": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "flow": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "momentum": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      },
+      "risk": {
+        "win": null,
+        "flat": null,
+        "lose": null,
+        "diff": null
+      }
+    }
   },
   "exit_variant_stats": {
     "기본": {
       "n": 0,
       "avg_net_ret_pct": null,
       "win_rate": null,
-      "sum_net_ret_pct": 0.0,
+      "sum_net_ret_pct": 0,
       "avg_days": null,
       "median_pct": null,
       "up_count": 0,
@@ -41,7 +283,7 @@
       "n": 0,
       "avg_net_ret_pct": null,
       "win_rate": null,
-      "sum_net_ret_pct": 0.0,
+      "sum_net_ret_pct": 0,
       "avg_days": null,
       "median_pct": null,
       "up_count": 0,
@@ -55,7 +297,7 @@
       "n": 0,
       "avg_net_ret_pct": null,
       "win_rate": null,
-      "sum_net_ret_pct": 0.0,
+      "sum_net_ret_pct": 0,
       "avg_days": null,
       "median_pct": null,
       "up_count": 0,
@@ -69,7 +311,7 @@
       "n": 0,
       "avg_net_ret_pct": null,
       "win_rate": null,
-      "sum_net_ret_pct": 0.0,
+      "sum_net_ret_pct": 0,
       "avg_days": null,
       "median_pct": null,
       "up_count": 0,
@@ -83,7 +325,7 @@
       "n": 0,
       "avg_net_ret_pct": null,
       "win_rate": null,
-      "sum_net_ret_pct": 0.0,
+      "sum_net_ret_pct": 0,
       "avg_days": null,
       "median_pct": null,
       "up_count": 0,
@@ -97,7 +339,7 @@
       "n": 0,
       "avg_net_ret_pct": null,
       "win_rate": null,
-      "sum_net_ret_pct": 0.0,
+      "sum_net_ret_pct": 0,
       "avg_days": null,
       "median_pct": null,
       "up_count": 0,
@@ -111,7 +353,7 @@
       "n": 0,
       "avg_net_ret_pct": null,
       "win_rate": null,
-      "sum_net_ret_pct": 0.0,
+      "sum_net_ret_pct": 0,
       "avg_days": null,
       "median_pct": null,
       "up_count": 0,
@@ -194,18 +436,59 @@
       "label": "학습 전(v2.0) 구간",
       "n": 0,
       "avg_net_ret_pct": null,
-      "win_rate": null
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "after": {
       "label": "첫 가중치 변경 이후",
       "n": 0,
       "avg_net_ret_pct": null,
-      "win_rate": null
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     }
   },
   "tag_counts": {},
   "changelog": [],
-  "last_result": null,
+  "last_result": {
+    "date": "2026-12-24",
+    "total_samples": 0,
+    "new_since_last": 0,
+    "can_change": false,
+    "changed_weights": false,
+    "changed_policy": false,
+    "changed_sizing": false,
+    "changed_weather_policy": false,
+    "changed_thresholds": false,
+    "threshold_state": {
+      "min_score_threshold": 72.0,
+      "min_flow_tier": "20~50억",
+      "status": "수집 중",
+      "note": "수집 중 — 전체 표본 0/30건 · 기본 문턱 72점 · 수급 20~50억 유지"
+    },
+    "rolled_back": false,
+    "rollback": {
+      "evaluated": false,
+      "rolled_back": false,
+      "status": "normal"
+    },
+    "level": 0,
+    "level_label": "Lv.0",
+    "note": "학습 데이터 수집 중 0/20건 — Lv.0 수집 전용 (가중치·대응 규칙·비중 변경 없음)",
+    "active_exit_policy": "기본",
+    "active_sizing_policy": "균등"
+  },
   "level": 0,
   "level_info": {
     "level": 0,
@@ -220,49 +503,105 @@
     "순풍": {
       "n": 0,
       "avg_net_ret_pct": null,
-      "win_rate": null
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "보통": {
       "n": 0,
       "avg_net_ret_pct": null,
-      "win_rate": null
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "역풍": {
       "n": 0,
       "avg_net_ret_pct": null,
-      "win_rate": null
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     }
   },
   "entry_slot_stats": {
     "09:05": {
       "n": 0,
       "avg_net_ret_pct": null,
-      "win_rate": null
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "10:30": {
       "n": 0,
       "avg_net_ret_pct": null,
-      "win_rate": null
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "14:00": {
       "n": 0,
       "avg_net_ret_pct": null,
-      "win_rate": null
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     }
   },
   "selection_edge": {
     "candidate": {
       "n": 0,
       "avg_net_ret_pct": null,
-      "win_rate": null
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "control": {
       "n": 0,
       "avg_net_ret_pct": null,
-      "win_rate": null
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "edge_pct": null,
-    "note": "표본 수집 중 — 상위 후보와 대조군 그림자가 모두 완료되면 변별력을 계산합니다"
+    "note": "대조군(탈락 종목) 그림자 표본을 모으는 중입니다"
   },
   "weakness_report": {
     "sample_count": 0,
@@ -369,12 +708,26 @@
     "마감후보": {
       "n": 0,
       "avg_net_ret_pct": null,
-      "win_rate": null
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     },
     "장중발굴": {
       "n": 0,
       "avg_net_ret_pct": null,
-      "win_rate": null
+      "median_pct": null,
+      "win_rate": null,
+      "up_count": 0,
+      "near_count": 0,
+      "down_count": 0,
+      "up_ratio_pct": null,
+      "near_ratio_pct": null,
+      "down_ratio_pct": null
     }
   },
   "overall_stats": {
@@ -511,13 +864,47 @@
     "default_min_score_threshold": 72.0,
     "default_min_flow_tier": "20~50억",
     "status": "수집 중",
-    "note": "표본 수집 중 — 기본 문턱 유지",
+    "note": "수집 중 — 전체 표본 0/30건 · 기본 문턱 72점 · 수급 20~50억 유지",
     "min_total_samples": 30,
     "min_bucket_samples": 10,
     "max_step": 3.0,
     "total_samples": 0,
-    "updated_at": null,
-    "last_eval": null,
+    "updated_at": "2026-12-24T23:16:21+09:00",
+    "last_eval": {
+      "date": "2026-12-24",
+      "total_samples": 0,
+      "score_threshold": 72.0,
+      "score_bucket": "70~79",
+      "score_bucket_eval": {
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "up_ratio_pct": null,
+        "down_ratio_pct": null,
+        "good": false,
+        "bad": false
+      },
+      "flow_min_tier": "20~50억",
+      "flow_lower_tier": "<20억",
+      "flow_lower_eval": {
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "up_ratio_pct": null,
+        "down_ratio_pct": null,
+        "good": false,
+        "bad": false
+      },
+      "flow_cur_eval": {
+        "n": 0,
+        "avg_net_ret_pct": null,
+        "median_pct": null,
+        "up_ratio_pct": null,
+        "down_ratio_pct": null,
+        "good": false,
+        "bad": false
+      }
+    },
     "history": []
   },
   "mtf_buckets": {

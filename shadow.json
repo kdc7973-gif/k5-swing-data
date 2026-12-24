@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-24T12:40:36+09:00",
+  "updated_at": "2026-12-24T23:16:21+09:00",
   "positions": [],
   "completed": [],
   "variant_watch": [],
@@ -9,5 +9,6 @@
   "sample_seq": 0,
   "watch_seq": 0,
   "post_seq": 0,
-  "slot_runs": []
+  "slot_runs": [],
+  "intraday_discovery_dates": []
 }
