@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-24T14:05:11+09:00",
-  "last_mode": "status",
-  "mode_label": "상태 확인",
+  "last_run_at": "2026-12-24T14:11:27+09:00",
+  "last_mode": "scan",
+  "mode_label": "후보 스캔",
   "ok": true,
-  "skipped": false,
-  "message": "초기 상태 — 실전 보유 0/3종목 · 총자산 10,000,000원 (+0.00%) · 그림자 진행 0·완료 0 · 학습 표본 0/20건 · 대응 규칙 기본 · 비중 균등 · 🌍 순풍",
+  "skipped": true,
+  "message": "장 마감 전(15:30 이전)이라 마감 스캔을 건너뜁니다.",
   "error": null
 }
