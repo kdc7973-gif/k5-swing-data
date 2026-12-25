@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-25T02:51:46+09:00",
-  "last_mode": "status",
-  "mode_label": "상태 확인",
+  "last_run_at": "2026-12-25T14:43:30+09:00",
+  "last_mode": "open",
+  "mode_label": "시가 진입",
   "ok": true,
-  "skipped": false,
-  "message": "초기 상태 — 실전 보유 0/3종목 · 총자산 10,000,000원 (+0.00%) · 그림자 진행 0·완료 0 · 학습 표본 0/20건 · 대응 규칙 기본 · 비중 균등 · 🌍 보통",
+  "skipped": true,
+  "message": "2026-12-25은(는) 휴장일(크리스마스)이라 시가 진입을 건너뜁니다.",
   "error": null
 }
