@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-25T23:13:13+09:00",
-  "last_mode": "close",
-  "mode_label": "마감 정산",
+  "last_run_at": "2026-12-26T02:39:37+09:00",
+  "last_mode": "scan",
+  "mode_label": "후보 스캔",
   "ok": true,
   "skipped": true,
-  "message": "2026-12-25은(는) 휴장일(크리스마스)이라 마감 정산을 건너뜁니다.",
+  "message": "오늘(2026-12-26)은(는) 휴장일(주말)이라 스캔을 건너뜁니다.",
   "error": null
 }
