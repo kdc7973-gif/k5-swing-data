@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-28T16:51:09+09:00",
-  "last_mode": "intraday",
-  "mode_label": "장중 감시",
+  "last_run_at": "2026-12-28T19:42:40+09:00",
+  "last_mode": "status",
+  "mode_label": "상태 확인",
   "ok": true,
-  "skipped": true,
-  "message": "장중 시간(09:00~15:40)이 아니라 감시를 건너뜁니다.",
+  "skipped": false,
+  "message": "초기 상태 — 실전 보유 0/3종목 · 총자산 10,000,000원 (+0.00%) · 그림자 진행 0·완료 0 · 학습 표본 0/20건 · 대응 규칙 기본 · 비중 균등 · 🌍 보통",
   "error": null
 }
