@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T02:18:33+09:00",
-  "kst_date": "2026-12-25",
-  "kst_time": "02:18",
+  "updated_at": "2026-12-28T20:10:45+09:00",
+  "kst_date": "2026-12-28",
+  "kst_time": "20:10",
   "indicators": {
     "sp500": {
       "key": "sp500",
       "label": "S&P 500",
       "group": "미국",
-      "value": 7432.03,
-      "chg_pct": 0.73,
+      "value": 7430.93,
+      "chg_pct": 0.71,
       "unit": "pt",
-      "as_of": "2026-12-24T12:19:01-05:00",
-      "market_status": "OPEN",
+      "as_of": "2026-12-24T13:41:06-05:00",
+      "market_status": "CLOSE",
       "name": "S&P 500",
       "status": "ok",
       "reason": null,
@@ -23,11 +23,11 @@
       "key": "nasdaq",
       "label": "나스닥",
       "group": "미국",
-      "value": 25210.41,
-      "chg_pct": 0.73,
+      "value": 25187.15,
+      "chg_pct": 0.63,
       "unit": "pt",
-      "as_of": "2026-12-24T12:19:01-05:00",
-      "market_status": "OPEN",
+      "as_of": "2026-12-24T14:15:59-05:00",
+      "market_status": "CLOSE",
       "name": "나스닥 종합",
       "status": "ok",
       "reason": null,
@@ -38,11 +38,11 @@
       "key": "dow",
       "label": "다우",
       "group": "미국",
-      "value": 50526.77,
-      "chg_pct": 0.84,
+      "value": 50539.15,
+      "chg_pct": 0.86,
       "unit": "pt",
-      "as_of": "2026-12-24T12:19:01-05:00",
-      "market_status": "OPEN",
+      "as_of": "2026-12-24T13:50:51-05:00",
+      "market_status": "CLOSE",
       "name": "다우존스",
       "status": "ok",
       "reason": null,
@@ -53,11 +53,11 @@
       "key": "sox",
       "label": "필라델피아 반도체",
       "group": "미국",
-      "value": 9818.25,
-      "chg_pct": -0.13,
+      "value": 9743.25,
+      "chg_pct": -0.9,
       "unit": "pt",
-      "as_of": "2026-12-24T12:19:01-05:00",
-      "market_status": "OPEN",
+      "as_of": "2026-12-24T14:15:59-05:00",
+      "market_status": "CLOSE",
       "name": "필라델피아 반도체",
       "status": "ok",
       "reason": null,
@@ -68,10 +68,10 @@
       "key": "usdkrw",
       "label": "원/달러",
       "group": "환율",
-      "value": 1334.2,
-      "chg_pct": -0.32,
+      "value": 1339.6,
+      "chg_pct": -0.03,
       "unit": "KRW",
-      "as_of": "2026-12-25T02:17:53+09:00",
+      "as_of": "2026-12-28T20:09:53+09:00",
       "market_status": "OPEN",
       "name": "미국 USD",
       "prev_close": null,
@@ -84,13 +84,13 @@
       "key": "wti",
       "label": "WTI 유가",
       "group": "원자재",
-      "value": 81.0,
-      "chg_pct": -0.36,
+      "value": 81.15,
+      "chg_pct": 0.27,
       "unit": "USD/BBL",
-      "as_of": "2026-12-24T11:05:00-06:00",
+      "as_of": "2026-12-28T04:05:00-06:00",
       "market_status": "OPEN",
       "name": "WTI",
-      "prev_close": 81.29,
+      "prev_close": 80.93,
       "status": "ok",
       "reason": null,
       "source": "https://m.stock.naver.com/front-api/marketIndex/productDetail?category=energy&reutersCode=CLcv1",
@@ -100,13 +100,13 @@
       "key": "gold",
       "label": "금",
       "group": "원자재",
-      "value": 3647.2,
-      "chg_pct": 0.79,
+      "value": 3616.4,
+      "chg_pct": -0.83,
       "unit": "USD/OZS",
-      "as_of": "2026-12-24T11:05:00-06:00",
+      "as_of": "2026-12-28T04:05:00-06:00",
       "market_status": "OPEN",
       "name": "국제 금",
-      "prev_close": 3618.6,
+      "prev_close": 3646.7,
       "status": "ok",
       "reason": null,
       "source": "https://m.stock.naver.com/front-api/marketIndex/productDetail?category=metals&reutersCode=GCcv1",
@@ -116,10 +116,10 @@
       "key": "vix",
       "label": "VIX 공포지수",
       "group": "위험",
-      "value": 14.89,
-      "chg_pct": -5.04,
+      "value": 17.13,
+      "chg_pct": 15.59,
       "unit": "pt",
-      "as_of": "2026-12-24T12:04:01-05:00",
+      "as_of": "2026-12-28T05:56:14-05:00",
       "market_status": "OPEN",
       "name": "VIX",
       "status": "ok",
@@ -131,10 +131,10 @@
       "key": "nikkei",
       "label": "니케이 225",
       "group": "아시아",
-      "value": 60615.39,
-      "chg_pct": 0.7,
+      "value": 59947.27,
+      "chg_pct": -0.49,
       "unit": "pt",
-      "as_of": "2026-12-24T15:45:03+09:00",
+      "as_of": "2026-12-28T15:45:03+09:00",
       "market_status": "CLOSE",
       "name": "니케이 225",
       "status": "ok",
@@ -146,10 +146,10 @@
       "key": "hsi",
       "label": "항셍",
       "group": "아시아",
-      "value": 22697.41,
-      "chg_pct": 0.46,
+      "value": 22383.55,
+      "chg_pct": -1.38,
       "unit": "pt",
-      "as_of": "2026-12-24T12:09:14+08:00",
+      "as_of": "2026-12-28T16:08:28+08:00",
       "market_status": "CLOSE",
       "name": "항셍",
       "status": "ok",
@@ -161,10 +161,10 @@
       "key": "ssec",
       "label": "상해종합",
       "group": "아시아",
-      "value": 3583.72,
-      "chg_pct": 0.14,
+      "value": 3553.67,
+      "chg_pct": -0.11,
       "unit": "pt",
-      "as_of": "2026-12-24T15:00:06+08:00",
+      "as_of": "2026-12-28T15:00:03+08:00",
       "market_status": "CLOSE",
       "name": "상해종합",
       "status": "ok",
@@ -174,374 +174,338 @@
     }
   },
   "breadth": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "total": 300,
-    "up": 91,
-    "down": 202,
-    "flat": 7,
-    "up_ratio_pct": 30.3,
-    "down_ratio_pct": 67.3,
+    "up": 76,
+    "down": 215,
+    "flat": 9,
+    "up_ratio_pct": 25.3,
+    "down_ratio_pct": 71.7,
     "leading_sectors": [
       {
-        "sector": "자동차",
-        "avg_chg_pct": 0.74,
-        "count": 12,
+        "sector": "바이오·제약",
+        "avg_chg_pct": 0.62,
+        "count": 38,
         "rank": 1,
         "linked_indicators": [
           {
-            "key": "usdkrw",
-            "label": "원/달러",
-            "value": 1334.2,
-            "chg_pct": -0.32
-          },
-          {
-            "key": "wti",
-            "label": "WTI 유가",
-            "value": 81.0,
-            "chg_pct": -0.36
+            "key": "nasdaq",
+            "label": "나스닥",
+            "value": 25187.15,
+            "chg_pct": 0.63
           }
         ],
-        "linked_indicator_avg_chg_pct": -0.34,
+        "linked_indicator_avg_chg_pct": 0.63,
         "top_stocks": [
           {
-            "code": "012330",
-            "name": "현대모비스",
-            "chg_pct": 3.6
+            "code": "468530",
+            "name": "프로티나",
+            "chg_pct": 11.83
           },
           {
-            "code": "005380",
-            "name": "현대차",
-            "chg_pct": 2.84
+            "code": "328130",
+            "name": "루닛",
+            "chg_pct": 8.97
           },
           {
-            "code": "437730",
-            "name": "삼현",
-            "chg_pct": 2.49
+            "code": "141080",
+            "name": "리가켐바이오",
+            "chg_pct": 4.55
           }
         ],
         "headlines": [
           {
-            "code": "012330",
-            "name": "현대모비스",
-            "title": "“5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감",
-            "date": "2026-12-24",
+            "code": "468530",
+            "name": "프로티나",
+            "title": "반도체 다음 AI 병목은 '여기'라는데 [B급기자의 B급리포트]",
+            "date": "2026-12-28",
             "kind": "뉴스"
           },
           {
-            "code": "012330",
-            "name": "현대모비스",
-            "title": "외국인·개미 4조 던질 때 기관은 3.8조 담았다",
-            "date": "2026-12-24",
+            "code": "468530",
+            "name": "프로티나",
+            "title": "주식 내다파는 경영진...속 타는 바이오 개미 [B급기자의 B급리포트]",
+            "date": "2026-12-26",
             "kind": "뉴스"
           }
         ],
         "headline_count": 2,
-        "reason_summary": "원/달러 -0.32% · WTI 유가 -0.36% · [현대모비스] “5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감 · [현대모비스] 외국인·개미 4조 던질 때 기관은 3.8조 담았다"
+        "reason_summary": "나스닥 +0.63% · [프로티나] 반도체 다음 AI 병목은 '여기'라는데 [B급기자의 B급리포트] · [프로티나] 주식 내다파는 경영진...속 타는 바이오 개미 [B급기자의 B급리포트]"
       },
       {
-        "sector": "금융",
-        "avg_chg_pct": 0.47,
-        "count": 29,
+        "sector": "에너지·화학",
+        "avg_chg_pct": 0.13,
+        "count": 21,
         "rank": 2,
         "linked_indicators": [
           {
-            "key": "sp500",
-            "label": "S&P 500",
-            "value": 7432.03,
-            "chg_pct": 0.73
-          },
-          {
-            "key": "usdkrw",
-            "label": "원/달러",
-            "value": 1334.2,
-            "chg_pct": -0.32
+            "key": "wti",
+            "label": "WTI 유가",
+            "value": 81.15,
+            "chg_pct": 0.27
           }
         ],
-        "linked_indicator_avg_chg_pct": 0.2,
+        "linked_indicator_avg_chg_pct": 0.27,
         "top_stocks": [
           {
-            "code": "100790",
-            "name": "미래에셋벤처투자",
-            "chg_pct": 8.1
+            "code": "121600",
+            "name": "나노신소재",
+            "chg_pct": 11.04
           },
           {
-            "code": "006800",
-            "name": "미래에셋증권",
-            "chg_pct": 2.52
+            "code": "010060",
+            "name": "OCI홀딩스",
+            "chg_pct": 7.34
           },
           {
-            "code": "088350",
-            "name": "한화생명",
-            "chg_pct": 2.5
+            "code": "011780",
+            "name": "금호석유화학",
+            "chg_pct": 5.93
           }
         ],
         "headlines": [
           {
-            "code": "100790",
-            "name": "미래에셋벤처투자",
-            "title": "창업자가 되사서 키운 고위드…더시드파트너스, 2대 주주로 [fn마켓워...",
-            "date": "2026-12-24",
-            "kind": "뉴스"
+            "code": "121600",
+            "name": "나노신소재",
+            "title": "(주)나노신소재 자기주식 처분 결정",
+            "date": "2026-12-28",
+            "kind": "공시"
           },
           {
-            "code": "100790",
-            "name": "미래에셋벤처투자",
-            "title": "플럭스벤처스, 신규 펀드 3개 결성…운용자산 1300억 돌파",
+            "code": "121600",
+            "name": "나노신소재",
+            "title": "오늘의 메모[12월 24일]",
             "date": "2026-12-23",
             "kind": "뉴스"
           }
         ],
         "headline_count": 2,
-        "reason_summary": "S&P 500 +0.73% · 원/달러 -0.32% · [미래에셋벤처투자] 창업자가 되사서 키운 고위드…더시드파트너스, 2대 주주로 [fn마켓워... · [미래에셋벤처투자] 플럭스벤처스, 신규 펀드 3개 결성…운용자산 1300억 돌파"
+        "reason_summary": "WTI 유가 +0.27% · [나노신소재] (주)나노신소재 자기주식 처분 결정 · [나노신소재] 오늘의 메모[12월 24일]"
       },
       {
-        "sector": "운송·물류",
-        "avg_chg_pct": 0.38,
-        "count": 10,
+        "sector": "통신·미디어",
+        "avg_chg_pct": -0.44,
+        "count": 17,
         "rank": 3,
         "linked_indicators": [
           {
-            "key": "wti",
-            "label": "WTI 유가",
-            "value": 81.0,
-            "chg_pct": -0.36
-          },
-          {
-            "key": "usdkrw",
-            "label": "원/달러",
-            "value": 1334.2,
-            "chg_pct": -0.32
+            "key": "nasdaq",
+            "label": "나스닥",
+            "value": 25187.15,
+            "chg_pct": 0.63
           }
         ],
-        "linked_indicator_avg_chg_pct": -0.34,
+        "linked_indicator_avg_chg_pct": 0.63,
         "top_stocks": [
           {
-            "code": "000120",
-            "name": "CJ대한통운",
-            "chg_pct": 3.91
+            "code": "293490",
+            "name": "카카오게임즈",
+            "chg_pct": 6.25
           },
           {
-            "code": "415640",
-            "name": "KB발해인프라",
-            "chg_pct": 2.21
+            "code": "035900",
+            "name": "JYP Ent.",
+            "chg_pct": 1.7
           },
           {
-            "code": "086280",
-            "name": "현대글로비스",
-            "chg_pct": 1.96
+            "code": "259960",
+            "name": "크래프톤",
+            "chg_pct": 1.42
           }
         ],
         "headlines": [
           {
-            "code": "000120",
-            "name": "CJ대한통운",
-            "title": "CJ대한통운 “배송 서비스 챗봇에서 개인정보 유출…이름·동 단위 주...",
-            "date": "2026-12-24",
+            "code": "293490",
+            "name": "카카오게임즈",
+            "title": "네이버·카카오, 올해 '역대 최대 매출' 전망…새해 AI 사업 성과가 관...",
+            "date": "2026-12-28",
             "kind": "뉴스"
           },
           {
-            "code": "000120",
-            "name": "CJ대한통운",
-            "title": "반값택배 넘어 퀵서비스까지…편의점, 생활물류 경쟁 확대",
-            "date": "2026-12-24",
+            "code": "293490",
+            "name": "카카오게임즈",
+            "title": "카카오게임즈 ‘도깨비의세계’, 내년 업데이트 로드맵 공개",
+            "date": "2026-12-28",
             "kind": "뉴스"
           }
         ],
         "headline_count": 2,
-        "reason_summary": "WTI 유가 -0.36% · 원/달러 -0.32% · [CJ대한통운] CJ대한통운 “배송 서비스 챗봇에서 개인정보 유출…이름·동 단위 주... · [CJ대한통운] 반값택배 넘어 퀵서비스까지…편의점, 생활물류 경쟁 확대"
+        "reason_summary": "나스닥 +0.63% · [카카오게임즈] 네이버·카카오, 올해 '역대 최대 매출' 전망…새해 AI 사업 성과가 관... · [카카오게임즈] 카카오게임즈 ‘도깨비의세계’, 내년 업데이트 로드맵 공개"
       }
     ],
     "sector_avgs": {
-      "반도체·IT": -0.07,
-      "바이오·제약": -2.31,
-      "금융": 0.47,
-      "자동차": 0.74,
-      "유틸리티·기타": -0.3,
-      "에너지·화학": -1.11,
-      "산업재": -1.32,
-      "통신·미디어": -0.43,
-      "운송·물류": 0.38,
-      "소재": -0.92,
-      "소비재": -1.61,
-      "건설·부동산": 0.19
+      "반도체·IT": -2.28,
+      "바이오·제약": 0.62,
+      "자동차": -2.36,
+      "금융": -0.5,
+      "에너지·화학": 0.13,
+      "유틸리티·기타": -2.06,
+      "산업재": -1.24,
+      "통신·미디어": -0.44,
+      "소재": -1.16,
+      "운송·물류": -1.89,
+      "소비재": -1.52,
+      "건설·부동산": -2.91
     },
     "sector_count": 12
   },
   "leading_sectors": [
     {
-      "sector": "자동차",
-      "avg_chg_pct": 0.74,
-      "count": 12,
+      "sector": "바이오·제약",
+      "avg_chg_pct": 0.62,
+      "count": 38,
       "rank": 1,
       "linked_indicators": [
         {
-          "key": "usdkrw",
-          "label": "원/달러",
-          "value": 1334.2,
-          "chg_pct": -0.32
-        },
-        {
-          "key": "wti",
-          "label": "WTI 유가",
-          "value": 81.0,
-          "chg_pct": -0.36
+          "key": "nasdaq",
+          "label": "나스닥",
+          "value": 25187.15,
+          "chg_pct": 0.63
         }
       ],
-      "linked_indicator_avg_chg_pct": -0.34,
+      "linked_indicator_avg_chg_pct": 0.63,
       "top_stocks": [
         {
-          "code": "012330",
-          "name": "현대모비스",
-          "chg_pct": 3.6
+          "code": "468530",
+          "name": "프로티나",
+          "chg_pct": 11.83
         },
         {
-          "code": "005380",
-          "name": "현대차",
-          "chg_pct": 2.84
+          "code": "328130",
+          "name": "루닛",
+          "chg_pct": 8.97
         },
         {
-          "code": "437730",
-          "name": "삼현",
-          "chg_pct": 2.49
+          "code": "141080",
+          "name": "리가켐바이오",
+          "chg_pct": 4.55
         }
       ],
       "headlines": [
         {
-          "code": "012330",
-          "name": "현대모비스",
-          "title": "“5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감",
-          "date": "2026-12-24",
+          "code": "468530",
+          "name": "프로티나",
+          "title": "반도체 다음 AI 병목은 '여기'라는데 [B급기자의 B급리포트]",
+          "date": "2026-12-28",
           "kind": "뉴스"
         },
         {
-          "code": "012330",
-          "name": "현대모비스",
-          "title": "외국인·개미 4조 던질 때 기관은 3.8조 담았다",
-          "date": "2026-12-24",
+          "code": "468530",
+          "name": "프로티나",
+          "title": "주식 내다파는 경영진...속 타는 바이오 개미 [B급기자의 B급리포트]",
+          "date": "2026-12-26",
           "kind": "뉴스"
         }
       ],
       "headline_count": 2,
-      "reason_summary": "원/달러 -0.32% · WTI 유가 -0.36% · [현대모비스] “5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감 · [현대모비스] 외국인·개미 4조 던질 때 기관은 3.8조 담았다"
+      "reason_summary": "나스닥 +0.63% · [프로티나] 반도체 다음 AI 병목은 '여기'라는데 [B급기자의 B급리포트] · [프로티나] 주식 내다파는 경영진...속 타는 바이오 개미 [B급기자의 B급리포트]"
     },
     {
-      "sector": "금융",
-      "avg_chg_pct": 0.47,
-      "count": 29,
+      "sector": "에너지·화학",
+      "avg_chg_pct": 0.13,
+      "count": 21,
       "rank": 2,
       "linked_indicators": [
         {
-          "key": "sp500",
-          "label": "S&P 500",
-          "value": 7432.03,
-          "chg_pct": 0.73
-        },
-        {
-          "key": "usdkrw",
-          "label": "원/달러",
-          "value": 1334.2,
-          "chg_pct": -0.32
+          "key": "wti",
+          "label": "WTI 유가",
+          "value": 81.15,
+          "chg_pct": 0.27
         }
       ],
-      "linked_indicator_avg_chg_pct": 0.2,
+      "linked_indicator_avg_chg_pct": 0.27,
       "top_stocks": [
         {
-          "code": "100790",
-          "name": "미래에셋벤처투자",
-          "chg_pct": 8.1
+          "code": "121600",
+          "name": "나노신소재",
+          "chg_pct": 11.04
         },
         {
-          "code": "006800",
-          "name": "미래에셋증권",
-          "chg_pct": 2.52
+          "code": "010060",
+          "name": "OCI홀딩스",
+          "chg_pct": 7.34
         },
         {
-          "code": "088350",
-          "name": "한화생명",
-          "chg_pct": 2.5
+          "code": "011780",
+          "name": "금호석유화학",
+          "chg_pct": 5.93
         }
       ],
       "headlines": [
         {
-          "code": "100790",
-          "name": "미래에셋벤처투자",
-          "title": "창업자가 되사서 키운 고위드…더시드파트너스, 2대 주주로 [fn마켓워...",
-          "date": "2026-12-24",
-          "kind": "뉴스"
+          "code": "121600",
+          "name": "나노신소재",
+          "title": "(주)나노신소재 자기주식 처분 결정",
+          "date": "2026-12-28",
+          "kind": "공시"
         },
         {
-          "code": "100790",
-          "name": "미래에셋벤처투자",
-          "title": "플럭스벤처스, 신규 펀드 3개 결성…운용자산 1300억 돌파",
+          "code": "121600",
+          "name": "나노신소재",
+          "title": "오늘의 메모[12월 24일]",
           "date": "2026-12-23",
           "kind": "뉴스"
         }
       ],
       "headline_count": 2,
-      "reason_summary": "S&P 500 +0.73% · 원/달러 -0.32% · [미래에셋벤처투자] 창업자가 되사서 키운 고위드…더시드파트너스, 2대 주주로 [fn마켓워... · [미래에셋벤처투자] 플럭스벤처스, 신규 펀드 3개 결성…운용자산 1300억 돌파"
+      "reason_summary": "WTI 유가 +0.27% · [나노신소재] (주)나노신소재 자기주식 처분 결정 · [나노신소재] 오늘의 메모[12월 24일]"
     },
     {
-      "sector": "운송·물류",
-      "avg_chg_pct": 0.38,
-      "count": 10,
+      "sector": "통신·미디어",
+      "avg_chg_pct": -0.44,
+      "count": 17,
       "rank": 3,
       "linked_indicators": [
         {
-          "key": "wti",
-          "label": "WTI 유가",
-          "value": 81.0,
-          "chg_pct": -0.36
-        },
-        {
-          "key": "usdkrw",
-          "label": "원/달러",
-          "value": 1334.2,
-          "chg_pct": -0.32
+          "key": "nasdaq",
+          "label": "나스닥",
+          "value": 25187.15,
+          "chg_pct": 0.63
         }
       ],
-      "linked_indicator_avg_chg_pct": -0.34,
+      "linked_indicator_avg_chg_pct": 0.63,
       "top_stocks": [
         {
-          "code": "000120",
-          "name": "CJ대한통운",
-          "chg_pct": 3.91
+          "code": "293490",
+          "name": "카카오게임즈",
+          "chg_pct": 6.25
         },
         {
-          "code": "415640",
-          "name": "KB발해인프라",
-          "chg_pct": 2.21
+          "code": "035900",
+          "name": "JYP Ent.",
+          "chg_pct": 1.7
         },
         {
-          "code": "086280",
-          "name": "현대글로비스",
-          "chg_pct": 1.96
+          "code": "259960",
+          "name": "크래프톤",
+          "chg_pct": 1.42
         }
       ],
       "headlines": [
         {
-          "code": "000120",
-          "name": "CJ대한통운",
-          "title": "CJ대한통운 “배송 서비스 챗봇에서 개인정보 유출…이름·동 단위 주...",
-          "date": "2026-12-24",
+          "code": "293490",
+          "name": "카카오게임즈",
+          "title": "네이버·카카오, 올해 '역대 최대 매출' 전망…새해 AI 사업 성과가 관...",
+          "date": "2026-12-28",
           "kind": "뉴스"
         },
         {
-          "code": "000120",
-          "name": "CJ대한통운",
-          "title": "반값택배 넘어 퀵서비스까지…편의점, 생활물류 경쟁 확대",
-          "date": "2026-12-24",
+          "code": "293490",
+          "name": "카카오게임즈",
+          "title": "카카오게임즈 ‘도깨비의세계’, 내년 업데이트 로드맵 공개",
+          "date": "2026-12-28",
           "kind": "뉴스"
         }
       ],
       "headline_count": 2,
-      "reason_summary": "WTI 유가 -0.36% · 원/달러 -0.32% · [CJ대한통운] CJ대한통운 “배송 서비스 챗봇에서 개인정보 유출…이름·동 단위 주... · [CJ대한통운] 반값택배 넘어 퀵서비스까지…편의점, 생활물류 경쟁 확대"
+      "reason_summary": "나스닥 +0.63% · [카카오게임즈] 네이버·카카오, 올해 '역대 최대 매출' 전망…새해 AI 사업 성과가 관... · [카카오게임즈] 카카오게임즈 ‘도깨비의세계’, 내년 업데이트 로드맵 공개"
     }
   ],
   "missing": [],
   "weather": "보통",
-  "weather_score": 0,
+  "weather_score": -1,
   "weather_tags": [
     "시장폭 약함"
   ],
-  "weather_reason": "미국 4지수 평균 +0.54% · 국내 상승 비율 30.3%"
+  "weather_reason": "국내 상승 비율 25.3%"
 }
