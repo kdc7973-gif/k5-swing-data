@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-29T06:27:14+09:00",
-  "last_mode": "scan",
-  "mode_label": "후보 스캔",
+  "last_run_at": "2026-12-29T09:06:48+09:00",
+  "last_mode": "open",
+  "mode_label": "시가 진입",
   "ok": true,
-  "skipped": true,
-  "message": "장 마감 전(15:30 이전)이라 마감 스캔을 건너뜁니다.",
+  "skipped": false,
+  "message": "실전 진입 0종목 (문턱 72점 이상·수급 20~50억 이상 후보 없음) · 그림자 진입 19종목 · 대조군 10종목 포함 · 🌍 전세계 시장 날씨 보통(+0) · 코스피 +1.25%",
   "error": null
 }
