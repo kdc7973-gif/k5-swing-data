@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-30T00:21:55+09:00",
-  "last_mode": "close",
-  "mode_label": "마감 정산",
+  "last_run_at": "2026-12-30T03:44:53+09:00",
+  "last_mode": "scan",
+  "mode_label": "후보 스캔",
   "ok": true,
   "skipped": true,
-  "message": "장 마감 전(15:30 이전)이라 마감 정산을 건너뜁니다.",
+  "message": "장 마감 전(15:30 이전)이라 마감 스캔을 건너뜁니다.",
   "error": null
 }
