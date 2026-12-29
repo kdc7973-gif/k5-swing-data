@@ -13,6 +13,14 @@
       "positions_value": 0,
       "return_pct": 0.0,
       "kospi_close": 5246.43
+    },
+    {
+      "date": "2026-12-29",
+      "equity": 10000000,
+      "cash": 10000000,
+      "positions_value": 0,
+      "return_pct": 0.0,
+      "kospi_close": 5238.44
     }
   ],
   "risk_mode": "normal",
@@ -20,9 +28,9 @@
   "risk_mode_reason": null,
   "baseline_kospi": null,
   "baseline_date": null,
-  "latest_kospi": 5203.58,
+  "latest_kospi": 5238.44,
   "created_at": "2026-12-24T12:40:36+09:00",
-  "updated_at": "2026-12-24T23:16:21+09:00",
-  "risk_mode_updated_at": "2026-12-24T23:16:21+09:00",
+  "updated_at": "2026-12-29T15:35:48+09:00",
+  "risk_mode_updated_at": "2026-12-29T15:35:48+09:00",
   "latest_kospi_date": "2026-12-29"
 }
