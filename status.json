@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-29T23:36:26+09:00",
-  "last_mode": "intraday",
-  "mode_label": "장중 감시",
+  "last_run_at": "2026-12-30T00:21:55+09:00",
+  "last_mode": "close",
+  "mode_label": "마감 정산",
   "ok": true,
   "skipped": true,
-  "message": "장중 시간(09:00~15:40)이 아니라 감시를 건너뜁니다.",
+  "message": "장 마감 전(15:30 이전)이라 마감 정산을 건너뜁니다.",
   "error": null
 }
