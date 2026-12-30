@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T20:10:55+09:00",
-  "kst_date": "2026-12-29",
-  "kst_time": "20:10",
+  "updated_at": "2026-12-30T09:06:10+09:00",
+  "kst_date": "2026-12-30",
+  "kst_time": "09:06",
   "indicators": {
     "sp500": {
       "key": "sp500",
       "label": "S&P 500",
       "group": "미국",
-      "value": 7418.97,
-      "chg_pct": -0.16,
+      "value": 7393.4,
+      "chg_pct": -0.34,
       "unit": "pt",
-      "as_of": "2026-12-28T16:36:52-05:00",
+      "as_of": "2026-12-29T16:36:57-05:00",
       "market_status": "CLOSE",
       "name": "S&P 500",
       "status": "ok",
@@ -23,10 +23,10 @@
       "key": "nasdaq",
       "label": "나스닥",
       "group": "미국",
-      "value": 25090.63,
-      "chg_pct": -0.38,
+      "value": 24936.33,
+      "chg_pct": -0.62,
       "unit": "pt",
-      "as_of": "2026-12-28T17:15:59-05:00",
+      "as_of": "2026-12-29T17:15:59-05:00",
       "market_status": "CLOSE",
       "name": "나스닥 종합",
       "status": "ok",
@@ -38,10 +38,10 @@
       "key": "dow",
       "label": "다우",
       "group": "미국",
-      "value": 50481.92,
-      "chg_pct": -0.11,
+      "value": 50455.94,
+      "chg_pct": -0.05,
       "unit": "pt",
-      "as_of": "2026-12-28T16:36:55-05:00",
+      "as_of": "2026-12-29T16:37:02-05:00",
       "market_status": "CLOSE",
       "name": "다우존스",
       "status": "ok",
@@ -53,10 +53,10 @@
       "key": "sox",
       "label": "필라델피아 반도체",
       "group": "미국",
-      "value": 9825.07,
-      "chg_pct": 0.84,
+      "value": 9634.8,
+      "chg_pct": -1.94,
       "unit": "pt",
-      "as_of": "2026-12-28T17:15:59-05:00",
+      "as_of": "2026-12-29T17:15:59-05:00",
       "market_status": "CLOSE",
       "name": "필라델피아 반도체",
       "status": "ok",
@@ -68,10 +68,10 @@
       "key": "usdkrw",
       "label": "원/달러",
       "group": "환율",
-      "value": 1331.6,
-      "chg_pct": -0.63,
+      "value": 1334.4,
+      "chg_pct": 0.11,
       "unit": "KRW",
-      "as_of": "2026-12-29T20:08:05+09:00",
+      "as_of": "2026-12-30T09:05:36+09:00",
       "market_status": "OPEN",
       "name": "미국 USD",
       "prev_close": null,
@@ -84,13 +84,13 @@
       "key": "wti",
       "label": "WTI 유가",
       "group": "원자재",
-      "value": 80.96,
-      "chg_pct": 0.04,
+      "value": 78.77,
+      "chg_pct": -1.4,
       "unit": "USD/BBL",
-      "as_of": "2026-12-29T04:05:00-06:00",
+      "as_of": "2026-12-29T17:05:00-06:00",
       "market_status": "OPEN",
       "name": "WTI",
-      "prev_close": 80.93,
+      "prev_close": 79.89,
       "status": "ok",
       "reason": null,
       "source": "https://m.stock.naver.com/front-api/marketIndex/productDetail?category=energy&reutersCode=CLcv1",
@@ -100,13 +100,13 @@
       "key": "gold",
       "label": "금",
       "group": "원자재",
-      "value": 3621.6,
-      "chg_pct": -0.69,
+      "value": 3559.2,
+      "chg_pct": -1.22,
       "unit": "USD/OZS",
-      "as_of": "2026-12-29T04:05:00-06:00",
+      "as_of": "2026-12-29T17:05:00-06:00",
       "market_status": "OPEN",
       "name": "국제 금",
-      "prev_close": 3646.7,
+      "prev_close": 3603.1,
       "status": "ok",
       "reason": null,
       "source": "https://m.stock.naver.com/front-api/marketIndex/productDetail?category=metals&reutersCode=GCcv1",
@@ -116,11 +116,11 @@
       "key": "vix",
       "label": "VIX 공포지수",
       "group": "위험",
-      "value": 15.86,
-      "chg_pct": 2.79,
+      "value": 15.55,
+      "chg_pct": 0.78,
       "unit": "pt",
-      "as_of": "2026-12-29T05:56:24-05:00",
-      "market_status": "OPEN",
+      "as_of": "2026-12-29T16:15:01-05:00",
+      "market_status": "CLOSE",
       "name": "VIX",
       "status": "ok",
       "reason": null,
@@ -132,10 +132,10 @@
       "label": "니케이 225",
       "group": "아시아",
       "value": 60755.81,
-      "chg_pct": 1.35,
+      "chg_pct": 0.0,
       "unit": "pt",
-      "as_of": "2026-12-29T15:45:02+09:00",
-      "market_status": "CLOSE",
+      "as_of": "2026-12-30T08:51:13+09:00",
+      "market_status": "PREOPEN",
       "name": "니케이 225",
       "status": "ok",
       "reason": null,
@@ -173,349 +173,11 @@
       "chg_source": "api"
     }
   },
-  "breadth": {
-    "date": "2026-12-29",
-    "total": 300,
-    "up": 246,
-    "down": 46,
-    "flat": 8,
-    "up_ratio_pct": 82.0,
-    "down_ratio_pct": 15.3,
-    "leading_sectors": [
-      {
-        "sector": "에너지·화학",
-        "avg_chg_pct": 6.34,
-        "count": 21,
-        "rank": 1,
-        "linked_indicators": [
-          {
-            "key": "wti",
-            "label": "WTI 유가",
-            "value": 80.96,
-            "chg_pct": 0.04
-          }
-        ],
-        "linked_indicator_avg_chg_pct": 0.04,
-        "top_stocks": [
-          {
-            "code": "009830",
-            "name": "한화솔루션",
-            "chg_pct": 20.48
-          },
-          {
-            "code": "010060",
-            "name": "OCI홀딩스",
-            "chg_pct": 18.85
-          },
-          {
-            "code": "112610",
-            "name": "씨에스윈드",
-            "chg_pct": 11.57
-          }
-        ],
-        "headlines": [
-          {
-            "code": "009830",
-            "name": "한화솔루션",
-            "title": "양띠 주식부자 1위는 이해진…정몽윤·신동빈 뒤이어",
-            "date": "2026-12-29",
-            "kind": "뉴스"
-          },
-          {
-            "code": "009830",
-            "name": "한화솔루션",
-            "title": "IBK기업은행, 한화솔루션 '그린e안심결제시스템' 도입 협약",
-            "date": "2026-12-29",
-            "kind": "뉴스"
-          }
-        ],
-        "headline_count": 2,
-        "reason_summary": "WTI 유가 +0.04% · [한화솔루션] 양띠 주식부자 1위는 이해진…정몽윤·신동빈 뒤이어 · [한화솔루션] IBK기업은행, 한화솔루션 '그린e안심결제시스템' 도입 협약"
-      },
-      {
-        "sector": "산업재",
-        "avg_chg_pct": 5.68,
-        "count": 41,
-        "rank": 2,
-        "linked_indicators": [
-          {
-            "key": "dow",
-            "label": "다우",
-            "value": 50481.92,
-            "chg_pct": -0.11
-          },
-          {
-            "key": "usdkrw",
-            "label": "원/달러",
-            "value": 1331.6,
-            "chg_pct": -0.63
-          }
-        ],
-        "linked_indicator_avg_chg_pct": -0.37,
-        "top_stocks": [
-          {
-            "code": "178320",
-            "name": "서진시스템",
-            "chg_pct": 31.16
-          },
-          {
-            "code": "347700",
-            "name": "스피어",
-            "chg_pct": 25.2
-          },
-          {
-            "code": "272210",
-            "name": "한화시스템",
-            "chg_pct": 10.32
-          }
-        ],
-        "headlines": [
-          {
-            "code": "178320",
-            "name": "서진시스템",
-            "title": "(주)서진시스템 (정정)타인에대한채무보증결정",
-            "date": "2026-12-29",
-            "kind": "공시"
-          },
-          {
-            "code": "178320",
-            "name": "서진시스템",
-            "title": "증권가 \"내년 눈부신 성장 국면\"…서진시스템 26% 급등[특징주]",
-            "date": "2026-12-29",
-            "kind": "뉴스"
-          }
-        ],
-        "headline_count": 2,
-        "reason_summary": "다우 -0.11% · 원/달러 -0.63% · [서진시스템] (주)서진시스템 (정정)타인에대한채무보증결정 · [서진시스템] 증권가 \"내년 눈부신 성장 국면\"…서진시스템 26% 급등[특징주]"
-      },
-      {
-        "sector": "바이오·제약",
-        "avg_chg_pct": 4.4,
-        "count": 38,
-        "rank": 3,
-        "linked_indicators": [
-          {
-            "key": "nasdaq",
-            "label": "나스닥",
-            "value": 25090.63,
-            "chg_pct": -0.38
-          }
-        ],
-        "linked_indicator_avg_chg_pct": -0.38,
-        "top_stocks": [
-          {
-            "code": "000250",
-            "name": "삼천당제약",
-            "chg_pct": 21.16
-          },
-          {
-            "code": "087010",
-            "name": "펩트론",
-            "chg_pct": 21.06
-          },
-          {
-            "code": "310210",
-            "name": "보로노이",
-            "chg_pct": 13.53
-          }
-        ],
-        "headlines": [
-          {
-            "code": "000250",
-            "name": "삼천당제약",
-            "title": "연초 코스닥 뛰어든 개미, 수익률 -37%…광통신·보안株 약진 [마켓시...",
-            "date": "2026-12-29",
-            "kind": "뉴스"
-          },
-          {
-            "code": "000250",
-            "name": "삼천당제약",
-            "title": "배당락 넘어 코스피 1.9% 반등…방산·태양광 '환호' [마켓인사이트]",
-            "date": "2026-12-29",
-            "kind": "뉴스"
-          }
-        ],
-        "headline_count": 2,
-        "reason_summary": "나스닥 -0.38% · [삼천당제약] 연초 코스닥 뛰어든 개미, 수익률 -37%…광통신·보안株 약진 [마켓시... · [삼천당제약] 배당락 넘어 코스피 1.9% 반등…방산·태양광 '환호' [마켓인사이트]"
-      }
-    ],
-    "sector_avgs": {
-      "바이오·제약": 4.4,
-      "반도체·IT": 3.68,
-      "금융": 0.32,
-      "자동차": 2.13,
-      "에너지·화학": 6.34,
-      "산업재": 5.68,
-      "유틸리티·기타": 1.55,
-      "소재": 4.19,
-      "운송·물류": 0.77,
-      "통신·미디어": 1.08,
-      "소비재": 1.16,
-      "건설·부동산": 2.75
-    },
-    "sector_count": 12
-  },
-  "leading_sectors": [
-    {
-      "sector": "에너지·화학",
-      "avg_chg_pct": 6.34,
-      "count": 21,
-      "rank": 1,
-      "linked_indicators": [
-        {
-          "key": "wti",
-          "label": "WTI 유가",
-          "value": 80.96,
-          "chg_pct": 0.04
-        }
-      ],
-      "linked_indicator_avg_chg_pct": 0.04,
-      "top_stocks": [
-        {
-          "code": "009830",
-          "name": "한화솔루션",
-          "chg_pct": 20.48
-        },
-        {
-          "code": "010060",
-          "name": "OCI홀딩스",
-          "chg_pct": 18.85
-        },
-        {
-          "code": "112610",
-          "name": "씨에스윈드",
-          "chg_pct": 11.57
-        }
-      ],
-      "headlines": [
-        {
-          "code": "009830",
-          "name": "한화솔루션",
-          "title": "양띠 주식부자 1위는 이해진…정몽윤·신동빈 뒤이어",
-          "date": "2026-12-29",
-          "kind": "뉴스"
-        },
-        {
-          "code": "009830",
-          "name": "한화솔루션",
-          "title": "IBK기업은행, 한화솔루션 '그린e안심결제시스템' 도입 협약",
-          "date": "2026-12-29",
-          "kind": "뉴스"
-        }
-      ],
-      "headline_count": 2,
-      "reason_summary": "WTI 유가 +0.04% · [한화솔루션] 양띠 주식부자 1위는 이해진…정몽윤·신동빈 뒤이어 · [한화솔루션] IBK기업은행, 한화솔루션 '그린e안심결제시스템' 도입 협약"
-    },
-    {
-      "sector": "산업재",
-      "avg_chg_pct": 5.68,
-      "count": 41,
-      "rank": 2,
-      "linked_indicators": [
-        {
-          "key": "dow",
-          "label": "다우",
-          "value": 50481.92,
-          "chg_pct": -0.11
-        },
-        {
-          "key": "usdkrw",
-          "label": "원/달러",
-          "value": 1331.6,
-          "chg_pct": -0.63
-        }
-      ],
-      "linked_indicator_avg_chg_pct": -0.37,
-      "top_stocks": [
-        {
-          "code": "178320",
-          "name": "서진시스템",
-          "chg_pct": 31.16
-        },
-        {
-          "code": "347700",
-          "name": "스피어",
-          "chg_pct": 25.2
-        },
-        {
-          "code": "272210",
-          "name": "한화시스템",
-          "chg_pct": 10.32
-        }
-      ],
-      "headlines": [
-        {
-          "code": "178320",
-          "name": "서진시스템",
-          "title": "(주)서진시스템 (정정)타인에대한채무보증결정",
-          "date": "2026-12-29",
-          "kind": "공시"
-        },
-        {
-          "code": "178320",
-          "name": "서진시스템",
-          "title": "증권가 \"내년 눈부신 성장 국면\"…서진시스템 26% 급등[특징주]",
-          "date": "2026-12-29",
-          "kind": "뉴스"
-        }
-      ],
-      "headline_count": 2,
-      "reason_summary": "다우 -0.11% · 원/달러 -0.63% · [서진시스템] (주)서진시스템 (정정)타인에대한채무보증결정 · [서진시스템] 증권가 \"내년 눈부신 성장 국면\"…서진시스템 26% 급등[특징주]"
-    },
-    {
-      "sector": "바이오·제약",
-      "avg_chg_pct": 4.4,
-      "count": 38,
-      "rank": 3,
-      "linked_indicators": [
-        {
-          "key": "nasdaq",
-          "label": "나스닥",
-          "value": 25090.63,
-          "chg_pct": -0.38
-        }
-      ],
-      "linked_indicator_avg_chg_pct": -0.38,
-      "top_stocks": [
-        {
-          "code": "000250",
-          "name": "삼천당제약",
-          "chg_pct": 21.16
-        },
-        {
-          "code": "087010",
-          "name": "펩트론",
-          "chg_pct": 21.06
-        },
-        {
-          "code": "310210",
-          "name": "보로노이",
-          "chg_pct": 13.53
-        }
-      ],
-      "headlines": [
-        {
-          "code": "000250",
-          "name": "삼천당제약",
-          "title": "연초 코스닥 뛰어든 개미, 수익률 -37%…광통신·보안株 약진 [마켓시...",
-          "date": "2026-12-29",
-          "kind": "뉴스"
-        },
-        {
-          "code": "000250",
-          "name": "삼천당제약",
-          "title": "배당락 넘어 코스피 1.9% 반등…방산·태양광 '환호' [마켓인사이트]",
-          "date": "2026-12-29",
-          "kind": "뉴스"
-        }
-      ],
-      "headline_count": 2,
-      "reason_summary": "나스닥 -0.38% · [삼천당제약] 연초 코스닥 뛰어든 개미, 수익률 -37%…광통신·보안株 약진 [마켓시... · [삼천당제약] 배당락 넘어 코스피 1.9% 반등…방산·태양광 '환호' [마켓인사이트]"
-    }
-  ],
+  "breadth": null,
+  "leading_sectors": [],
   "missing": [],
   "weather": "보통",
-  "weather_score": 1,
+  "weather_score": -1,
   "weather_tags": [],
-  "weather_reason": "국내 상승 비율 82.0%"
+  "weather_reason": "미국 4지수 평균 -0.74%"
 }
