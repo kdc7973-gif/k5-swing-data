@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-31T20:10:46+09:00",
-  "last_mode": "scan",
-  "mode_label": "후보 스캔",
+  "last_run_at": "2026-12-31T22:56:04+09:00",
+  "last_mode": "intraday",
+  "mode_label": "장중 감시",
   "ok": true,
   "skipped": true,
-  "message": "오늘(2026-12-31)은(는) 휴장일(연말 휴장)이라 스캔을 건너뜁니다.",
+  "message": "2026-12-31은(는) 휴장일(연말 휴장)이라 장중 감시를 건너뜁니다.",
   "error": null
 }
