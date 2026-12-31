@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-31T03:24:01+09:00",
-  "last_mode": "scan",
-  "mode_label": "후보 스캔",
+  "last_run_at": "2026-12-31T09:07:04+09:00",
+  "last_mode": "open",
+  "mode_label": "시가 진입",
   "ok": true,
   "skipped": true,
-  "message": "오늘(2026-12-31)은(는) 휴장일(연말 휴장)이라 스캔을 건너뜁니다.",
+  "message": "2026-12-31은(는) 휴장일(연말 휴장)이라 시가 진입을 건너뜁니다.",
   "error": null
 }
