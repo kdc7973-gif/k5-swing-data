@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-31T09:07:04+09:00",
-  "last_mode": "open",
-  "mode_label": "시가 진입",
+  "last_run_at": "2026-12-31T10:31:17+09:00",
+  "last_mode": "intraday",
+  "mode_label": "장중 감시",
   "ok": true,
   "skipped": true,
-  "message": "2026-12-31은(는) 휴장일(연말 휴장)이라 시가 진입을 건너뜁니다.",
+  "message": "2026-12-31은(는) 휴장일(연말 휴장)이라 장중 감시를 건너뜁니다.",
   "error": null
 }
