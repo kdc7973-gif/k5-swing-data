@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2027-01-01T15:35:23+09:00",
-  "last_mode": "close",
-  "mode_label": "마감 정산",
+  "last_run_at": "2027-01-01T16:27:10+09:00",
+  "last_mode": "intraday",
+  "mode_label": "장중 감시",
   "ok": true,
   "skipped": true,
-  "message": "2027-01-01은(는) 휴장일(신정)이라 마감 정산을 건너뜁니다.",
+  "message": "2027-01-01은(는) 휴장일(신정)이라 장중 감시를 건너뜁니다.",
   "error": null
 }
