@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2027-01-01T16:56:34+09:00",
-  "last_mode": "intraday",
-  "mode_label": "장중 감시",
+  "last_run_at": "2027-01-01T20:11:00+09:00",
+  "last_mode": "scan",
+  "mode_label": "후보 스캔",
   "ok": true,
   "skipped": true,
-  "message": "2027-01-01은(는) 휴장일(신정)이라 장중 감시를 건너뜁니다.",
+  "message": "오늘(2027-01-01)은(는) 휴장일(신정)이라 스캔을 건너뜁니다.",
   "error": null
 }
